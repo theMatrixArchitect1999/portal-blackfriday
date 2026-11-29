@@ -187,6 +187,8 @@ a:hover{color:var(--primary-hover)}
 .pc-tab td{padding-top:16px;padding-bottom:16px}
 .pc-tab tbody tr:last-child td{border-bottom:0}
 .c-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.notedot{display:inline-grid;place-items:center;width:20px;height:20px;margin-left:5px;border:0;border-radius:50%;background:var(--primary-soft);color:var(--primary);font-size:12px;font-weight:800;line-height:1;cursor:pointer;vertical-align:middle}
+.notedot:hover{background:var(--primary);color:var(--primary-ink)}
 .specbtn{width:38px;min-height:38px;padding:0;color:var(--primary);border-color:color-mix(in srgb,var(--primary) 35%,var(--line))}
 .specbtn svg{width:18px;height:18px;flex:none}
 .spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0}
@@ -381,6 +383,7 @@ function star(t){return t.flagship?' <span class="star" role="img" aria-label="F
 function modelTags(t){ return '<span class="model-tags">'+(t.flagship?'<span class="badge model-tag-flag">Flagship</span>':'')+'<span class="badge model-tag-4k">4K</span>'+(t.hzNum?'<span class="badge model-tag-hz">'+esc(t.hzNum)+' Hz</span>':'')+'</span>'; }
 function flTags(b){ return '<span class="model-tags"><span class="badge model-tag-flag">Flagship</span><span class="badge model-tag-4k">4K</span>'+(b.hz?'<span class="badge model-tag-hz">'+esc(b.hz)+'</span>':'')+'</span>'; }
 function specBtn(t){ return '<button class="btn specbtn" type="button" data-spec="'+esc(t.key)+'" aria-label="Ver ficha técnica de '+esc(t.name)+'" title="Ficha técnica"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></button>'; }
+function noteCell(v,label){ var str=String(v==null?'':v); var m=str.match(/^(.*?)\s*\((.+)\)\s*$/); if(!m||!m[2]) return esc(str); var main=(m[1]||'').trim()||'n/i'; return esc(main)+'<button class="notedot" type="button" data-notetitle="'+esc(label||'Nota')+'" data-note="'+esc(m[2])+'" aria-label="Nota: '+esc(m[2])+'" title="'+esc(m[2])+'">i</button>'; }
 function specHtml(t){
   var fields=[
     ['Fabricante',t.brand],['Tela',t.size?t.size+'"':null],['Tecnologia',t.tech],['Grupo tecnológico',t.techGroup],
@@ -537,13 +540,13 @@ function masterCells(t,minP){
     size:'<td class="nowrap">'+(t.size||65)+'"</td>',
     lineName:'<td class="nowrap">'+(t.lineName?esc(t.lineName):'<span class="dim">—</span>')+'</td>',
     techGroup:'<td class="tech"><span class="badge '+tc+'">'+esc(t.techGroup)+'</span>'+(t.tech!==t.techGroup?'<div class="sub">'+esc(t.tech)+'</div>':'')+'</td>',
-    hzNum:'<td class="wide">'+esc(t.hz)+'</td>',
-    nitsNum:'<td class="nowrap">'+esc(t.nits)+'</td>',
-    soundNum:'<td class="nowrap">'+esc(t.sound)+'</td>',
+    hzNum:'<td class="nowrap">'+noteCell(t.hz,'Hz nativo')+'</td>',
+    nitsNum:'<td class="nowrap">'+noteCell(t.nits,'Nits (pico)')+'</td>',
+    soundNum:'<td class="nowrap">'+noteCell(t.sound,'Som (W)')+'</td>',
     osGroup:'<td class="nowrap">'+esc(t.osGroup||'n/i')+'</td>',
-    amazonRatingNum:'<td class="nowrap">'+esc(t.amazonRating)+'</td>',
-    rtingsNum:'<td class="wide">'+esc(t.rtings)+'</td>',
-    otherNum:'<td class="wide">'+esc(t.other)+'</td>',
+    amazonRatingNum:'<td class="nowrap">'+noteCell(t.amazonRating,'Nota Amazon')+'</td>',
+    rtingsNum:'<td class="nowrap">'+noteCell(t.rtings,'RTINGS (equivalente EUA)')+'</td>',
+    otherNum:'<td class="nowrap">'+noteCell(t.other,'Outra nota')+'</td>',
     bestPrice:'<td class="wide'+(t.bestPrice==null?' dim':'')+(t.bestConfirmed&&t.bestPrice===minP?' best':'')+'">'+(/^[\[\d]/.test(t.bestPriceMd)&&t.bestPrice!=null?'R$ ':'')+mdInline(t.bestPriceMd)+((t.bestConfirmed||/não confirmado/.test(t.bestPriceMd))?'':' <span class="flag">(não confirmado)</span>')+'</td>',
     installmentsMax:'<td class="wide">'+mdInline(t.installmentsMd)+'</td>'
   };
@@ -753,6 +756,8 @@ function initInfo(){
   modal.addEventListener('click',function(e){ if(e.target===modal) close(); });
   document.addEventListener('keydown',function(e){ if(!modal.hidden&&e.key==='Escape') close(); });
   document.addEventListener('click',function(e){
+    var nb=e.target.closest('[data-note]');
+    if(nb){ open(nb,nb.dataset.notetitle||'Nota',' <p>'+esc(nb.dataset.note)+'</p>'); return; }
     var btn=e.target.closest('[data-spec]');
     if(!btn) return;
     var tv=TVS.filter(function(t){return t.key===btn.dataset.spec;})[0];
