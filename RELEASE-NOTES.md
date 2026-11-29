@@ -6,7 +6,7 @@
 
 - Ícone de câmera adicionado aos produtos nas visualizações Cards e Tabela das 7 categorias.
 - Abre modal com imagem oficial, fonte/atribuição ou placeholder “Foto oficial n/i”.
-- Ícone disponível em 203 linhas/cards do portal, sem alterar o card compacto.
+- Ícone disponível em 211 linhas/cards do portal, sem alterar o card compacto.
 
 ### Visualização sem switch binário
 
