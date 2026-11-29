@@ -21,10 +21,8 @@ dialog{width:min(760px,calc(100% - 28px));max-height:88vh;border:1px solid var(-
 @media print{.bar,.tabs,.filters,.primary,.foot{display:none}.panel{display:block!important}.grid{grid-template-columns:1fr 1fr}.card,.box{break-inside:avoid;box-shadow:none}}
 .spec-icon{display:inline-grid;place-items:center;width:38px;min-height:38px;padding:0;border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--blue);cursor:pointer}.spec-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.spec-icon:hover{background:var(--soft);border-color:var(--blue)}.cardfoot{position:relative;padding-right:70px}.cardfoot .spec-icon{position:absolute;right:20px;bottom:19px}
 
-.view-control{display:flex;gap:4px;padding:4px;border:1px solid var(--line,#d9e0e8);border-radius:12px;background:var(--surface,#fff)}.view-control .view-choice{min-height:38px;padding:7px 11px;border:0;background:transparent;box-shadow:none;color:var(--muted,#667085)}.view-control .view-choice.active{background:var(--primary-soft,#e8f0ff);color:var(--primary,#1456b8)}.photo-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.photo-card{padding:18px}.photo-card .product-media{margin:-18px -18px 18px;border-radius:18px 18px 0 0}.product-media{position:relative;margin:0 0 18px;overflow:hidden;border-radius:18px;background:linear-gradient(145deg,#f7f9fc,#e9eef5);border:1px solid var(--line,#d9e0e8)}.product-media img{display:block;width:100%;height:300px;object-fit:contain;padding:16px;background:#fff}.product-media figcaption{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;color:var(--muted,#667085);font-size:12px}.photo-placeholder{height:300px;display:grid;align-content:center;gap:8px;padding:24px;text-align:center;color:#526071;background:linear-gradient(145deg,#f8fafc,#e8edf4)}@media(max-width:560px){.view-control{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}.view-control .view-choice{padding-inline:4px;font-size:13px}.photo-grid{grid-template-columns:1fr}.product-media img,.photo-placeholder{height:230px}}
-[hidden]{display:none!important}
-.portal-back{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 12px;border:1px solid var(--line,#d9e0e8);border-radius:11px;color:var(--ink,#1b2533);text-decoration:none;font-weight:800;font-size:14px;background:var(--card,var(--surface,#fff))}.portal-back svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.portal-back:hover{border-color:var(--blue,var(--primary,#1351b4));color:var(--blue,var(--primary,#1351b4))}@media(max-width:560px){.portal-back span{display:none}.portal-back{width:40px;padding:0;justify-content:center}}
 </style>
+<link rel="stylesheet" href="../../assets/css/portal-design-system.css">
 </head>
 <body>
 <header class="bar"><div class="shell barin">
@@ -141,7 +139,7 @@ function openModel(id){
   document.getElementById("dialog").showModal();
 }
 function buildTabs(){
-  var nav=document.getElementById("tabs");nav.innerHTML=tabs.map(function(t,i){return '<button class="tab" type="button" role="tab" id="tab-'+t[0]+'" aria-controls="'+t[0]+'" aria-selected="'+(i===0)+'">'+t[1]+"</button>";}).join("");
+  var nav=document.getElementById("tabs");nav.innerHTML=tabs.map(function(t,i){return '<button class="tab" type="button" role="tab" id="tab-'+t[0]+'" aria-controls="'+t[0]+'" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'">'+t[1]+"</button>";}).join("");
   nav.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected","false");});document.querySelectorAll(".panel").forEach(function(x){x.classList.remove("active");});b.setAttribute("aria-selected","true");document.getElementById(b.getAttribute("aria-controls")).classList.add("active");window.scrollTo({top:document.querySelector(".tabs").offsetTop-70,behavior:"smooth"});});});
 }
 function boot(){
@@ -184,5 +182,6 @@ render(mode);
 new MutationObserver(function(){if(mode==='photos')render('photos')}).observe(grid,{childList:true});
 })();
 </script>
+<script src="../../assets/js/portal-a11y.js"></script>
 </body>
 </html>

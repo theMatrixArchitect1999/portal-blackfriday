@@ -321,11 +321,10 @@ body.modal-open{overflow:hidden}
 
 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;margin-top:10px}
-.view-control{display:flex;gap:4px;padding:4px;border:1px solid var(--line,#d9e0e8);border-radius:12px;background:var(--surface,#fff)}.view-control .view-choice{min-height:38px;padding:7px 11px;border:0;background:transparent;box-shadow:none;color:var(--muted,#667085)}.view-control .view-choice.active{background:var(--primary-soft,#e8f0ff);color:var(--primary,#1456b8)}.photo-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.photo-card{padding:18px}.photo-card .product-media{margin:-18px -18px 18px;border-radius:18px 18px 0 0}.product-media{position:relative;margin:0 0 18px;overflow:hidden;border-radius:18px;background:linear-gradient(145deg,#f7f9fc,#e9eef5);border:1px solid var(--line,#d9e0e8)}.product-media img{display:block;width:100%;height:300px;object-fit:contain;padding:16px;background:#fff}.product-media figcaption{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;color:var(--muted,#667085);font-size:12px}.photo-placeholder{height:300px;display:grid;align-content:center;gap:8px;padding:24px;text-align:center;color:#526071;background:linear-gradient(145deg,#f8fafc,#e8edf4)}@media(max-width:560px){.view-control{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}.view-control .view-choice{padding-inline:4px;font-size:13px}.photo-grid{grid-template-columns:1fr}.product-media img,.photo-placeholder{height:230px}}
-[hidden]{display:none!important}
 </style>
+<link rel="stylesheet" href="../../assets/css/portal-design-system.css">
 </head>
-<body>
+<body class="portal-tv-page">
 <header class="appbar">
   <div class="brand"><span class="logo" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg></span><span><b>Comparativo de TVs</b><small>Black Friday 2026 · TVs 4K</small></span></div>
   <div class="appbar-actions">
@@ -413,7 +412,7 @@ var TABS=[{id:'tabela',label:'Produtos'},{id:'lojas',label:'Preço por loja'},{i
 
 function buildTabs(){
   var el=document.getElementById('tabs');
-  el.innerHTML=TABS.map(function(t){return '<button role="tab" id="tab-'+t.id+'" aria-selected="'+(t.id===state.tab)+'" data-tab="'+t.id+'">'+esc(t.label)+'</button>';}).join('');
+  el.innerHTML=TABS.map(function(t){return '<button role="tab" id="tab-'+t.id+'" aria-selected="'+(t.id===state.tab)+'" aria-controls="panel-'+t.id+'" tabindex="'+(t.id===state.tab?0:-1)+'" data-tab="'+t.id+'">'+esc(t.label)+'</button>';}).join('');
   el.addEventListener('click',function(e){var b=e.target.closest('button[data-tab]'); if(b){selectTab(b.dataset.tab);}});
 }
 function selectTab(id){
@@ -699,16 +698,16 @@ function toggleTheme(){
 function build(){
   var main=document.getElementById('main');
   var html='';
-  html+='<section class="panel active" id="panel-tabela" aria-labelledby="tab-tabela"><div class="toolrow" id="toolrow-m">'+filtersHtml()
+  html+='<section class="panel active" role="tabpanel" tabindex="0" id="panel-tabela" aria-labelledby="tab-tabela"><div class="toolrow" id="toolrow-m">'+filtersHtml()
     +colsHtml('m')+'</div><div class="countrow"><span class="count" id="master-count"></span><button class="btn infobtn" id="notes-open" type="button" aria-haspopup="dialog" aria-controls="notes-modal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>Notas e legenda</button><div class="view-control" role="group" aria-label="Visualização dos produtos"><button class="btn view-choice" type="button" data-view="compact">▦ <span>Cards</span></button><button class="btn view-choice" type="button" data-view="table">▤ <span>Tabela</span></button><button class="btn view-choice" type="button" data-view="photos">▧ <span>Fotos</span></button></div></div><div class="grid" id="compact-products"></div><div class="tablewrap"><table id="master-table"></table></div></section>';
-  html+='<section class="panel" id="panel-lojas" aria-labelledby="tab-lojas">'
+  html+='<section class="panel" role="tabpanel" tabindex="0" id="panel-lojas" aria-labelledby="tab-lojas">'
     +'<p class="count">Os filtros são os mesmos da aba Produtos e valem para as duas abas. Verde = menor preço da linha entre os preços confirmados; cinza = preço de trecho de busca, de terceiro ou antigo.</p>'
     +'<div class="toolrow" id="toolrow-s">'+colsHtml('s')+'</div><div class="count" id="stores-count"></div><div class="tablewrap"><table id="stores-table"></table></div></section>';
-  html+='<section class="panel" id="panel-destaques" aria-labelledby="tab-destaques"><div class="countrow"><span class="count">Calculado sobre as TVs com preço confirmado e estoque; clique em "Ver em Produtos" para abrir o modelo.</span></div><div class="gpick" id="cards-crit"></div><div class="cards" id="cards-grid"></div><div id="cards-table" hidden></div><h2 class="sech">Recomendações e alertas</h2><div class="cards" id="insights-grid"></div><div id="insights-table" hidden></div></section>';
-  html+='<section class="panel" id="panel-flagships" aria-labelledby="tab-flagships"><div id="flag-controls"></div><div class="countrow"><span class="count" id="flag-count"></span><div class="view-control flagship-views" role="group" aria-label="Visualização dos flagships"><button class="btn view-choice" type="button" data-view="compact">▦ <span>Cards</span></button><button class="btn view-choice" type="button" data-view="table">▤ <span>Tabela</span></button><button class="btn view-choice" type="button" data-view="photos">▧ <span>Fotos</span></button></div></div><div class="grid" id="flag-cards" hidden></div><div class="grid photo-grid" id="flag-photos" hidden></div><div class="tablewrap flagwrap"><table id="flag-table"></table></div><div class="notes" id="flag-notes"></div></section>';
-  html+='<section class="panel" id="panel-prosecontras" aria-labelledby="tab-prosecontras"><p class="lead" id="pc-intro"></p><details class="filters"><summary>Filtros</summary><div class="frow pcbar"><div class="fgroup"><label for="pc-q">Buscar modelo</label><input id="pc-q" type="search" placeholder="ex.: C7K, OLED, Samsung"></div><div class="fgroup"><span class="lbl">Fabricante</span><div class="chips" id="pc-brands"></div></div><div class="fgroup"><span class="lbl">&nbsp;</span><span class="count" id="pc-count"></span></div></div></details><div class="pc-grid" id="pc-grid"></div></section>';
+  html+='<section class="panel" role="tabpanel" tabindex="0" id="panel-destaques" aria-labelledby="tab-destaques"><div class="countrow"><span class="count">Calculado sobre as TVs com preço confirmado e estoque; clique em "Ver em Produtos" para abrir o modelo.</span></div><div class="gpick" id="cards-crit"></div><div class="cards" id="cards-grid"></div><div id="cards-table" hidden></div><h2 class="sech">Recomendações e alertas</h2><div class="cards" id="insights-grid"></div><div id="insights-table" hidden></div></section>';
+  html+='<section class="panel" role="tabpanel" tabindex="0" id="panel-flagships" aria-labelledby="tab-flagships"><div id="flag-controls"></div><div class="countrow"><span class="count" id="flag-count"></span><div class="view-control flagship-views" role="group" aria-label="Visualização dos flagships"><button class="btn view-choice" type="button" data-view="compact">▦ <span>Cards</span></button><button class="btn view-choice" type="button" data-view="table">▤ <span>Tabela</span></button><button class="btn view-choice" type="button" data-view="photos">▧ <span>Fotos</span></button></div></div><div class="grid" id="flag-cards" hidden></div><div class="grid photo-grid" id="flag-photos" hidden></div><div class="tablewrap flagwrap"><table id="flag-table"></table></div><div class="notes" id="flag-notes"></div></section>';
+  html+='<section class="panel" role="tabpanel" tabindex="0" id="panel-prosecontras" aria-labelledby="tab-prosecontras"><p class="lead" id="pc-intro"></p><details class="filters"><summary>Filtros</summary><div class="frow pcbar"><div class="fgroup"><label for="pc-q">Buscar modelo</label><input id="pc-q" type="search" placeholder="ex.: C7K, OLED, Samsung"></div><div class="fgroup"><span class="lbl">Fabricante</span><div class="chips" id="pc-brands"></div></div><div class="fgroup"><span class="lbl">&nbsp;</span><span class="count" id="pc-count"></span></div></div></details><div class="pc-grid" id="pc-grid"></div></section>';
   SECTIONS.forEach(function(s){
-    html+='<section class="panel static-wrap" id="panel-'+s.id+'" aria-labelledby="tab-'+s.id+'"><h2>'+esc(s.title)+'</h2>'+s.html+'</section>';
+    html+='<section class="panel static-wrap" role="tabpanel" tabindex="0" id="panel-'+s.id+'" aria-labelledby="tab-'+s.id+'"><h2>'+esc(s.title)+'</h2>'+s.html+'</section>';
   });
   main.innerHTML=html;
   bindFilters(main);
@@ -764,7 +763,7 @@ function initInfo(){
     if(tv) open(btn,'Ficha técnica · '+tv.name,specHtml(tv));
   });
   var projectInfo=document.getElementById('project-info-open');
-  if(projectInfo) projectInfo.addEventListener('click',function(){ open(this,'Informações desta página','<section class="nsec"><h3>Versão</h3><p><strong>v010</strong></p></section><section class="nsec"><h3>Última atualização</h3><p>'+esc(formatUpdated(DATA.meta.updatedAt))+'</p></section><section class="nsec"><h3>Autores</h3><p>Tony Caravana e Copilot</p></section>'); });
+  if(projectInfo) projectInfo.addEventListener('click',function(){ open(this,'Informações desta página','<section class="nsec"><h3>Versão</h3><p><strong>v011</strong></p></section><section class="nsec"><h3>Última atualização</h3><p>'+esc(formatUpdated(DATA.meta.updatedAt))+'</p></section><section class="nsec"><h3>Autores</h3><p>Tony Caravana e Copilot</p></section>'); });
   function line(label,t,html,id){ return '<div class="infoline"><button class="infobig" type="button" id="'+id+'" aria-haspopup="dialog" aria-controls="info-modal" aria-label="'+esc(label)+'" title="'+esc(label)+'">i</button><span class="lbl">'+esc(label)+'</span></div>'; }
   var sec=DATA.sections.filter(function(x){return x.id==='tecnologias';})[0];
   var m=sec&&sec.html.match(CRIT_RE), gp=document.getElementById('panel-tecnologias');
@@ -1211,5 +1210,6 @@ var ft=document.getElementById('flag-table');
 if(ft)new MutationObserver(function(){sync()}).observe(ft,{childList:true});
 })();
 </script>
+<script src="../../assets/js/portal-a11y.js"></script>
 </body>
 </html>

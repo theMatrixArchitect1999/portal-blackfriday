@@ -1,5 +1,23 @@
 # Release notes
 
+## v011 — 29/11/2026
+
+### Design system compartilhado
+
+- CSS compartilhado para header, Voltar, containers, abas, filtros, modos de visualização, cards, tabelas, badges e modais.
+- Navegação de abas padronizada com roving tabindex, `aria-controls`, Arrow/Home/End e foco visível.
+- Home usa 1/2/3 colunas; categorias usam controles mínimos de 44 px em mobile.
+- Validado nas 8 páginas (Home + 7 categorias) em 390/768/1365/1920 px, sem overflow.
+
+### Histórico de preços (Zoom)
+
+- Mapa manual exato em `admin/zoom-map.json`; sem associação fuzzy.
+- Coletor `admin/atualizar-historico-zoom.mjs`: endpoint Zoom, 12 meses, limite de 1 req/s, timeout, cache local, status/confiabilidade e pontos compactados.
+- Quatro históricos demonstrativos coletados: LG 13993919, Samsung Essential S3 13994332, Galaxy S25 Ultra 13564531 e Kindle 12483228.
+- Kindle (11ª geração, 16 GB, 6") correspondido ao portal: 80 mudanças, R$ 467,10–899,00; atual R$ 683,05.
+- Botão `$` e modal com alternância 6 meses/1 ano, cartões de mínimo/máximo/atual, SVG de degraus e link/fonte Zoom, sem CDN.
+- Aviso: menor preço diário observado pelo Zoom; ofertas Amazon permanecem excluídas das recomendações.
+
 ## v010 — 29/11/2026
 
 ### Fotos oficiais das TVs

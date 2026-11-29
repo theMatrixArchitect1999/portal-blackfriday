@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "provider": "Zoom",
+  "endpoint": "https://api-v1.zoom.com.br/restql/run-query/sherlock/product_price_history/1",
+  "period": "months",
+  "amount": 12,
+  "entries": [
+    {
+      "sku": "lg-50au801c0sa",
+      "zoomProductId": "13993919",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-led-50-lg-4k-50au801c0sa",
+      "brand": "LG",
+      "model": "Smart TV LED 50 LG 4K 50AU801C0SA",
+      "portalMatch": null,
+      "notes": [
+        "Match manual exato demonstrado; a amostra do portal não contém a TV de 50 polegadas."
+      ]
+    },
+    {
+      "sku": "samsung-essential-s3-27",
+      "zoomProductId": "13994332",
+      "zoomUrl": "https://www.zoom.com.br/monitor/monitor-ips-27-samsung-essential-s3",
+      "brand": "Samsung",
+      "model": "Monitor IPS 27 Samsung Essential S3",
+      "portalMatch": null,
+      "notes": [
+        "Match manual exato demonstrado; o portal contém apenas a variante Essential S3 de 32 polegadas."
+      ]
+    },
+    {
+      "sku": "samsung-galaxy-s25-ultra-256gb",
+      "zoomProductId": "13564531",
+      "zoomUrl": "https://www.zoom.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb",
+      "brand": "Samsung",
+      "model": "Celular Samsung Galaxy S25 Ultra 5G 256GB 12 GB",
+      "portalMatch": null,
+      "notes": [
+        "Match manual exato demonstrado; o portal compara o Galaxy S26 Ultra, não o S25 Ultra."
+      ]
+    },
+    {
+      "sku": "amazon-kindle-16gb-6-2024",
+      "zoomProductId": "12483228",
+      "zoomUrl": "https://www.zoom.com.br/leitor-de-livro-digital/e-reader-kindle-16-gb-6-11-geracao-kindle",
+      "brand": "Amazon",
+      "model": "Kindle 16 GB 6\"",
+      "portalMatch": {
+        "dataFile": "categorias/ereaders/dados.json",
+        "collection": "products",
+        "id": "kindle-2024",
+        "identity": {
+          "brand": "Amazon",
+          "model": "Kindle (16 GB, 2024)",
+          "storage": 16,
+          "screenSize": 6
+        }
+      },
+      "notes": [
+        "Correspondência manual exata: Kindle de 11ª geração, 16 GB e tela de 6 polegadas."
+      ]
+    }
+  ]
+}

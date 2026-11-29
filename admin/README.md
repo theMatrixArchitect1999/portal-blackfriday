@@ -14,6 +14,21 @@ administrativo.
   estado da sessão e evidências do que funciona público ou autenticado.
 - `sincronizar-dados.mjs`: sincroniza cada `dados.json` com o JSON embutido da página,
   preservando o funcionamento offline.
+- `zoom-map.json`: mapa versionado de correspondências manuais exatas entre produtos
+  do Zoom e itens do portal. Entradas sem `portalMatch` são apenas demonstrativas.
+- `atualizar-historico-zoom.mjs`: coleta o histórico de 12 meses do endpoint Zoom,
+  limita a uma requisição por segundo, usa cache local, compacta pontos de mudança e
+  atualiza somente as correspondências exatas declaradas no mapa.
+
+## Histórico Zoom
+
+1. Testar sem escrever: `node admin/atualizar-historico-zoom.mjs --dry-run`.
+2. Atualizar com segurança: `node admin/atualizar-historico-zoom.mjs`.
+3. Sincronizar o JSON incorporado: `node admin/sincronizar-dados.mjs`.
+
+Cada `priceHistory` registra `source`, `sourceUrl`, `date`, `currency`, `productId`,
+`periodMonths`, `status`, `confidence`, `notes`, pontos, cobertura, mínimo, máximo e
+valor atual. A execução não tenta localizar correspondências fuzzy.
 
 ## Fluxo atual por prompt
 
