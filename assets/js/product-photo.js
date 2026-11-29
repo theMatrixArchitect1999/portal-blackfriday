@@ -97,7 +97,8 @@
     Array.prototype.forEach.call(root.querySelectorAll('table tbody tr'), function (row) {
       var item = resolveItem(row);
       var first = row.querySelector('td:first-child');
-      if (first) addButton(first, item);
+      var target = row.querySelector('.product-actions') || first;
+      if (target) addButton(target, item);
     });
   }
 

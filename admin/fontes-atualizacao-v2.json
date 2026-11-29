@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-11-29T17:48:00-03:00",
+  "generatedAt": "2026-11-29T17:35:00-03:00",
   "scope": "personal",
   "repository": "theMatrixArchitect1999/portal-blackfriday",
   "policy": {
@@ -297,6 +297,15 @@
       "domains": [
         "remarkable.com"
       ]
+    },
+    {
+      "id": "provider-i-dell-com",
+      "name": "Dell Brasil",
+      "kind": "manufacturer",
+      "domains": [
+        "dell.com",
+        "i.dell.com"
+      ]
     }
   ],
   "channels": [
@@ -586,6 +595,14 @@
       "kind": "direct",
       "label": "direct",
       "market": "BR/global",
+      "accessMode": "public"
+    },
+    {
+      "id": "channel-dell-br-monitores",
+      "providerId": "provider-i-dell-com",
+      "kind": "manufacturer-store",
+      "label": "Dell Brasil - Monitores",
+      "market": "BR",
       "accessMode": "public"
     }
   ],
@@ -15944,6 +15961,500 @@
         "state": "manual_observation",
         "notes": "stub-v2; not enabled"
       }
+    },
+    {
+      "id": "source-dell-416",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-32-s3225qs/s3225qs_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-417",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-27-u2725qe/u2725qe_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-418",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-27-p2725qe/p2725qe_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-419",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-usb-c-s2725qc/s2725qc_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-420",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-s2725qs/s2725qs_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-421",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-27-4k-qd-oled-aw2725q/aw2725q_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-422",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-alienware-de-27-4k-com-resolução-dupla-nativa-aw2725qf/aw2725qf_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-423",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-curvo-alienware-32-4k-240hz-qd-oled-aw3225qf/aw3225qf_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-424",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-32-p3225qe/p3225qe/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-425",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-32-u3225qe/u3225qe_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-426",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-oled-4k-alienware-32-aw3226q/aw3226q_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-427",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-usb-c-dell-s-32-s3225qc/s3225qc_monitor/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
+    },
+    {
+      "id": "source-dell-428",
+      "providerId": "provider-i-dell-com",
+      "channelId": "channel-dell-br-monitores",
+      "roles": [
+        "specification",
+        "offer",
+        "image"
+      ],
+      "endpoint": {
+        "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-ultrasharp-32-4k-qd-oled-u3226q/u3226q/-",
+        "pageKind": "product",
+        "urlPatterns": []
+      },
+      "access": {
+        "mode": "public",
+        "humanGateOn": [
+          "captcha",
+          "blocked"
+        ],
+        "secretRef": null
+      },
+      "collector": {
+        "adapterId": "manual-browser",
+        "adapterVersion": 1,
+        "selectorSetId": null,
+        "enabled": false,
+        "retryPolicy": {
+          "maxAttempts": 1,
+          "backoffMs": 0
+        }
+      },
+      "lastObserved": {
+        "at": "2026-11-29T17:35:00-03:00",
+        "state": "manual_observation",
+        "notes": "Preço/ficha/imagem oficial Dell confirmados."
+      }
     }
   ],
   "products": [
@@ -17982,12 +18493,17 @@
       "categoryId": "monitores",
       "brand": "Dell",
       "model": "S3225QS",
-      "market": "n_i",
+      "market": "Brasil",
       "variants": [
         {
           "id": "monitores-dell-s3225qs-default",
-          "sku": null,
-          "attributes": {}
+          "sku": "DELL-S3225QS",
+          "attributes": {
+            "size": 32,
+            "resolution": "4K",
+            "panel": "VA",
+            "hz": 120
+          }
         }
       ]
     },
@@ -18842,6 +19358,234 @@
           "id": "ereaders-huawei-matepad-paper-default",
           "sku": null,
           "attributes": {}
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-u2725qe",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "UltraSharp U2725QE",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-u2725qe-default",
+          "sku": "DELL-U2725QE",
+          "attributes": {
+            "size": 27,
+            "resolution": "4K",
+            "panel": "IPS Black",
+            "hz": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-p2725qe",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "Pro P2725QE",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-p2725qe-default",
+          "sku": "DELL-P2725QE",
+          "attributes": {
+            "size": 27,
+            "resolution": "4K",
+            "panel": "IPS",
+            "hz": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-s2725qc",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "S2725QC USB-C",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-s2725qc-default",
+          "sku": "DELL-S2725QC",
+          "attributes": {
+            "size": 27,
+            "resolution": "4K",
+            "panel": "IPS",
+            "hz": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-s2725qs",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "S2725QS",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-s2725qs-default",
+          "sku": "DELL-S2725QS",
+          "attributes": {
+            "size": 27,
+            "resolution": "4K",
+            "panel": "IPS",
+            "hz": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-alienware-aw2725q",
+      "categoryId": "monitores",
+      "brand": "Alienware",
+      "model": "AW2725Q",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-alienware-aw2725q-default",
+          "sku": "ALIENWARE-AW2725Q",
+          "attributes": {
+            "size": 27,
+            "resolution": "4K",
+            "panel": "QD-OLED",
+            "hz": 240
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-alienware-aw2725qf",
+      "categoryId": "monitores",
+      "brand": "Alienware",
+      "model": "AW2725QF",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-alienware-aw2725qf-default",
+          "sku": "ALIENWARE-AW2725QF",
+          "attributes": {
+            "size": 27,
+            "resolution": "4K",
+            "panel": "IPS",
+            "hz": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-alienware-aw3225qf",
+      "categoryId": "monitores",
+      "brand": "Alienware",
+      "model": "AW3225QF",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-alienware-aw3225qf-default",
+          "sku": "ALIENWARE-AW3225QF",
+          "attributes": {
+            "size": 32,
+            "resolution": "4K",
+            "panel": "QD-OLED",
+            "hz": 240
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-p3225qe",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "Pro P3225QE",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-p3225qe-default",
+          "sku": "DELL-P3225QE",
+          "attributes": {
+            "size": 32,
+            "resolution": "4K",
+            "panel": "IPS",
+            "hz": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-u3225qe",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "UltraSharp U3225QE",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-u3225qe-default",
+          "sku": "DELL-U3225QE",
+          "attributes": {
+            "size": 32,
+            "resolution": "4K",
+            "panel": "IPS Black",
+            "hz": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-alienware-aw3226q",
+      "categoryId": "monitores",
+      "brand": "Alienware",
+      "model": "AW3226Q",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-alienware-aw3226q-default",
+          "sku": "ALIENWARE-AW3226Q",
+          "attributes": {
+            "size": 32,
+            "resolution": "4K",
+            "panel": "OLED",
+            "hz": 165
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-s3225qc",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "S3225QC USB-C",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-s3225qc-default",
+          "sku": "DELL-S3225QC",
+          "attributes": {
+            "size": 32,
+            "resolution": "4K",
+            "panel": "QD-OLED",
+            "hz": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitores-dell-u3226q",
+      "categoryId": "monitores",
+      "brand": "Dell",
+      "model": "UltraSharp U3226Q",
+      "market": "Brasil",
+      "variants": [
+        {
+          "id": "monitores-dell-u3226q-default",
+          "sku": "DELL-U3226Q",
+          "attributes": {
+            "size": 32,
+            "resolution": "4K",
+            "panel": "QD-OLED",
+            "hz": 120
+          }
         }
       ]
     }
@@ -22013,6 +22757,149 @@
       "accessed": "2026-11-29",
       "fallback": "Foto oficial n/i",
       "storage": "metadata-only"
+    },
+    {
+      "id": "asset-monitores-dell-s3225qs",
+      "type": "official-product-image",
+      "productId": "monitores-dell-s3225qs",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/s-series/s3225qs/media-gallery/monitor-s3225qs-c-gray-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=932&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-32-s3225qs/s3225qs_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-u2725qe",
+      "type": "official-product-image",
+      "productId": "monitores-dell-u2725qe",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u2725qe/media-gallery/monitor-ultrasharp-u2725qe-gy-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=906&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-27-u2725qe/u2725qe_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-p2725qe",
+      "type": "official-product-image",
+      "productId": "monitores-dell-p2725qe",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/p-series/p2725qe/mg/monitor-p2725qe-pro-plus-c-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=906&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-27-p2725qe/p2725qe_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-s2725qc",
+      "type": "official-product-image",
+      "productId": "monitores-dell-s2725qc",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/s-series/s2725qc/media-gallery/monitor-s2725qc-gray-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=892&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-usb-c-s2725qc/s2725qc_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-s2725qs",
+      "type": "official-product-image",
+      "productId": "monitores-dell-s2725qs",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/s-series/s2725qs/media-gallery/monitor-s2725qs-gray-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=892&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-s2725qs/s2725qs_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-alienware-aw2725q",
+      "type": "official-product-image",
+      "productId": "monitores-alienware-aw2725q",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/alienware/aw2725q/media-gallery/monitor-aw2725q-black-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1286&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-27-4k-qd-oled-aw2725q/aw2725q_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-alienware-aw2725qf",
+      "type": "official-product-image",
+      "productId": "monitores-alienware-aw2725qf",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/alienware/aw2725qf/media-gallery/monitor-alienware-aw2725qf-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1076&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-alienware-de-27-4k-com-resolução-dupla-nativa-aw2725qf/aw2725qf_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-alienware-aw3225qf",
+      "type": "official-product-image",
+      "productId": "monitores-alienware-aw3225qf",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/aw-series/aw3225qf/media-gallery/monitor-alienware-aw3225qf-white-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=804&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-curvo-alienware-32-4k-240hz-qd-oled-aw3225qf/aw3225qf_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-p3225qe",
+      "type": "official-product-image",
+      "productId": "monitores-dell-p3225qe",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/p-series/p3225qe/mg/monitor-p3225qe-pro-plus-c-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=910&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-32-p3225qe/p3225qe/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-u3225qe",
+      "type": "official-product-image",
+      "productId": "monitores-dell-u3225qe",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u3225qe/media-gallery/monitor-ultrasharp-u3225qe-gy-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=944&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-32-u3225qe/u3225qe_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-alienware-aw3226q",
+      "type": "official-product-image",
+      "productId": "monitores-alienware-aw3226q",
+      "url": "https://i.dell.com/assetlink/img/global/monitor-aw3226q-black-gallery-1-dl2apn-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=898&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-oled-4k-alienware-32-aw3226q/aw3226q_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-s3225qc",
+      "type": "official-product-image",
+      "productId": "monitores-dell-s3225qc",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/s-series/s3225qc/media-gallery/monitor-s3225qc-c-gray-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=864&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-usb-c-dell-s-32-s3225qc/s3225qc_monitor/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
+    },
+    {
+      "id": "asset-monitores-dell-u3226q",
+      "type": "official-product-image",
+      "productId": "monitores-dell-u3226q",
+      "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u3226q/mg/monitor-ultrasharp-u3226q-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=908&qlt=100,0&resMode=sharp2",
+      "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-ultrasharp-32-4k-qd-oled-u3226q/u3226q/-",
+      "providerId": "provider-i-dell-com",
+      "rightsStatus": "confirmed",
+      "accessed": "2026-11-29",
+      "notes": "Imagem oficial no CDN Dell associada à página de produto."
     }
   ],
   "runs": []

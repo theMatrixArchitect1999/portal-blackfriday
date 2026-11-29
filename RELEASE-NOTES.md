@@ -1,5 +1,18 @@
 # Release notes
 
+## v013 — 29/11/2026
+
+### Dell e Alienware 4K/4K+
+
+- Categoria Monitores ampliada para 23 modelos, com 13 Dell/Alienware oficiais de 27 e 32 polegadas em 4K.
+- Incluídos UltraSharp, Pro, Dell S e Alienware: 6 modelos de 27" e 7 de 32".
+- 13/13 imagens oficiais validadas no CDN Dell como `image/png`.
+- Preços, painel, resolução, Hz e oferta direta atualizados; 6K Dell ficou fora do recorte porque os modelos vendidos são de 51,5".
+- Sem duplicar os Dell S3225QS/U3225QE já existentes; a ficha foi atualizada.
+- Manifesto de fontes v2 recebeu os 13 produtos, fontes e assets oficiais.
+- Preço por loja da categoria Monitores ganhou produto em 2 linhas: tags e ícones lado a lado; tabela interna rolável sem comprimir as colunas.
+- TVs: “Só essenciais” e estado inicial da aba Preço por loja mostram apenas Sistema, Menor preço e Loja oficial.
+
 ## v012 — 29/11/2026
 
 ### Foto rápida em Produtos

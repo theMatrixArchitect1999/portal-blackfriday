@@ -394,7 +394,7 @@ var OSES=['Google TV','Tizen','webOS','VIDAA','Titan OS','Fire TV','Roku TV','n/
 
 var state={tab:'tabela', q:'', brands:new Set(), techs:new Set(), hzMin:0, priceMax:MAXP, nitsMin:0,
   ambilight:false, confirmed:false, installMin:0, sortKey:'bestPrice', sortDir:1,
-  sortKeyStore:'bestPrice', sortDirStore:1, hiddenMaster:new Set(['lineName']), hiddenStore:new Set(), sizes:new Set(), flagship:false, avail:'', seller:'', condition:'', oses:new Set(), lines:new Set()};
+  sortKeyStore:'bestPrice', sortDirStore:1, hiddenMaster:new Set(['lineName']), hiddenStore:new Set(['s:Amazon','s:Kabum','s:Americanas','s:Fast Shop','s:Magalu (via Zoom)','s:Mercado Livre','s:Carrefour (trecho)','s:AliExpress']), sizes:new Set(), flagship:false, avail:'', seller:'', condition:'', oses:new Set(), lines:new Set()};
 var SIZES=[...new Set(TVS.map(function(t){return t.size||65;}))].sort(function(a,b){return a-b;});
 
 var SECTIONS=DATA.sections.filter(function(s){return ['resumo','c6k-a400m','p7k-c7k','prosecontras'].indexOf(s.id)<0;});
@@ -417,7 +417,7 @@ function selectTab(id){
 }
 
 
-var COLS_KEY='tv65cols-v1';
+var COLS_KEY='tv65cols-v2';
 function loadCols(){
   try{ var raw=localStorage.getItem(COLS_KEY); if(!raw) return; var o=JSON.parse(raw);
     state.hiddenMaster=new Set((o.m||[]).filter(function(k){return MASTER_COLS.some(function(c){return c.k===k&&k!=='name';});}));
@@ -435,7 +435,7 @@ function colsHtml(kind){
    +colItems(kind).map(function(i){return '<label class="check chipcheck"><input type="checkbox" data-cols="'+kind+'" data-ck="'+esc(i.k)+'" checked> '+esc(i.label)+'</label>';}).join('')
    +'</div><div><button class="btn" data-colsact="'+kind+':all">Mostrar todas</button> <button class="btn" data-colsact="'+kind+':min">Só essenciais</button></div></div></details>';
 }
-var ESSENTIAL={m:['size','techGroup','hzNum','nitsNum','bestPrice','installmentsMax'], s:['bestPrice','s:Amazon','s:Loja oficial','s:Kabum','s:Americanas','s:Fast Shop']};
+var ESSENTIAL={m:['size','techGroup','hzNum','nitsNum','bestPrice','installmentsMax'], s:['os','bestPrice','s:Loja oficial']};
 function colsAct(kind,act){
   var set=kind==='m'?state.hiddenMaster:state.hiddenStore;
   set.clear();
