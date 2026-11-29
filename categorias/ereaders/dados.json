@@ -6,7 +6,19 @@
     "scope": "Kindle, Kobo, PocketBook e dispositivos de leitura/escrita premium. Brasil prevalece; modelos globais entram apenas quando justificam importação ou comparação técnica.",
     "note": "Preços são instantâneos e, quando não puderam ser confirmados sem selecionar oferta, foram marcados n/i. Valores em USD não incluem impostos, frete, câmbio ou desembaraço no Brasil. Confirme variante, CEP, vendedor, garantia e condição no carrinho.",
     "method": "Prioridade a páginas oficiais e storefronts/lojas brasileiras. Dado ausente não foi estimado. Mercado global é identificado por produto/loja e nunca tratado como custo nacional.",
-    "updatedAt": "2026-11-29T11:41:44.967-03:00"
+    "updatedAt": "2026-11-29T11:41:44.967-03:00",
+    "imagePolicy": {
+      "priority": "manufacturer-page-or-official-cdn",
+      "publishOnlyConfirmed": true,
+      "pendingRender": "Foto oficial n/i",
+      "sourceMetadata": "og:image or documented official product page",
+      "accessed": "2026-11-29"
+    },
+    "imageSummary": {
+      "confirmed": 6,
+      "pending": 7,
+      "total": 13
+    }
   },
   "sources": [
     {
@@ -113,7 +125,15 @@
       "cons": [
         "Sem resistência à água e sem caneta",
         "Ecossistema fechado para compras; EPUB requer conversão/envio"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kindle-paperwhite-2024",
@@ -174,7 +194,15 @@
       "cons": [
         "Sem armazenamento expansível nem caneta",
         "Compra e sincronização centradas no ecossistema Kindle"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kindle-paperwhite-signature-2024",
@@ -235,7 +263,15 @@
       "cons": [
         "Prêmio alto por recursos que não ampliam a qualidade de texto",
         "Sem caneta e com ecossistema Kindle fechado"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kindle-colorsoft-signature",
@@ -296,7 +332,15 @@
       "cons": [
         "Cor E Ink sacrifica densidade e vivacidade",
         "Ecossistema fechado; ainda sem escrita à mão"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kindle-scribe-2024",
@@ -357,7 +401,15 @@
       "cons": [
         "Grande, sem IPX8 e não substitui leitor compacto",
         "Compra e anotações mais limitadas fora do ecossistema Kindle"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kobo-clara-bw",
@@ -419,7 +471,15 @@
       "cons": [
         "Sem caneta e com tela pequena para PDFs",
         "Áudio depende de audiobooks Kobo por Bluetooth"
-      ]
+      ],
+      "image": {
+        "url": "https://ereader.kobo.com/cdn/shop/products/1-Spa-BW-EN-Device_Front_1080x1080_c775875b-0b4d-4867-9831-6df68d9f3347_1200x1200.png?v=1710271894",
+        "source": "https://ereader.kobo.com/en-us/products/kobo-clara-bw",
+        "label": "Imagem principal oficial — Kobo Clara BW",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kobo-clara-colour",
@@ -480,7 +540,15 @@
       "cons": [
         "Cor E Ink menos definida que monocromático",
         "16 GB e sem caneta"
-      ]
+      ],
+      "image": {
+        "url": "https://ereader.kobo.com/cdn/shop/files/1-Dual_Device-UK-ANZ_1080x1080_8783d29f-1db3-4f71-a028-fabe94de4892_1200x1200.png?v=1757384449",
+        "source": "https://ereader.kobo.com/en-us/products/kobo-clara-colour",
+        "label": "Imagem principal oficial — Kobo Clara Colour",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kobo-libra-colour",
@@ -542,7 +610,15 @@
       "cons": [
         "Cor com menor densidade; caneta custa à parte",
         "Bateria e preço variam muito conforme rede, luz e uso"
-      ]
+      ],
+      "image": {
+        "url": "https://ereader.kobo.com/cdn/shop/files/1-DualDevice-EN_1080x1080_1129690c-c247-4181-9604-8e23e0a7e805_1200x1200.png?v=1758206530",
+        "source": "https://ereader.kobo.com/en-us/products/kobo-libra-colour",
+        "label": "Imagem principal oficial — Kobo Libra Colour",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "kobo-elipsa-2e",
@@ -603,7 +679,15 @@
       "cons": [
         "227 ppi e 390 g",
         "Sem resistência à água e sem experiência de apps"
-      ]
+      ],
+      "image": {
+        "url": "https://ereader.kobo.com/cdn/shop/files/EN_1-DeviceStylus_1080x1080_53a86b3b-c85a-4a4e-bfdd-716f681632d0_1200x1200.jpg?v=1729015645",
+        "source": "https://ereader.kobo.com/en-us/products/kobo-elipsa-2e",
+        "label": "Imagem principal oficial — Kobo Elipsa 2E",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "pocketbook-verse-pro",
@@ -665,7 +749,15 @@
       "cons": [
         "Garantia/importação dependem do vendedor",
         "Sem caneta"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "onyx-boox-note-air4-c",
@@ -728,7 +820,15 @@
       "cons": [
         "Sem IPX8; complexidade de apps e atualizações",
         "Importação pode adicionar impostos e suporte limitado"
-      ]
+      ],
+      "image": {
+        "url": "https://shop.boox.com/cdn/shop/files/1_295503b0-e1e5-4492-9693-a843c282e4ba_grande.jpg?v=1729236227",
+        "source": "https://shop.boox.com/products/noteair4c",
+        "label": "Imagem principal oficial — Onyx Boox Note Air4 C",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "remarkable-paper-pro",
@@ -790,7 +890,15 @@
       "cons": [
         "Sem apps gerais, áudio ou IPX8",
         "Preço alto e acesso ao Brasil sem garantia oficial clara"
-      ]
+      ],
+      "image": {
+        "url": "https://cdn.sanity.io/images/xpujt61d/production/76bda69e2950e47c48eef7a435623920aefd5d0b-1200x630.jpg?fit=max&w=1200&fm=jpg&q=75",
+        "source": "https://remarkable.com/products/remarkable-paper/pro",
+        "label": "Imagem principal oficial — reMarkable Paper Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "huawei-matepad-paper",
@@ -851,7 +959,15 @@
       "cons": [
         "Produto legado sem oferta oficial confirmada",
         "227 ppi, sem cor e risco de suporte/software"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     }
   ],
   "insights": [

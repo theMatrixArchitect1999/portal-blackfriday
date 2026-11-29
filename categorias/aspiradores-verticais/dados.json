@@ -8,7 +8,19 @@
     "note": "Pa mede sucção declarada; AW e W são métricas diferentes e não devem ser convertidas entre si. Autonomia, temperatura e peso são valores de laboratório/fabricante. Preços dependem de CEP, cupom, cor, voltagem e vendedor.",
     "updatedAt": "2026-11-29T11:41:00-03:00",
     "timeZone": "America/Sao_Paulo",
-    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)"
+    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)",
+    "imagePolicy": {
+      "priority": "manufacturer-page-or-official-cdn",
+      "publishOnlyConfirmed": true,
+      "pendingRender": "Foto oficial n/i",
+      "sourceMetadata": "og:image or documented official product page",
+      "accessed": "2026-11-29"
+    },
+    "imageSummary": {
+      "confirmed": 5,
+      "pending": 7,
+      "total": 12
+    }
   },
   "products": [
     {
@@ -66,7 +78,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/roborock-f25-ace",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "roborock-f25-alt",
@@ -122,7 +142,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/roborock-f25-alt",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "roborock-f25",
@@ -178,7 +206,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/roborock-f25",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dreame-h15-pro-heat",
@@ -235,7 +271,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h15-pro-heat",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0302/5276/1220/files/Wide_Angle-Main_Image_h15ph-1.jpg?v=1788406985",
+        "source": "https://global.dreametech.com/products/dreame-h15-pro-heat",
+        "label": "Imagem principal oficial — Dreame H15 Pro Heat",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dreame-h15-pro",
@@ -292,7 +336,15 @@
           "sourceUrl": "https://www.amazon.com.br/s?k=Dreame+H15+Pro",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0302/5276/1220/files/h15_pro_wide_angle_main_body.jpg?v=1746536824",
+        "source": "https://global.dreametech.com/products/dreame-h15-pro",
+        "label": "Imagem principal oficial — Dreame H15 Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dreame-h14-pro",
@@ -348,7 +400,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h14-pro",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0302/5276/1220/files/wide_angle_h14pro1.jpg?v=1749026004",
+        "source": "https://global.dreametech.com/products/h14-pro",
+        "label": "Imagem principal oficial — Dreame H14 Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dreame-h13-pro",
@@ -404,7 +464,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h13-pro",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dreame-h12-pro",
@@ -460,7 +528,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h12-pro",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "xiaomi-truclean-w20",
@@ -517,7 +593,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/xiaomi-truclean-w20",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://i02.appmifile.com/626_operatorx_operatorx_opx/27/06/2024/2f0ecaa7d537be1d91f485846fad1b92.png",
+        "source": "https://www.mi.com/global/product/xiaomi-truclean-w20-wet-dry-vacuum/",
+        "label": "Imagem principal oficial — Xiaomi Truclean W20 Wet Dry Vacuum",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "xiaomi-vacuum-g20-max",
@@ -571,7 +655,15 @@
           "sourceUrl": "https://lista.mercadolivre.com.br/xiaomi-g20-max",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://i02.appmifile.com/230_operatorx_operatorx_opx/30/07/2024/11be0f7513bb7ee58e2dd93b9b653a92.png",
+        "source": "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20-max/",
+        "label": "Imagem principal oficial — Xiaomi Vacuum Cleaner G20 Max",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "wap-floor-cleaner-mob",
@@ -628,7 +720,15 @@
           "sourceUrl": "https://loja.wap.ind.br/",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "samsung-bespoke-jet-ai",
@@ -686,7 +786,15 @@
           "channelLabel": "Samsung Shop",
           "authRequired": false
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     }
   ]
 }

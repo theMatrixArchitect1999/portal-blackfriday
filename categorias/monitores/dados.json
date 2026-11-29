@@ -8,7 +8,19 @@
     "method": "Somente valores publicados em lojas brasileiras ou páginas oficiais brasileiras foram registrados. Um dado ausente foi marcado como n/i. sellerType e condition são informados apenas quando a fonte ou o vendedor permite confirmá-los; caso contrário são n_i.",
     "updatedAt": "2026-11-29T14:19:00-03:00",
     "timeZone": "America/Sao_Paulo",
-    "updatedAtLabel": "29/11/2026 às 14:19 (Brasília)"
+    "updatedAtLabel": "29/11/2026 às 14:19 (Brasília)",
+    "imagePolicy": {
+      "priority": "manufacturer-page-or-official-cdn",
+      "publishOnlyConfirmed": true,
+      "pendingRender": "Foto oficial n/i",
+      "sourceMetadata": "og:image or documented official product page",
+      "accessed": "2026-11-29"
+    },
+    "imageSummary": {
+      "confirmed": 1,
+      "pending": 11,
+      "total": 12
+    }
   },
   "sources": [
     {
@@ -99,7 +111,15 @@
       "cons": [
         "Full HD em 32 pol. tem menor densidade aparente",
         "Apenas HDMI/VGA confirmados; ergonomia, HDR e tempo de resposta n/i"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "superframe-ultra-32",
@@ -157,7 +177,15 @@
       "cons": [
         "Full HD em 32 pol.",
         "Curvatura, gama, brilho e certificação HDR n/i"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "samsung-essential-s3",
@@ -215,7 +243,15 @@
       "cons": [
         "Limitado a 75 Hz",
         "Full HD; HDR, ergonomia, áudio e resposta n/i"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "brx-xtreme-32",
@@ -273,7 +309,15 @@
       "cons": [
         "Full HD em 32 pol.",
         "HDR, Adaptive-Sync, brilho e ergonomia n/i"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "lg-32ur500k-b",
@@ -332,7 +376,15 @@
       "cons": [
         "60 Hz",
         "Ajuste confirmado apenas de inclinação; indisponível na oferta consultada"
-      ]
+      ],
+      "image": {
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/monitores/32ur500k-b/gallery-new/450.jpg",
+        "source": "https://www.lg.com/br/monitores/monitores-uhd-4k/32ur500k-b/",
+        "label": "Imagem principal oficial — LG UltraFine 32UR500K-B",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dell-s3225qs",
@@ -389,7 +441,15 @@
       "cons": [
         "HDR e portas n/i na fonte consultada",
         "Preço superior aos modelos 4K de 60 Hz"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "asus-proart-pa329cdv",
@@ -450,7 +510,15 @@
       "cons": [
         "Maior preço da amostra",
         "Brilho, contraste e resposta são números comerciais; não há teste independente citado"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dell-ultrasharp-u3225qe",
@@ -507,7 +575,15 @@
       "cons": [
         "Preço brasileiro atual n/i",
         "Portas, áudio, ergonomia e garantia n/i"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "samsung-viewfinity-s7-32-vip",
@@ -569,7 +645,15 @@
       "cons": [
         "SKU e ficha completa precisam ser confirmados",
         "Cupom, frete e elegibilidade devem ser validados no carrinho"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "samsung-odyssey-oled-g8-32-4k-vip",
@@ -631,7 +715,15 @@
       "cons": [
         "SKU e ficha completa precisam ser confirmados",
         "Cupom, frete e elegibilidade devem ser validados no carrinho"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "samsung-odyssey-g8-32-6k-vip",
@@ -693,7 +785,15 @@
       "cons": [
         "SKU e ficha completa precisam ser confirmados",
         "Cupom, frete e elegibilidade devem ser validados no carrinho"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "samsung-odyssey-g5-32-vip",
@@ -755,7 +855,15 @@
       "cons": [
         "SKU e ficha completa precisam ser confirmados",
         "Cupom, frete e elegibilidade devem ser validados no carrinho"
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     }
   ],
   "insights": [

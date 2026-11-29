@@ -21,6 +21,18 @@
         "access": "login-required",
         "rule": "Não consultado sem login; URL, preço e elegibilidade não foram inventados."
       }
+    },
+    "imagePolicy": {
+      "priority": "manufacturer-page-or-official-cdn",
+      "publishOnlyConfirmed": true,
+      "pendingRender": "Foto oficial n/i",
+      "sourceMetadata": "og:image or documented official product page",
+      "accessed": "2026-11-29"
+    },
+    "imageSummary": {
+      "confirmed": 13,
+      "pending": 3,
+      "total": 16
     }
   },
   "sources": [
@@ -201,7 +213,15 @@
           "note": "128 GB, Wi-Fi, vidro convencional; disponível para consulta, data e estoque a confirmar."
         }
       ],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://www.apple.com/v/ipad-mini/a/images/meta/ipad_mini_specs__b54mom6nhuxe_og.png?202611060504",
+        "source": "https://www.apple.com/br/ipad-mini/specs/",
+        "label": "Imagem principal oficial — Apple iPad mini (A20 Pro)",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "apple-ipad-air-11-m4",
@@ -272,7 +292,15 @@
           "note": "11 polegadas, 128 GB, Wi-Fi."
         }
       ],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://www.apple.com/v/ipad-air/specs/d/images/meta/ipad-air_specs__e5mqdyykkb2a_og.png?202609141631",
+        "source": "https://www.apple.com/br/ipad-air/specs/",
+        "label": "Imagem principal oficial — Apple iPad Air 11 M4",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "apple-ipad-air-13-m4",
@@ -343,7 +371,15 @@
           "note": "13 polegadas, 128 GB, Wi-Fi."
         }
       ],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://www.apple.com/v/ipad-air/specs/d/images/meta/ipad-air_specs__e5mqdyykkb2a_og.png?202609141631",
+        "source": "https://www.apple.com/br/ipad-air/specs/",
+        "label": "Imagem principal oficial — Apple iPad Air 13 M4",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "apple-ipad-pro-11-m5",
@@ -413,7 +449,15 @@
           "note": "A partir de; 11 ou 13 pol. conforme configuração."
         }
       ],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://www.apple.com/v/ipad-pro/specs/e/images/meta/ipad-pro_specs__eb234h4ye22q_og.png?202609161324",
+        "source": "https://www.apple.com/br/ipad-pro/specs/",
+        "label": "Imagem principal oficial — Apple iPad Pro 11 M5",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "apple-ipad-pro-13-m5",
@@ -483,7 +527,15 @@
           "note": "Preço 'a partir de' da família; confirmar seleção de 13 pol."
         }
       ],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://www.apple.com/v/ipad-pro/specs/e/images/meta/ipad-pro_specs__eb234h4ye22q_og.png?202609161324",
+        "source": "https://www.apple.com/br/ipad-pro/specs/",
+        "label": "Imagem principal oficial — Apple iPad Pro 13 M5",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "huawei-matepad-mini",
@@ -537,7 +589,15 @@
         "https://consumer.huawei.com/br/tablets/matepad-mini/specs/"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-mini/images/kv/huawei-matepad-mini-kv.jpg",
+        "source": "https://consumer.huawei.com/br/tablets/matepad-mini/",
+        "label": "Imagem principal oficial — Huawei MatePad Mini",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "huawei-matepad-11-5",
@@ -591,7 +651,15 @@
         "https://consumer.huawei.com/br/tablets/matepad-11-5/specs/"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/tablets/matepad-11-5/new/list/lsle-blue.png",
+        "source": "https://consumer.huawei.com/br/tablets/matepad-11-5/",
+        "label": "Imagem principal oficial — Huawei MatePad 11.5",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "huawei-matepad-pro-12",
@@ -645,7 +713,15 @@
         "https://consumer.huawei.com/en/tablets/matepad-pro-12/specs/"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-pro-12/list-blue.png",
+        "source": "https://consumer.huawei.com/en/tablets/matepad-pro-12/",
+        "label": "Imagem principal oficial — Huawei MatePad Pro 12 (2026)",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "xiaomi-pad-7",
@@ -702,7 +778,15 @@
         "https://www.mi.com/global/product/xiaomi-pad-7/specs/"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://i02.appmifile.com/542_operatorx_operatorx_opx/02/03/2025/74faca2e3c1cad5a154a3b2aa32923a1.png",
+        "source": "https://www.mi.com/global/product/xiaomi-pad-7/specs/",
+        "label": "Imagem principal oficial — Xiaomi Pad 7",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "xiaomi-pad-7-pro",
@@ -760,7 +844,15 @@
         "https://www.mi.com/global/product/xiaomi-pad-7-pro/specs/"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://i02.appmifile.com/632_operatorx_operatorx_opx/02/03/2025/c931d20df92afeb3a220331837da4b43.png",
+        "source": "https://www.mi.com/global/product/xiaomi-pad-7-pro/specs/",
+        "label": "Imagem principal oficial — Xiaomi Pad 7 Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "redmi-pad-2",
@@ -817,7 +909,15 @@
         "https://www.mi.com/global/product/redmi-pad-2/specs/"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "redmi-pad-se",
@@ -873,7 +973,15 @@
         "https://www.mi.com/global/product/redmi-pad-se/specs/"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://i02.appmifile.com/198_operatorx_operatorx_opx/21/08/2023/eed6bb19f368e5c633022646ad7db500.png",
+        "source": "https://www.mi.com/br/product/redmi-pad-se/",
+        "label": "Imagem principal oficial — Redmi Pad SE",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "oneplus-pad-3",
@@ -926,7 +1034,15 @@
         "https://www.oneplus.com/global/oneplus-pad-3"
       ],
       "offers": [],
-      "confidence": "alta"
+      "confidence": "alta",
+      "image": {
+        "url": "https://www.oneplus.com/content/dam/oneplus/2025/product-station/pad3/assets/videos-razorpad-30-1-0c68cb.jpg.webp",
+        "source": "https://www.oneplus.com/global/oneplus-pad-3",
+        "label": "Imagem principal oficial — OnePlus Pad 3",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "market": "Brasil",
@@ -998,7 +1114,15 @@
           "pricePublished": false,
           "note": "Não consultado: exige login; sem estimativa ou reutilização de preço do canal público."
         }
-      ]
+      ],
+      "image": {
+        "url": "https://samsungbrshop.vtexassets.com/arquivos/ids/265107/RED__0009_01_Galaxy-Tab-S10-Lite_Red_3.jpg?v=638920891689930000",
+        "source": "https://shop.samsung.com/br/galaxy-tab-s10-lite-wifi/p",
+        "label": "Imagem principal oficial — Samsung Galaxy Tab S10 Lite Wi-Fi",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "market": "Brasil",
@@ -1069,7 +1193,15 @@
           "pricePublished": false,
           "note": "Não consultado sem login."
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "market": "Brasil",
@@ -1140,7 +1272,15 @@
           "pricePublished": false,
           "note": "Não consultado sem login."
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     }
   ]
 }

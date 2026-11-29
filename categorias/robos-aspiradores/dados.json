@@ -8,7 +8,19 @@
     "note": "Pa é dado do fabricante e não equivale a desempenho medido. Vapor significa geração de vapor; água quente na base é tratamento diferente. Preços podem variar por CEP, vendedor, cupom, cor e disponibilidade.",
     "updatedAt": "2026-11-29T11:41:00-03:00",
     "timeZone": "America/Sao_Paulo",
-    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)"
+    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)",
+    "imagePolicy": {
+      "priority": "manufacturer-page-or-official-cdn",
+      "publishOnlyConfirmed": true,
+      "pendingRender": "Foto oficial n/i",
+      "sourceMetadata": "og:image or documented official product page",
+      "accessed": "2026-11-29"
+    },
+    "imageSummary": {
+      "confirmed": 2,
+      "pending": 4,
+      "total": 6
+    }
   },
   "robots": [
     {
@@ -73,7 +85,15 @@
           "channelLabel": "Samsung Shop",
           "authRequired": false
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "xiaomi-x20-max",
@@ -133,7 +153,15 @@
           "sourceUrl": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://i02.appmifile.com/832_operatorx_operatorx_opx/26/09/2024/1ca4613cd8eaaf6310a023336e88748a.png",
+        "source": "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-max/",
+        "label": "Imagem principal oficial — Xiaomi Robot Vacuum X20 Max",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "xiaomi-x20-plus",
@@ -192,7 +220,15 @@
           "sourceUrl": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://i02.appmifile.com/737_operatorx_operatorx_opx/29/03/2024/ca6d3c6fd49345bba5a88c414b7d1888.png",
+        "source": "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-plus/",
+        "label": "Imagem principal oficial — Xiaomi Robot Vacuum X20+",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "roborock-s8-maxv-ultra",
@@ -252,7 +288,15 @@
           "sourceUrl": "https://www.amazon.com.br/dp/B0CQM5D1JG",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "dreame-l40-ultra",
@@ -312,7 +356,15 @@
           "sourceUrl": "https://www.mercadolivre.com.br/loja/dreame",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "ecovacs-deebot-t30s-combo",
@@ -372,7 +424,15 @@
           "sourceUrl": "https://www.magazineluiza.com.br/busca/ecovacs+deebot/",
           "accessed": "2026-11-29"
         }
-      ]
+      ],
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     }
   ],
   "sources": [

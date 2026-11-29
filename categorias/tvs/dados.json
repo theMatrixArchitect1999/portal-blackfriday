@@ -6,7 +6,19 @@
     "note": "Preços de 28/11/2026 (Black Friday), sem cupom, CEP ou desconto de cartão. Confira no carrinho antes de comprar.",
     "updatedAt": "2026-11-29T11:41:00-03:00",
     "timeZone": "America/Sao_Paulo",
-    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)"
+    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)",
+    "imagePolicy": {
+      "priority": "manufacturer-page-or-official-cdn",
+      "publishOnlyConfirmed": true,
+      "pendingRender": "Foto oficial n/i",
+      "sourceMetadata": "og:image or documented official product page",
+      "accessed": "2026-11-29"
+    },
+    "imageSummary": {
+      "confirmed": 0,
+      "pending": 140,
+      "total": 140
+    }
   },
   "storeNames": [
     "Amazon",
@@ -124,7 +136,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Titan OS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65PQG7811",
@@ -230,7 +250,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Titan OS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65P8K",
@@ -336,7 +364,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65Q6QV",
@@ -442,7 +478,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65T6C",
@@ -548,7 +592,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "U8000H",
@@ -657,7 +709,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65P7L",
@@ -763,7 +823,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65A6NV",
@@ -869,7 +937,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65NU850BPSA",
@@ -975,7 +1051,15 @@
       "flagship": false,
       "lineName": "NanoCell",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65QNED70BSA",
@@ -1081,7 +1165,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "M75H",
@@ -1190,7 +1282,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65QNED80BSG",
@@ -1296,7 +1396,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65QD68SG",
@@ -1402,7 +1510,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65QNED73ASA",
@@ -1508,7 +1624,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65P7K",
@@ -1614,7 +1738,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65U6QV",
@@ -1720,7 +1852,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65A400M",
@@ -1827,7 +1967,15 @@
       "lineName": "",
       "priceNote": "R$ 3.942 vale para o 1º pedido na Loja TCL; depois R$ 4.149",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65C6K",
@@ -1933,7 +2081,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65P8LS",
@@ -2039,7 +2195,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65C7K",
@@ -2145,7 +2309,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65PUG8808",
@@ -2251,7 +2423,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65PML9118",
@@ -2357,7 +2537,15 @@
       "flagship": true,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65Q7D",
@@ -2463,7 +2651,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65MRGB85BSC",
@@ -2569,7 +2765,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65C7L",
@@ -2675,7 +2879,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN70H",
@@ -2784,7 +2996,15 @@
       "flagship": false,
       "lineName": "Neo QLED",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "OLED65B6ESA",
@@ -2890,7 +3110,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "OLED65B6PSA",
@@ -2996,7 +3224,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "S85H",
@@ -3105,7 +3341,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "OLED65C6PSA",
@@ -3211,7 +3455,15 @@
       "flagship": false,
       "lineName": "OLED evo",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "OLED65C5PSA",
@@ -3317,7 +3569,15 @@
       "flagship": false,
       "lineName": "OLED evo",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "R85H",
@@ -3426,7 +3686,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "OLED65G6PSA",
@@ -3532,7 +3800,15 @@
       "flagship": true,
       "lineName": "OLED evo",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "brand": "TCL",
@@ -3638,7 +3914,15 @@
       "flagship": true,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "brand": "TCL",
@@ -3744,7 +4028,15 @@
       "flagship": true,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "brand": "Samsung",
@@ -3853,7 +4145,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "brand": "Samsung",
@@ -3962,7 +4262,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "ambilight": false,
@@ -4068,7 +4376,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "ambilight": false,
@@ -4174,7 +4490,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "ambilight": false,
@@ -4280,7 +4604,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75Q6QV",
@@ -4386,7 +4718,15 @@
       "flagship": false,
       "lineName": "Hi-QLED",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75Q6QVV",
@@ -4492,7 +4832,15 @@
       "flagship": false,
       "lineName": "Hi-QLED",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85Q6QVV",
@@ -4598,7 +4946,15 @@
       "flagship": false,
       "lineName": "Hi-QLED",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75A6NV",
@@ -4704,7 +5060,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75U7ESG",
@@ -4810,7 +5174,15 @@
       "flagship": false,
       "lineName": "Hi-QLED",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85Q7QG",
@@ -4916,7 +5288,15 @@
       "flagship": false,
       "lineName": "Hi-QLED",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75U7 Pro",
@@ -5022,7 +5402,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85U7 Pro",
@@ -5128,7 +5516,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75U8N",
@@ -5234,7 +5630,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85U8N",
@@ -5340,7 +5744,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85UR9SG",
@@ -5446,7 +5858,15 @@
       "flagship": true,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75QNED70BSA",
@@ -5556,7 +5976,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85QNED70BSA",
@@ -5666,7 +6094,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75QNED80BSG",
@@ -5772,7 +6208,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75NU855BPSA",
@@ -5882,7 +6326,15 @@
       "flagship": false,
       "lineName": "NanoCell",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85NU855BPSA",
@@ -5988,7 +6440,15 @@
       "flagship": false,
       "lineName": "NanoCell",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75UN85CBPSA",
@@ -6098,7 +6558,15 @@
       "flagship": false,
       "lineName": "NanoCell",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75MRGB85BSC",
@@ -6208,7 +6676,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "86MRGB85BSC",
@@ -6314,7 +6790,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "OLED77C6PSA",
@@ -6424,7 +6908,15 @@
       "flagship": false,
       "lineName": "OLED evo",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "OLED83C6PSA",
@@ -6530,7 +7022,15 @@
       "flagship": false,
       "lineName": "OLED evo",
       "osGroup": "webOS",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "86QNED82ASG",
@@ -6636,7 +7136,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "86QNED73ASA",
@@ -6742,7 +7250,15 @@
       "flagship": false,
       "lineName": "QNED",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "86UA8550PSA",
@@ -6848,7 +7364,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75UA85",
@@ -6958,7 +7482,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "webOS",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85S80GUX",
@@ -7065,7 +7597,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75S85GUX",
@@ -7172,7 +7712,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65S85GUX",
@@ -7279,7 +7827,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "HQ-QLED65SM",
@@ -7386,7 +7942,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "HQ-QLED75SM",
@@ -7493,7 +8057,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "AWS-TV-65-BL-01-G",
@@ -7600,7 +8172,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "AWS-TV-65-BL-01-A",
@@ -7707,7 +8287,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65USAG",
@@ -7814,7 +8402,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65KAEG",
@@ -7921,7 +8517,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "n/i",
@@ -8028,7 +8632,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65G3FN",
@@ -8135,7 +8747,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "n/i",
@@ -8242,7 +8862,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "P75CGA",
@@ -8349,7 +8977,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "A Pro 65 2026",
@@ -8456,7 +9092,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "L65MC-SPH",
@@ -8563,7 +9207,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75PUG8808",
@@ -8669,7 +9321,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "70PUG7406",
@@ -8775,7 +9435,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "70PUG7019",
@@ -8881,7 +9549,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75PUG7019",
@@ -8987,7 +9663,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75PUG7231",
@@ -9093,7 +9777,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75PUG8100",
@@ -9199,7 +9891,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Titan OS",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75PUG8929",
@@ -9305,7 +10005,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Titan OS",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75PML9118",
@@ -9411,7 +10119,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75PQG7811",
@@ -9517,7 +10233,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Titan OS",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "70PQG7811",
@@ -9623,7 +10347,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Titan OS",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "70PUG7625",
@@ -9729,7 +10461,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "n/i",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN70U8000H",
@@ -9842,7 +10582,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN75U8000H",
@@ -9955,7 +10703,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN85U8000H",
@@ -10068,7 +10824,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN75M75H",
@@ -10181,7 +10945,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN85M75H",
@@ -10290,7 +11062,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN75QN70H",
@@ -10403,7 +11183,15 @@
       "flagship": false,
       "lineName": "Neo QLED",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN85QN70H",
@@ -10512,7 +11300,15 @@
       "flagship": false,
       "lineName": "Neo QLED",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "MRN75R85H",
@@ -10621,7 +11417,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "MRN85R95H",
@@ -10730,7 +11534,15 @@
       "flagship": true,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN77S90H",
@@ -10839,7 +11651,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN75U8600F",
@@ -10949,7 +11769,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN85U8600F",
@@ -11058,7 +11886,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN70U8500F",
@@ -11167,7 +12003,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN75U8100F",
@@ -11280,7 +12124,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "UN85U8100F",
@@ -11389,7 +12241,15 @@
       "flagship": false,
       "lineName": "Crystal UHD",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN75Q7FA",
@@ -11503,7 +12363,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN85Q7FA",
@@ -11613,7 +12481,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN75QN70FA",
@@ -11722,7 +12598,15 @@
       "flagship": false,
       "lineName": "Neo QLED",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN85QN70FA",
@@ -11828,7 +12712,15 @@
       "flagship": false,
       "lineName": "Neo QLED",
       "osGroup": "Tizen",
-      "status": "sem-preco"
+      "status": "sem-preco",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN77S90FA",
@@ -11937,7 +12829,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN75QN85FA",
@@ -12046,7 +12946,15 @@
       "flagship": false,
       "lineName": "Neo QLED",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN85QN85FA",
@@ -12155,7 +13063,15 @@
       "flagship": false,
       "lineName": "Neo QLED",
       "osGroup": "Tizen",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "QN75LS03HW",
@@ -12262,7 +13178,15 @@
       "flagship": false,
       "lineName": "The Frame",
       "osGroup": "Tizen",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65S62R",
@@ -12369,7 +13293,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Roku TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65S62",
@@ -12476,7 +13408,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75P8L",
@@ -12582,7 +13522,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85P8L",
@@ -12688,7 +13636,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75P7K",
@@ -12794,7 +13750,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85P7K",
@@ -12900,7 +13864,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75P7L",
@@ -13006,7 +13978,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85P7L",
@@ -13112,7 +14092,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75T6C",
@@ -13218,7 +14206,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75A400M",
@@ -13324,7 +14320,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85A400M",
@@ -13430,7 +14434,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75Q7DPRO",
@@ -13536,7 +14548,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85Q7DPRO",
@@ -13642,7 +14662,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75C7L",
@@ -13748,7 +14776,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75C6K",
@@ -13854,7 +14890,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85C6K",
@@ -13960,7 +15004,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75C7K",
@@ -14066,7 +15118,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85C8K",
@@ -14172,7 +15232,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75P6K",
@@ -14278,7 +15346,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "sem-estoque"
+      "status": "sem-estoque",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75C755",
@@ -14384,7 +15460,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65C350NS",
@@ -14491,7 +15575,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65M450SS",
@@ -14598,7 +15690,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "75M450RS",
@@ -14705,7 +15805,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "85M450RS",
@@ -14812,7 +15920,15 @@
       "flagship": false,
       "lineName": "QLED",
       "osGroup": "VIDAA",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65X9900LS",
@@ -14919,7 +16035,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "key": "65Z870MS",
@@ -15026,7 +16150,15 @@
       "flagship": false,
       "lineName": "",
       "osGroup": "Google TV",
-      "status": "ok"
+      "status": "ok",
+      "image": {
+        "url": null,
+        "source": null,
+        "label": "Foto oficial n/i",
+        "rightsStatus": "pending",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     }
   ],
   "flagships": [

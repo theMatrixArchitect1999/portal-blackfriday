@@ -24,7 +24,19 @@
         "priceStatus": "não consultado; preços e elegibilidade n/i sem sessão autenticada",
         "url": null
       }
-    ]
+    ],
+    "imagePolicy": {
+      "priority": "manufacturer-page-or-official-cdn",
+      "publishOnlyConfirmed": true,
+      "pendingRender": "Foto oficial n/i",
+      "sourceMetadata": "og:image or documented official product page",
+      "accessed": "2026-11-29"
+    },
+    "imageSummary": {
+      "confirmed": 12,
+      "pending": 0,
+      "total": 12
+    }
   },
   "sources": [
     {
@@ -158,7 +170,15 @@
         "premium",
         "compacto",
         "iOS"
-      ]
+      ],
+      "image": {
+        "url": "https://www.apple.com/v/iphone-18-pro/a/images/meta/iphone-18-pro_specs__cmwbqfe82cb6_og.png?202611030945",
+        "source": "https://www.apple.com/br/iphone-18-pro/specs/",
+        "label": "Imagem principal oficial — Apple iPhone 18 Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "iphone-18-pro-max",
@@ -223,7 +243,15 @@
         "premium",
         "tela-grande",
         "iOS"
-      ]
+      ],
+      "image": {
+        "url": "https://www.apple.com/v/iphone-18-pro/a/images/meta/iphone-18-pro_specs__cmwbqfe82cb6_og.png?202611030945",
+        "source": "https://www.apple.com/br/iphone-18-pro/specs/",
+        "label": "Imagem principal oficial — Apple iPhone 18 Pro Max",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "iphone-duo",
@@ -289,7 +317,15 @@
         "book-style",
         "premium",
         "iOS"
-      ]
+      ],
+      "image": {
+        "url": "https://www.apple.com/v/iphone-duo/a/images/meta/iphone-duo_specs__ec9upqmirfki_og.png?202611130941",
+        "source": "https://www.apple.com/br/iphone-duo/specs/",
+        "label": "Imagem principal oficial — Apple iPhone Duo",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "iphone-air",
@@ -353,7 +389,15 @@
         "slim",
         "leve",
         "iOS"
-      ]
+      ],
+      "image": {
+        "url": "https://www.apple.com/v/iphone-air/i/images/meta/iphone-air_specs__tvk87wfx1oi2_og.png?202609301429",
+        "source": "https://www.apple.com/br/iphone-air/specs/",
+        "label": "Imagem principal oficial — Apple iPhone Air",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "galaxy-s26-ultra",
@@ -420,7 +464,15 @@
         "Android",
         "S Pen-n_i",
         "Samsung Shop"
-      ]
+      ],
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/assets/br/s2602/reviews/Galaxy-S26-Ultra-share-image_1200x630.jpg?$ORIGIN_JPG$",
+        "source": "https://www.samsung.com/br/smartphones/galaxy-s26-ultra/specs/",
+        "label": "Imagem principal oficial — Samsung Galaxy S26 Ultra",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "galaxy-z-fold8",
@@ -484,7 +536,15 @@
         "book-style",
         "Android",
         "Samsung Shop"
-      ]
+      ],
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/assets/br/f2607/specs/Galaxy-Z-Fold8-share-image_1200x630.jpg?$ORIGIN_JPG$",
+        "source": "https://www.samsung.com/br/smartphones/galaxy-z-fold8/specs/",
+        "label": "Imagem principal oficial — Samsung Galaxy Z Fold8",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "galaxy-z-fold8-ultra",
@@ -548,7 +608,15 @@
         "ultra",
         "Android",
         "Samsung Shop"
-      ]
+      ],
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/assets/br/f2607/specs/Galaxy-Z-Fold8-Ultra-share-image_1200x630.jpg?$ORIGIN_JPG$",
+        "source": "https://www.samsung.com/br/smartphones/galaxy-z-fold8-ultra/specs/",
+        "label": "Imagem principal oficial — Samsung Galaxy Z Fold8 Ultra",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "galaxy-z-flip8",
@@ -613,7 +681,15 @@
         "compacto",
         "Android",
         "Samsung Shop"
-      ]
+      ],
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/assets/br/f2607/specs/Galaxy-Z-Flip8-share-image_1200x630.jpg?$ORIGIN_JPG$",
+        "source": "https://www.samsung.com/br/smartphones/galaxy-z-flip8/specs/",
+        "label": "Imagem principal oficial — Samsung Galaxy Z Flip8",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "huawei-mate-x7",
@@ -678,7 +754,15 @@
         "sem-GMS",
         "importação",
         "global"
-      ]
+      ],
+      "image": {
+        "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/mate-x7/list-white.png",
+        "source": "https://consumer.huawei.com/en/phones/mate-x7/",
+        "label": "Imagem principal oficial — Huawei Mate X7",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "huawei-nova-16s-pro",
@@ -744,7 +828,15 @@
         "sem-GMS",
         "importação",
         "global"
-      ]
+      ],
+      "image": {
+        "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/nova16s-pro/list-isle-blue.png",
+        "source": "https://consumer.huawei.com/en/phones/nova16s-pro/",
+        "label": "Imagem principal oficial — Huawei nova 16s Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "oppo-find-n6",
@@ -808,7 +900,15 @@
         "Android",
         "importação",
         "global"
-      ]
+      ],
+      "image": {
+        "url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-n6-en/list-page/442-600-orange.png",
+        "source": "https://www.oppo.com/en/smartphones/series-find-n/find-n6/",
+        "label": "Imagem principal oficial — Oppo Find N6",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     },
     {
       "id": "honor-magic-v5",
@@ -873,7 +973,15 @@
         "importação",
         "global",
         "GMS-n_i"
-      ]
+      ],
+      "image": {
+        "url": "https://www.honor.com/content/dam/honor/common/products/smartphone/honor-magic-v5/product/share.jpg",
+        "source": "https://www.honor.com/global/phones/honor-magic-v5/",
+        "label": "Imagem principal oficial — Honor Magic V5",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29",
+        "fallback": "Foto oficial n/i"
+      }
     }
   ]
 }

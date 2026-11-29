@@ -1,5 +1,22 @@
 # Release notes
 
+## v009 — 29/11/2026
+
+### Três modos de visualização
+
+- Seletor segmentado de três opções (Cards · Tabela · Fotos) nas sete categorias, substituindo o switch binário.
+- Cards: layout compacto original preservado.
+- Tabela: tabela original preservada.
+- Fotos: cards maiores com imagem oficial do fabricante ou aviso "Foto oficial n/i".
+- Escolha persistida por categoria em localStorage.
+- Os três modos exibem exatamente o mesmo conjunto filtrado (validado por contagem nas 7 categorias).
+
+### Fotos oficiais
+
+- 39 de 211 produtos com imagem oficial confirmada: celulares 12/12, tablets 13/16, e-readers 6/13, aspiradores verticais 5/12, robôs 2/6, monitores 1/12.
+- TVs (0/140) em pesquisa dedicada por marca; nenhuma imagem é inventada ou tirada de marketplace.
+- Metadados por imagem: URL, fonte, rótulo, status de direitos e data de acesso.
+
 ## v008 — 29/11/2026
 
 ### Celulares
@@ -44,7 +61,8 @@
 
 ### Fotos e resumo editorial
 
-- [ ] Adicionar foto principal por produto, priorizando imagens oficiais do fabricante.
+- [~] Adicionando foto principal por produto, priorizando imagens oficiais do fabricante e mantendo fallback “Foto oficial n/i”.
+- [~] Criando três modos independentes: cards compactos existentes, tabela existente e cards maiores com foto.
 - [ ] Guardar URL, fonte/crédito, data, proporção e fallback local da imagem.
 - [ ] Exibir bottom line curto do consenso de veículos/especialistas, com link para a análise.
 - [ ] Separar opinião editorial, ficha técnica e oferta comercial.
