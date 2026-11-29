@@ -1,5 +1,46 @@
 # Release notes
 
+## Backlog de próximas versões
+
+### Datas e rastreabilidade
+
+- [ ] Exibir a última atualização com data e hora, incluindo fuso de Brasília, em todas as categorias e no portal.
+- [ ] Manter timestamps separados para coleta das fichas, preços e ofertas.
+
+### Canais Samsung
+
+- [ ] Tratar Samsung Shop e Samsung VIP como canais distintos, com tags próprias.
+- [ ] Registrar promoções, cupons, condições, CNPJ/vendedor, condição do produto e elegibilidade de cada canal.
+- [ ] Se Samsung VIP exigir autenticação ou área restrita, pausar e solicitar que o usuário entre com o login; não pedir senha, código ou token no chat.
+
+### Celulares
+
+- [ ] Criar categoria de celulares.
+- [ ] Separar e filtrar modelos dobráveis/foldables.
+- [ ] Mapear celulares compactos, altos, largos e com proporções de tela/tela externa diferentes.
+- [ ] Considerar modelos Huawei futuros e de fora do Brasil, identificando explicitamente mercado, sistema operacional, origem da oferta e ausência/presença de GMS.
+- [ ] Incluir chips, sistema, RAM, armazenamento, câmeras, bateria, carregamento, dimensões, peso, formatos e preços.
+- [ ] Distinguir lançamento global/importação/oferta local sem inventar garantia ou suporte.
+
+### Tablets
+
+- [ ] Criar categoria de tablets.
+- [ ] Incluir iPad mini, demais iPads, tablets Huawei (inclusive compactos), Xiaomi, Redmi e outras marcas relevantes.
+- [ ] Criar filtros por marca, tamanho, proporção, painel, sistema, chip/processador, RAM, armazenamento, caneta, teclado, conectividade, bateria e preço.
+- [ ] Exibir tags e fichas dos chips/componentes, além de disponibilidade Brasil/global e condição/vendedor da oferta.
+
+### E-readers
+
+- [ ] Implementar categoria completa de e-readers.
+- [ ] Incluir comparativos de tela, iluminação, tamanho, resolução, formato aberto/fechado, resistência à água, áudio, caneta, peso, bateria, armazenamento, loja/ecossistema e preço.
+- [ ] Aplicar Home, ficha técnica por ícone, tags, filtros, vendedor/condição, fontes e relação de atualização do crawler.
+
+### Critérios transversais pendentes
+
+- [ ] Atualizar o manifesto `admin/fontes-atualizacao.json` ao criar cada categoria.
+- [ ] Manter URLs oficiais globais e locais separadas.
+- [ ] Preservar `n_i` para dados ausentes e separar ofertas nova/usada/recondicionada.
+
 ## v007 — 29/11/2026
 
 ### Interface
