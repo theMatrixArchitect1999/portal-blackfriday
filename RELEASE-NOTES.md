@@ -1,5 +1,19 @@
 # Release notes
 
+## v012 — 29/11/2026
+
+### Foto rápida em Produtos
+
+- Ícone de câmera adicionado aos produtos nas visualizações Cards e Tabela das 7 categorias.
+- Abre modal com imagem oficial, fonte/atribuição ou placeholder “Foto oficial n/i”.
+- Ícone disponível em 203 linhas/cards do portal, sem alterar o card compacto.
+
+### Visualização sem switch binário
+
+- Todos os switches remanescentes das TVs foram substituídos por Cards · Tabela · Fotos.
+- Controles de Destaques, Prós e contras e Tecnologias ficam fora do acordeão de filtros.
+- Produto, Flagships e painéis auxiliares compartilham o mesmo padrão segmentado.
+
 ## v011 — 29/11/2026
 
 ### Design system compartilhado

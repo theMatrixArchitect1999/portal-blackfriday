@@ -315,3 +315,17 @@ dialog::backdrop {
     transition-duration: .01ms !important;
   }
 }
+
+/* Foto rápida por produto em Cards e Tabela */
+.product-photo-button{display:inline-grid;place-items:center;width:38px;min-width:38px;height:38px;min-height:38px!important;margin-left:6px;padding:0;border:1px solid var(--line,var(--portal-line));border-radius:10px;background:var(--card,var(--surface,var(--portal-surface)));color:var(--primary,var(--blue,var(--portal-primary)));cursor:pointer;vertical-align:middle}
+.product-photo-button:hover{background:var(--soft,var(--primary-soft,var(--portal-primary-soft)));border-color:var(--primary,var(--blue,var(--portal-primary)))}
+.product-photo-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.product-photo-button img{width:24px;height:24px;object-fit:contain}
+.product-photo-dialog{width:min(920px,calc(100vw - 28px));max-height:90vh;padding:0;border:1px solid var(--line,var(--portal-line));border-radius:20px;background:var(--card,var(--surface,var(--portal-surface)));color:var(--ink,var(--portal-ink));box-shadow:0 22px 70px rgb(0 0 0 / .28)}
+.product-photo-dialog::backdrop{background:rgb(16 24 40 / .58);backdrop-filter:blur(3px)}
+.product-photo-dialog-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line,var(--portal-line));background:inherit}
+.product-photo-dialog-head h2{margin:0;font-size:20px}.product-photo-dialog-close{display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:10px;background:transparent;color:inherit;font-size:26px;cursor:pointer}
+.product-photo-dialog-body{padding:20px}.product-photo-stage{display:grid;place-items:center;min-height:320px;overflow:hidden;border:1px solid var(--line,var(--portal-line));border-radius:16px;background:linear-gradient(145deg,#f8fafc,#e9eef5)}
+.product-photo-stage img{display:block;max-width:100%;max-height:68vh;width:auto;height:auto;object-fit:contain}
+.product-photo-placeholder{display:grid;place-items:center;gap:8px;padding:40px;text-align:center;color:var(--muted,var(--portal-muted))}.product-photo-source{margin:12px 0 0;color:var(--muted,var(--portal-muted));font-size:13px;text-align:center}
+@media(max-width:560px){.product-photo-button{width:38px;min-width:38px;margin-left:4px}.product-photo-dialog-body{padding:14px}.product-photo-stage{min-height:220px}.product-photo-stage img{max-height:62vh}}

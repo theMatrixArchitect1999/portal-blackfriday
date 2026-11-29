@@ -159,16 +159,6 @@ a:hover{color:var(--primary-hover)}
 .gpick .lbl{font-size:13px;font-weight:800;color:var(--muted);margin-right:6px}
 .gpick .chips{margin-top:6px}
 .viewbar{display:flex;align-items:center;gap:12px;margin:2px 0 10px;flex-wrap:wrap}
-.vswitch{position:relative;display:inline-flex;align-items:center;gap:10px;cursor:pointer;font-weight:700;font-size:15px;user-select:none}
-.vswitch input{position:absolute;opacity:0;width:1px;height:1px}
-.vswitch .vl{color:var(--muted)}
-.vswitch:not(:has(input:checked)) .vl:first-child{color:var(--primary)}
-.vswitch:has(input:checked) .vl:last-child{color:var(--primary)}
-.vtrack{position:relative;width:46px;height:26px;border-radius:999px;background:var(--line-strong);transition:background .2s}
-.vtrack::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--surface);transition:left .2s}
-.vswitch input:checked ~ .vtrack{background:var(--primary)}
-.vswitch input:checked ~ .vtrack::after{left:23px}
-.vswitch input:focus-visible ~ .vtrack{outline:3px solid var(--ring);outline-offset:3px}
 .gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
 .gcard .g-top{display:flex;gap:12px;align-items:flex-start}
 .gcard .g-rank{flex:none;display:grid;place-items:center;min-width:40px;height:40px;border-radius:12px;background:var(--primary-soft);color:var(--primary);font-weight:800}
@@ -903,6 +893,7 @@ function sizeListCard(){
   var items=sizes.map(function(z){ var l=conf(TVS.filter(function(t){return t.status==='ok'&&t.bestPrice!=null&&(t.size||65)===z;})); var t=best(l,function(a,b){return b.bestPrice-a.bestPrice;}); return '<li><b>'+z+'"</b>: '+(t?esc(t.name)+', '+brl(t.bestPrice):'sem TV com preço confirmado')+'</li>'; }).join('');
   return '<article class="card wide2"><div class="c-head">'+ico('tag')+'<span class="c-label">Mais barata por tamanho</span></div><p class="c-desc">Menor preço confirmado em cada tamanho, entre as TVs com estoque.</p><ul class="c-list">'+items+'</ul></article>';
 }
+function officialMedia(t){ var im=t&&t.image; if(im&&im.rightsStatus==='confirmed'&&im.url) return '<figure class="product-media"><img src="'+esc(im.url)+'" alt="'+esc(im.label||t.name)+'" loading="lazy"><figcaption><span>Imagem oficial</span><a href="'+esc(im.source||im.url)+'" target="_blank" rel="noopener">fonte</a></figcaption></figure>'; return '<figure class="product-media"><div class="photo-placeholder"><strong>Foto oficial n/i</strong></div></figure>'; }
 function renderDestaques(){
   var sizes=[...new Set(TVS.map(function(t){return t.size||65;}))].sort(function(a,b){return a-b;});
   var sizesHtml='<button class="chip" aria-pressed="'+(cardSize===0)+'" data-csize="0">Todos os tamanhos</button>'+sizes.map(function(z){return '<button class="chip" aria-pressed="'+(cardSize===z)+'" data-csize="'+z+'">'+z+'"</button>';}).join('');
@@ -937,9 +928,11 @@ function renderDestaques(){
   out.push(card('star','Melhor com Ambilight',amb,amb?'Philips com luz de fundo que acompanha a imagem; a de tecnologia mais alta com estoque.':'',''));
   out.push(sizeListCard());
   var cc=document.getElementById('cards-crit'), wasOpen=!!cc.querySelector('details[open]');
-  cc.innerHTML='<details class="filters colsbox"'+(wasOpen?' open':'')+'><summary>Filtros<span style="float:right;font-weight:600;font-size:15px;color:var(--muted)">Cards visíveis: '+(CARD_NAMES.length-DH.size)+' de '+CARD_NAMES.length+'</span></summary><div class="frow" style="display:block"><div class="viewbar"><span class="lbl" style="font-size:13px;font-weight:800;color:var(--muted)">VISUALIZAÇÃO</span>'+vswitch('dest',VIEW.dest!=='tabela')+'</div><span class="lbl" style="display:block;font-size:13px;font-weight:800;color:var(--muted);margin:6px 0">TAMANHO</span><div class="chips" style="margin-bottom:10px">'+sizesHtml+'</div><span class="lbl" style="display:block;font-size:13px;font-weight:800;color:var(--muted);margin:6px 0">CRITÉRIOS</span><div class="chips">'+CARD_NAMES.map(function(n,i){ return '<label class="check chipcheck"><input type="checkbox" data-dcard="'+i+'"'+(DH.has(i)?'':' checked')+'> '+esc(n)+'</label>'; }).join('')+'</div><div style="margin-top:8px"><button class="btn" type="button" data-dall="1">Mostrar todos</button> <button class="btn" type="button" data-dnone="1">Ocultar todos</button></div></div></details>';
+  cc.innerHTML='<div class="countrow"><span></span><div class="viewbar"><span class="lbl" style="font-size:13px;font-weight:800;color:var(--muted)">VISUALIZAÇÃO</span>'+triMode('dest',VIEW.dest)+'</div></div><details class="filters colsbox"'+(wasOpen?' open':'')+'><summary>Filtros<span style="float:right;font-weight:600;font-size:15px;color:var(--muted)">Cards visíveis: '+(CARD_NAMES.length-DH.size)+' de '+CARD_NAMES.length+'</span></summary><div class="frow" style="display:block"><span class="lbl" style="display:block;font-size:13px;font-weight:800;color:var(--muted);margin:6px 0">TAMANHO</span><div class="chips" style="margin-bottom:10px">'+sizesHtml+'</div><span class="lbl" style="display:block;font-size:13px;font-weight:800;color:var(--muted);margin:6px 0">CRITÉRIOS</span><div class="chips">'+CARD_NAMES.map(function(n,i){ return '<label class="check chipcheck"><input type="checkbox" data-dcard="'+i+'"'+(DH.has(i)?'':' checked')+'> '+esc(n)+'</label>'; }).join('')+'</div><div style="margin-top:8px"><button class="btn" type="button" data-dall="1">Mostrar todos</button> <button class="btn" type="button" data-dnone="1">Ocultar todos</button></div></div></details>';
   var cg=document.getElementById('cards-grid'), ct=document.getElementById('cards-table'), asTable=VIEW.dest==='tabela';
   cg.innerHTML=out.filter(function(h,i){return !DH.has(i);}).join('')||'<div class="empty">Nenhum critério selecionado.</div>';
+  cg.classList.toggle('photo-grid',VIEW.dest==='fotos');
+  if(VIEW.dest==='fotos'){ Array.prototype.forEach.call(cg.querySelectorAll('article.card'),function(a){ var b=a.querySelector('[data-find]'); var t=b&&TVS.filter(function(x){return x.name===b.dataset.find;})[0]; if(t&&!a.querySelector('.product-media')) a.insertAdjacentHTML('afterbegin',officialMedia(t)); }); }
   cg.hidden=asTable; ct.hidden=!asTable;
   if(asTable){
     var rows=Array.prototype.map.call(cg.querySelectorAll('article.card'),function(a){
@@ -963,9 +956,10 @@ function renderInsights(){
 function initDestaques(){
   renderDestaques(); renderInsights();
   document.getElementById('panel-destaques').addEventListener('change',function(e){
-    var t=e.target; if(t.dataset&&t.dataset.vsw==='dest'){ VIEW.dest=t.checked?'cards':'tabela'; saveViews(); renderDestaques(); renderInsights(); return; } if(t.dataset&&t.dataset.dcard!==undefined){ var i=+t.dataset.dcard; if(t.checked) DH.delete(i); else DH.add(i); saveDH(); renderDestaques(); }
+    var t=e.target; if(false){} if(t.dataset&&t.dataset.dcard!==undefined){ var i=+t.dataset.dcard; if(t.checked) DH.delete(i); else DH.add(i); saveDH(); renderDestaques(); }
   });
   document.getElementById('panel-destaques').addEventListener('click',function(e){
+    var vm=e.target.closest('[data-vtri="dest"]'); if(vm){ VIEW.dest=vm.dataset.vmode; saveViews(); renderDestaques(); renderInsights(); return; }
     if(e.target.closest('[data-dall]')){ DH.clear(); saveDH(); renderDestaques(); return; }
     if(e.target.closest('[data-dnone]')){ CARD_NAMES.forEach(function(n,i){DH.add(i);}); saveDH(); renderDestaques(); return; }
     var cs=e.target.closest('[data-csize]'); if(cs){ cardSize=+cs.dataset.csize; renderDestaques(); return; }
@@ -1134,10 +1128,11 @@ function initGuideCols(){
 var VIEW={guide:'tabela',pc:'cards',dest:'cards'};
 (function(){ try{ var o=JSON.parse(localStorage.getItem('tv65.views')||'{}'); if(o.guide) VIEW.guide=o.guide; if(o.pc) VIEW.pc=o.pc; if(o.dest) VIEW.dest=o.dest; }catch(e){} })();
 function saveViews(){ try{ localStorage.setItem('tv65.views',JSON.stringify(VIEW)); }catch(e){} }
-function vswitch(id,checked){ return '<label class="vswitch"><span class="vl">Tabela</span><input type="checkbox" role="switch" data-vsw="'+id+'"'+(checked?' checked':'')+' aria-label="Alternar entre tabela e cards"><span class="vtrack" aria-hidden="true"></span><span class="vl">Cards</span></label>'; }
+function triMode(id,mode){ return '<div class="view-control aux-views" role="group" aria-label="Visualização">'+[{v:'tabela',l:'▤ Tabela'},{v:'cards',l:'▦ Cards'},{v:'fotos',l:'▧ Fotos'}].map(function(x){ return '<button class="btn view-choice'+(mode===x.v?' active':'')+'" type="button" data-vtri="'+id+'" data-vmode="'+x.v+'" aria-pressed="'+(mode===x.v)+'">'+x.l+'</button>'; }).join('')+'</div>'; }
 function renderProsCons(){
   renderProsConsCards();
-  var g=document.getElementById('pc-grid'); g.classList.toggle('pc-table',VIEW.pc==='tabela');
+  var g=document.getElementById('pc-grid'); g.classList.toggle('pc-table',VIEW.pc==='tabela'); g.classList.toggle('photo-grid',VIEW.pc==='fotos');
+  if(VIEW.pc==='fotos'){ Array.prototype.forEach.call(g.querySelectorAll('article.pc-card'),function(a){ var nameEl=a.querySelector('.pc-name'); var t=nameEl&&TVS.filter(function(x){return x.name===nameEl.textContent.trim();})[0]; if(t&&!a.querySelector('.product-media')) a.insertAdjacentHTML('afterbegin',officialMedia(t)); }); return; }
   if(VIEW.pc!=='tabela') return;
   var D=DATA.prosCons||{rows:[]}, q=PC.q.toLowerCase();
   var list=D.rows.filter(function(r){ if(PC.brands.size&&!PC.brands.has(r.brand)) return false; if(q&&(r.name+' '+r.pros.join(' ')+' '+r.cons.join(' ')).toLowerCase().indexOf(q)<0) return false; return true; });
@@ -1156,20 +1151,20 @@ function renderGuideCards(){
 }
 function applyViews(){
   var gt=document.querySelector('#panel-tecnologias table'), gw=gt?(gt.closest('.tablewrap')||gt):null, gc=document.getElementById('guide-cards');
-  if(gw&&gc){ gw.hidden=(VIEW.guide==='cards'); gc.hidden=(VIEW.guide!=='cards'); if(VIEW.guide==='cards') renderGuideCards(); }
-  Array.prototype.forEach.call(document.querySelectorAll('input[data-vsw]'),function(el){ el.checked=(el.dataset.vsw==='guide'?VIEW.guide==='cards':VIEW.pc==='cards'); });
+  if(gw&&gc){ gw.hidden=(VIEW.guide!=='tabela'); gc.hidden=(VIEW.guide==='tabela'); if(VIEW.guide!=='tabela') renderGuideCards(); gc.classList.toggle('photo-grid',VIEW.guide==='fotos'); if(VIEW.guide==='fotos'){ Array.prototype.forEach.call(gc.querySelectorAll('article.gcard'),function(a){ var title=(a.querySelector('.g-title')||{}).textContent||''; var group=title.trim(); var t=TVS.filter(function(x){return x.techGroup===group;})[0]; if(t&&!a.querySelector('.product-media')) a.insertAdjacentHTML('afterbegin',officialMedia(t)); }); } }
+  Array.prototype.forEach.call(document.querySelectorAll('.aux-view-choice'),function(b){ b.classList.toggle('active',VIEW[b.dataset.vtri]===b.dataset.vmode); b.setAttribute('aria-pressed',String(VIEW[b.dataset.vtri]===b.dataset.vmode)); });
   renderProsCons();
 }
 function initViews(){
   var gp=document.getElementById('panel-tecnologias'), h2=gp&&gp.querySelector('h2');
-  if(h2) h2.insertAdjacentHTML('afterend','<div class="viewbar"><span class="lbl" style="font-size:13px;font-weight:800;color:var(--muted)">VISUALIZAÇÃO</span>'+vswitch('guide',VIEW.guide==='cards')+'</div>');
+  if(h2) h2.insertAdjacentHTML('afterend','<div class="viewbar"><span class="lbl" style="font-size:13px;font-weight:800;color:var(--muted)">VISUALIZAÇÃO</span>'+triMode('guide',VIEW.guide)+'</div>');
   var gt=gp&&gp.querySelector('table'), gw=gt&&(gt.closest('.tablewrap')||gt);
   if(gw) gw.insertAdjacentHTML('afterend','<div class="gcards" id="guide-cards" hidden></div>');
-  var pb=document.querySelector('#panel-prosecontras .pcbar');
-  if(pb) pb.insertAdjacentHTML('beforeend','<div class="fgroup"><span class="lbl">Visualização</span>'+vswitch('pc',VIEW.pc==='cards')+'</div>');
+  var pcPanel=document.getElementById('panel-prosecontras'), pcFilters=pcPanel&&pcPanel.querySelector('details.filters');
+  if(pcFilters) pcFilters.insertAdjacentHTML('beforebegin','<div class="viewbar"><span class="lbl" style="font-size:13px;font-weight:800;color:var(--muted)">VISUALIZAÇÃO</span>'+triMode('pc',VIEW.pc)+'</div>');
   ['#panel-tecnologias','#panel-prosecontras'].forEach(function(sel){
     var box=document.querySelector(sel); if(!box) return;
-    box.addEventListener('input',function(e){ var t=e.target; if(t.dataset&&t.dataset.vsw){ VIEW[t.dataset.vsw]=t.checked?'cards':'tabela'; saveViews(); applyViews(); } });
+    box.addEventListener('click',function(e){ var b=e.target.closest('[data-vtri]'); if(!b||b.dataset.vtri==='dest') return; VIEW[b.dataset.vtri]=b.dataset.vmode; saveViews(); applyViews(); });
   });
   applyViews();
 }
@@ -1182,7 +1177,7 @@ if(h && TABS.some(function(t){return t.id===h;})) selectTab(h);
 </script>
 
 <script>
-(function(){var key='portal-blackfriday:view:tvs',mode='compact',legacy=document.getElementById(''),legacyTable=false;try{var saved=localStorage.getItem(key);if(['compact','table','photos'].indexOf(saved)>=0)mode=saved}catch(e){}function safe(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}function norm(v){return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9+]+/g,' ').trim()}function dataset(){var e=document.getElementById('embedded-data')||document.getElementById('data'),d=JSON.parse(e.textContent);return d.products||d.monitors||d.robots||d.tablets||d.tvs||[]}function cards(){return document.getElementById('compact-products')}function media(p){var i=p.image||{};if(i.rightsStatus==='confirmed'&&i.url)return '<figure class="product-media"><img src="'+safe(i.url)+'" alt="'+safe(i.label)+'" loading="lazy" decoding="async"><figcaption><span>Imagem oficial</span><a href="'+safe(i.source||i.url)+'" target="_blank" rel="noopener">Ver fonte</a></figcaption></figure>';return '<figure class="product-media"><div class="photo-placeholder"><strong>Foto oficial n/i</strong><small>Origem ou permissão ainda pendente</small></div></figure>'}function rowsFor(n){return Array.from(n.querySelectorAll('article')).map(function(a){var t=norm(a.textContent),p=dataset().find(function(x){var name=norm((x.brand||'')+' '+(x.model||x.name||'')),model=norm(x.model||x.name||'');return(name&&t.includes(name))||(model&&t.includes(model))});return {a:a,p:p}})}function render(next){mode=next;var n=cards();if(!n)return;var pg=document.getElementById('photo-grid');if(!pg){pg=document.createElement('div');pg.id='photo-grid';pg.className='grid photo-grid';n.parentNode.insertBefore(pg,n.nextSibling)}var table=document.querySelector('#table-wrap,#product-table,#master-table,#compact-table');if(legacy&&((mode==='table')!==legacyTable)){legacy.click();legacyTable=mode==='table'}n.hidden=mode!=='compact';pg.hidden=mode!=='photos';if(table){var wrap=table.closest('.tablewrap')||table;wrap.hidden=mode!=='table'}document.querySelectorAll('.view-control:not(.flagship-views) .view-choice').forEach(function(b){var on=b.dataset.view===mode;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});var rows=rowsFor(n);if(mode==='photos')pg.innerHTML=rows.map(function(x){var clone=x.a.cloneNode(true);clone.classList.add('photo-card');if(x.p)clone.insertAdjacentHTML('afterbegin',media(x.p));return clone.outerHTML}).join('')||'<div class="empty">Nenhum produto corresponde aos filtros.</div>';if(mode==='table'&&false){table=document.getElementById('compact-table');table.hidden=false;table.innerHTML='<table><thead><tr><th>Produto</th><th>Preço</th><th>Foto oficial</th></tr></thead><tbody>'+rows.map(function(x){var p=x.p;if(!p)return '';return '<tr><td><strong>'+safe((p.brand||'')+' '+(p.model||p.name||''))+'</strong></td><td>'+safe(p.bestPrice==null?'n/i':p.bestPrice)+'</td><td>'+safe(p.image&&p.image.rightsStatus==='confirmed'?'Confirmada':'Foto oficial n/i')+'</td></tr>'}).join('')+'</tbody></table>'}try{localStorage.setItem(key,mode)}catch(e){}}window.portalView=render;document.querySelectorAll('.view-control:not(.flagship-views) .view-choice').forEach(function(b){b.onclick=function(){render(b.dataset.view)}});render(mode);var observed=cards();if(observed)new MutationObserver(function(){if(mode==='photos')render('photos')}).observe(observed,{childList:true});})();
+(function(){var key='portal-blackfriday:view:tvs',mode='compact',legacy=document.getElementById(''),legacyTable=false;try{var saved=localStorage.getItem(key);if(['compact','table','photos'].indexOf(saved)>=0)mode=saved}catch(e){}function safe(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}function norm(v){return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9+]+/g,' ').trim()}function dataset(){var e=document.getElementById('embedded-data')||document.getElementById('data'),d=JSON.parse(e.textContent);return d.products||d.monitors||d.robots||d.tablets||d.tvs||[]}function cards(){return document.getElementById('compact-products')}function media(p){var i=p.image||{};if(i.rightsStatus==='confirmed'&&i.url)return '<figure class="product-media"><img src="'+safe(i.url)+'" alt="'+safe(i.label)+'" loading="lazy" decoding="async"><figcaption><span>Imagem oficial</span><a href="'+safe(i.source||i.url)+'" target="_blank" rel="noopener">Ver fonte</a></figcaption></figure>';return '<figure class="product-media"><div class="photo-placeholder"><strong>Foto oficial n/i</strong><small>Origem ou permissão ainda pendente</small></div></figure>'}function rowsFor(n){return Array.from(n.querySelectorAll('article')).map(function(a){var t=norm(a.textContent),p=dataset().find(function(x){var name=norm((x.brand||'')+' '+(x.model||x.name||'')),model=norm(x.model||x.name||'');return(name&&t.includes(name))||(model&&t.includes(model))});return {a:a,p:p}})}function render(next){mode=next;var n=cards();if(!n)return;var pg=document.getElementById('photo-grid');if(!pg){pg=document.createElement('div');pg.id='photo-grid';pg.className='grid photo-grid';n.parentNode.insertBefore(pg,n.nextSibling)}var table=document.querySelector('#table-wrap,#product-table,#master-table,#compact-table');if(legacy&&((mode==='table')!==legacyTable)){legacy.click();legacyTable=mode==='table'}n.hidden=mode!=='compact';pg.hidden=mode!=='photos';if(table){var wrap=table.closest('.tablewrap')||table;wrap.hidden=mode!=='table'}document.querySelectorAll('.view-control:not(.flagship-views):not(.aux-views) .view-choice').forEach(function(b){var on=b.dataset.view===mode;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});var rows=rowsFor(n);if(mode==='photos')pg.innerHTML=rows.map(function(x){var clone=x.a.cloneNode(true);clone.classList.add('photo-card');if(x.p)clone.insertAdjacentHTML('afterbegin',media(x.p));return clone.outerHTML}).join('')||'<div class="empty">Nenhum produto corresponde aos filtros.</div>';if(mode==='table'&&false){table=document.getElementById('compact-table');table.hidden=false;table.innerHTML='<table><thead><tr><th>Produto</th><th>Preço</th><th>Foto oficial</th></tr></thead><tbody>'+rows.map(function(x){var p=x.p;if(!p)return '';return '<tr><td><strong>'+safe((p.brand||'')+' '+(p.model||p.name||''))+'</strong></td><td>'+safe(p.bestPrice==null?'n/i':p.bestPrice)+'</td><td>'+safe(p.image&&p.image.rightsStatus==='confirmed'?'Confirmada':'Foto oficial n/i')+'</td></tr>'}).join('')+'</tbody></table>'}try{localStorage.setItem(key,mode)}catch(e){}}window.portalView=render;document.querySelectorAll('.view-control:not(.flagship-views):not(.aux-views) .view-choice').forEach(function(b){b.onclick=function(){render(b.dataset.view)}});render(mode);var observed=cards();if(observed)new MutationObserver(function(){if(mode==='photos')render('photos')}).observe(observed,{childList:true});})();
 </script>
 <script>
 (function(){var key='portal-blackfriday:view:tvs:flagships',mode='compact';try{var saved=localStorage.getItem(key);if(['compact','table','photos'].indexOf(saved)>=0)mode=saved}catch(e){}
@@ -1211,5 +1206,6 @@ if(ft)new MutationObserver(function(){sync()}).observe(ft,{childList:true});
 })();
 </script>
 <script src="../../assets/js/portal-a11y.js"></script>
+<script src="../../assets/js/product-photo.js"></script>
 </body>
 </html>
