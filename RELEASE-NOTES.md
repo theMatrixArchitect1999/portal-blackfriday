@@ -64,6 +64,9 @@
 - [x] Tratar Samsung Shop e Samsung VIP como canais distintos, com tags próprias.
 - [ ] Registrar promoções, cupons, condições, CNPJ/vendedor, condição do produto e elegibilidade de cada canal.
 - [x] Samsung VIP exige autenticação: sem sessão, o canal e seus preços permanecem n/i; não são inferidos.
+- [x] Login VIP confirmado por evidência visual da área Assinaturas > Ativas.
+- [x] Benefícios autenticados catalogados: cupom mensal 5%, Rewards, Samsung Care+, frete/preços especiais.
+- [ ] Validar o cupom/benefício por SKU no carrinho e registrar preço antes/depois.
 
 ### Celulares
 

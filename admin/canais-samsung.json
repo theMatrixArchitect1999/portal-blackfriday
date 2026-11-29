@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:41:00-03:00",
+  "updatedAt": "2026-11-29T14:14:00-03:00",
   "timeZone": "America/Sao_Paulo",
   "brand": "Samsung",
   "channels": [
@@ -66,11 +66,26 @@
         "coupons": "not-available"
       },
       "withLoginAttempt": {
-        "result": "unstable",
+        "result": "login-confirmed-session-not-shared-with-crawler",
         "oauth": "success-reported-by-user",
-        "crawlerSession": "expired-or-not-propagated",
+        "crawlerSession": "not-propagated-to-automation-page",
         "prices": "not-available",
-        "nextAction": "Use persistent headed browser; wait for successful post-login page and validate account state before catalog crawl."
+        "visibleAuthenticatedBenefits": [
+          "Cupom mensal de 5%",
+          "Até 15 mil pontos no Rewards",
+          "Garantia Estendida Samsung Care+",
+          "Frete com condições especiais",
+          "Preços especiais"
+        ],
+        "benefitAvailability": {
+          "couponMonthly5Percent": true,
+          "rewardsPoints": true,
+          "samsungCarePlus": true,
+          "specialFreight": true,
+          "specialPrices": true
+        },
+        "evidence": "Screenshot compartilhado pelo usuário da área autenticada Assinaturas > Ativas; status do plano exibido como Ativa e os benefícios marcados como disponíveis.",
+        "nextAction": "Abrir a oferta/SKU autenticada ou compartilhar a URL da página de detalhes para validar preço, elegibilidade e cupom no carrinho."
       }
     }
   ]
