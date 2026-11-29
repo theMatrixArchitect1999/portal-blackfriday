@@ -333,3 +333,6 @@ dialog::backdrop {
 .product-cell{display:grid;gap:4px;min-width:210px}.product-actions{display:flex;align-items:center;flex-wrap:wrap;gap:5px;min-height:38px}.product-actions .badge,.product-actions .tag{min-height:22px;padding-block:2px}.product-actions .product-photo-button,.product-actions .spec-icon,.product-actions .specbtn{flex:none;margin-left:0}#price-table td:first-child{vertical-align:middle}#price-table .product-cell strong{font-size:14px;line-height:1.2}@media(max-width:560px){.product-cell{min-width:190px}.product-actions{gap:4px}.product-actions .badge{font-size:10px}}
 
 #price-table table{min-width:1080px}
+
+/* Produto em duas linhas: título; tags e ações alinhados */
+.product-actions .model-tags{margin-left:0}.product-actions .amb,.product-actions .st-out,.product-actions .st-none{margin-left:0}.product-actions .specbtn{width:38px;min-width:38px;margin-left:0}.product-actions .price-history-button,.product-actions .product-photo-button{margin-left:0}.product-actions{margin-top:6px}

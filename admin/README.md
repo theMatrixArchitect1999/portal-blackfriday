@@ -15,7 +15,7 @@ administrativo.
 - `sincronizar-dados.mjs`: sincroniza cada `dados.json` com o JSON embutido da página,
   preservando o funcionamento offline.
 - `zoom-map.json`: mapa versionado de correspondências manuais exatas entre produtos
-  do Zoom e itens do portal. Entradas sem `portalMatch` são apenas demonstrativas.
+  do Zoom e itens do portal. Entradas sem `portalMatch` são apenas demonstrativas; o mapa pode crescer sem limite fixo.
 - `atualizar-historico-zoom.mjs`: coleta o histórico de 12 meses do endpoint Zoom,
   limita a uma requisição por segundo, usa cache local, compacta pontos de mudança e
   atualiza somente as correspondências exatas declaradas no mapa.

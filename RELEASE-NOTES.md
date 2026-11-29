@@ -2,6 +2,14 @@
 
 ## v013 — 29/11/2026
 
+### Histórico de preços ampliado
+
+- O mapa Zoom agora aceita mais de quatro entradas e produtos por `id` ou `key`.
+- Dell Pro P2725QE associado ao Zoom 13994330 com match exato por modelo, 27" e 4K: 35 mudanças; faixa R$ 2.731,41–3.839,00; atual R$ 2.735,10.
+- Ícone `$` aparece em todos os produtos: ativo quando há histórico validado; cinza/desabilitado quando ainda não existe match seguro.
+- Buscapé permanece somente como fonte planejada até existir endpoint/evidência estável equivalente.
+
+
 ### Dell e Alienware 4K/4K+
 
 - Categoria Monitores ampliada para 23 modelos, com 13 Dell/Alienware oficiais de 27 e 32 polegadas em 4K.

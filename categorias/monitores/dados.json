@@ -946,6 +946,170 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/monitor/monitor-dell-p2725qe",
+        "date": "2026-11-29T20:48:33.040Z",
+        "currency": "BRL",
+        "productId": "13994330",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência manual exata: marca Dell, modelo P2725QE, 27 polegadas e resolução 4K."
+        ],
+        "points": [
+          {
+            "date": "2026-03-11",
+            "price": 3069
+          },
+          {
+            "date": "2026-03-22",
+            "price": 3459
+          },
+          {
+            "date": "2026-03-23",
+            "price": 3069
+          },
+          {
+            "date": "2026-03-28",
+            "price": 3459
+          },
+          {
+            "date": "2026-04-07",
+            "price": 3069
+          },
+          {
+            "date": "2026-04-21",
+            "price": 3459
+          },
+          {
+            "date": "2026-04-23",
+            "price": 3216.87
+          },
+          {
+            "date": "2026-04-28",
+            "price": 3355.23
+          },
+          {
+            "date": "2026-05-01",
+            "price": 3286.05
+          },
+          {
+            "date": "2026-05-07",
+            "price": 3182.28
+          },
+          {
+            "date": "2026-05-08",
+            "price": 3324.05
+          },
+          {
+            "date": "2026-05-15",
+            "price": 3254.07
+          },
+          {
+            "date": "2026-05-25",
+            "price": 2915.55
+          },
+          {
+            "date": "2026-06-02",
+            "price": 2854.17
+          },
+          {
+            "date": "2026-06-10",
+            "price": 2915.55
+          },
+          {
+            "date": "2026-06-11",
+            "price": 3276.55
+          },
+          {
+            "date": "2026-06-20",
+            "price": 3286.05
+          },
+          {
+            "date": "2026-06-22",
+            "price": 3216.87
+          },
+          {
+            "date": "2026-06-30",
+            "price": 2854.17
+          },
+          {
+            "date": "2026-07-17",
+            "price": 2731.41
+          },
+          {
+            "date": "2026-07-21",
+            "price": 3069
+          },
+          {
+            "date": "2026-07-28",
+            "price": 3018.99
+          },
+          {
+            "date": "2026-08-04",
+            "price": 2762.1
+          },
+          {
+            "date": "2026-08-18",
+            "price": 2823.48
+          },
+          {
+            "date": "2026-08-22",
+            "price": 2849.05
+          },
+          {
+            "date": "2026-08-29",
+            "price": 3647.05
+          },
+          {
+            "date": "2026-08-31",
+            "price": 3286.05
+          },
+          {
+            "date": "2026-09-01",
+            "price": 3113.1
+          },
+          {
+            "date": "2026-09-12",
+            "price": 3216.87
+          },
+          {
+            "date": "2026-09-15",
+            "price": 3286.05
+          },
+          {
+            "date": "2026-09-19",
+            "price": 3455.1
+          },
+          {
+            "date": "2026-09-20",
+            "price": 3839
+          },
+          {
+            "date": "2026-11-03",
+            "price": 3455.1
+          },
+          {
+            "date": "2026-11-23",
+            "price": 2735.1
+          },
+          {
+            "date": "2026-11-29",
+            "price": 2735.1
+          }
+        ],
+        "rawPoints": 222,
+        "coverageStart": "2026-03-11",
+        "coverageEnd": "2026-11-29",
+        "min": 2731.41,
+        "max": 3839,
+        "current": 2735.1,
+        "currentDate": "2026-11-29"
       }
     },
     {

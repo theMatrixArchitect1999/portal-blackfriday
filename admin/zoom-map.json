@@ -58,6 +58,27 @@
       "notes": [
         "Correspondência manual exata: Kindle de 11ª geração, 16 GB e tela de 6 polegadas."
       ]
+    },
+    {
+      "sku": "dell-p2725qe",
+      "zoomProductId": "13994330",
+      "zoomUrl": "https://www.zoom.com.br/monitor/monitor-dell-p2725qe",
+      "brand": "Dell",
+      "model": "Dell Pro P2725QE 27 4K",
+      "portalMatch": {
+        "dataFile": "categorias/monitores/dados.json",
+        "collection": "monitors",
+        "id": "dell-p2725qe",
+        "identity": {
+          "brand": "Dell",
+          "model": "Pro P2725QE",
+          "displaySize": 27,
+          "resolution": "4K"
+        }
+      },
+      "notes": [
+        "Correspondência manual exata: marca Dell, modelo P2725QE, 27 polegadas e resolução 4K."
+      ]
     }
   ]
 }

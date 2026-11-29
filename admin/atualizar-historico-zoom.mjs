@@ -31,7 +31,7 @@ function exactPortalItem(data, entry) {
   if (!match) return null;
   const items = data[match.collection];
   if (!Array.isArray(items)) throw new Error(`${match.dataFile}: coleção ${match.collection} ausente`);
-  const candidates = items.filter(item => item.id === match.id);
+  const candidates = items.filter(item => (item.id || item.key) === match.id);
   if (candidates.length !== 1) throw new Error(`${match.dataFile}: id ${match.id} não é único`);
   const item = candidates[0];
   for (const [key, expected] of Object.entries(match.identity || {})) {
@@ -153,8 +153,8 @@ function makeHistory(entry, raw, fetchedAt) {
 }
 
 const map = readJson(mapPath);
-if (map.version !== 1 || !Array.isArray(map.entries) || map.entries.length !== 4) {
-  throw new Error("zoom-map.json inválido: versão 1 e quatro entradas esperadas");
+if (map.version !== 1 || !Array.isArray(map.entries) || map.entries.length < 1) {
+  throw new Error("zoom-map.json inválido: versão 1 e ao menos uma entrada são esperadas");
 }
 const cache = fs.existsSync(cachePath)
   ? readJson(cachePath)

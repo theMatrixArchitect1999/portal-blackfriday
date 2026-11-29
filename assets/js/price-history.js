@@ -107,11 +107,11 @@
 
   function decorate(root) {
     Array.prototype.forEach.call(root.querySelectorAll("article"), function (article) {
-      var price = article.querySelector(".price");
+      var price = article.querySelector(".price,.c-price");
       if (!price || article.querySelector(".price-history-button")) return;
       var item = itemFor(article);
-      if (!item || !item.priceHistory) return;
-      var active = ["ok", "partial"].indexOf(item.priceHistory.status) >= 0;
+      if (!item) return;
+      var active = !!item.priceHistory && ["ok", "partial"].indexOf(item.priceHistory.status) >= 0;
       var button = document.createElement("button");
       button.type = "button";
       button.className = "price-history-button";
@@ -122,6 +122,25 @@
       button.style.cssText = "margin-left:8px;width:28px;height:28px;padding:0;border:1px solid #bfc6d2;border-radius:8px;background:" + (active ? "#fff;color:#172033;cursor:pointer" : "#eef0f3;color:#858b96;cursor:not-allowed") + ";font-weight:800;vertical-align:middle";
       if (active) button.addEventListener("click", function () { showHistory(item); });
       price.appendChild(button);
+    });
+    Array.prototype.forEach.call(root.querySelectorAll("table tbody tr"), function (row) {
+      if (row.querySelector(".price-history-button")) return;
+      var item = itemFor(row);
+      if (!item) return;
+      var cells = Array.prototype.slice.call(row.querySelectorAll("td"));
+      var target = cells.find(function (cell) { return /R\$/.test(cell.textContent || ""); });
+      if (!target) return;
+      var active = !!item.priceHistory && ["ok", "partial"].indexOf(item.priceHistory.status) >= 0;
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "price-history-button";
+      button.textContent = "$";
+      button.disabled = !active;
+      button.title = active ? "Abrir histórico de preços no Zoom" : "Histórico de preços ainda não mapeado para este produto";
+      button.setAttribute("aria-label", button.title);
+      button.style.cssText = "margin-left:6px;width:28px;height:28px;padding:0;border:1px solid #bfc6d2;border-radius:8px;background:" + (active ? "#fff;color:#172033;cursor:pointer" : "#eef0f3;color:#858b96;cursor:not-allowed") + ";font-weight:800;vertical-align:middle";
+      if (active) button.addEventListener("click", function () { showHistory(item); });
+      target.appendChild(button);
     });
   }
 

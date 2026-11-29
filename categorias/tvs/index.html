@@ -525,7 +525,7 @@ function cmp(a,b,key,type,dir){
 function masterCells(t,minP){
   var tc=TECH_CLASS[t.techGroup]||'b-led';
   return {
-    name:'<td><div class="name">'+esc(t.name)+star(t)+stBadge(t)+(t.ambilight?'<span class="badge amb">Ambilight</span>':'')+modelTags(t)+'</div><div class="sub" style="margin-top:7px">'+specBtn(t)+'</div></td>',
+    name:'<td><div class="name">'+esc(t.name)+star(t)+'</div><div class="product-actions">'+stBadge(t)+(t.ambilight?'<span class="badge amb">Ambilight</span>':'')+modelTags(t)+specBtn(t)+'</div></td>',
     size:'<td class="nowrap">'+(t.size||65)+'"</td>',
     lineName:'<td class="nowrap">'+(t.lineName?esc(t.lineName):'<span class="dim">—</span>')+'</td>',
     techGroup:'<td class="tech"><span class="badge '+tc+'">'+esc(t.techGroup)+'</span>'+(t.tech!==t.techGroup?'<div class="sub">'+noteCell(t.tech,'Tecnologia')+'</div>':'')+'</td>',
@@ -593,7 +593,7 @@ function renderStores(){
   var body=list.map(function(t){
     var prices=STORES.map(function(s){var c=t.stores[s]; return (c&&c.price!=null&&!c.flag)?c.price:null;}).filter(function(x){return x!=null;});
     var min=prices.length?Math.min.apply(null,prices):null;
-    return '<tr><td><div class="name">'+esc(t.name)+star(t)+stBadge(t)+(t.ambilight?'<span class="badge amb">Ambilight</span>':'')+modelTags(t)+'</div><div class="sub" style="margin-top:7px">'+specBtn(t)+'</div></td>'
+    return '<tr><td><div class="name">'+esc(t.name)+star(t)+'</div><div class="product-actions">'+stBadge(t)+(t.ambilight?'<span class="badge amb">Ambilight</span>':'')+modelTags(t)+specBtn(t)+'</div></td>'
       +cols.map(function(col){
         if(col.k==='os') return '<td class="nowrap">'+esc(t.osGroup||'n/i')+'</td>';
         if(col.k==='bestPrice') return '<td class="nowrap">'+brl(t.bestPrice)+'</td>';
@@ -1206,6 +1206,7 @@ if(ft)new MutationObserver(function(){sync()}).observe(ft,{childList:true});
 })();
 </script>
 <script src="../../assets/js/portal-a11y.js"></script>
+<script src="../../assets/js/price-history.js"></script>
 <script src="../../assets/js/product-photo.js"></script>
 </body>
 </html>
