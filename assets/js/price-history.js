@@ -90,7 +90,7 @@
     var render = function (months) {
       var points = pointsFor(history, months);
       body.innerHTML =
-        '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px"><button type="button" data-history-range="6" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 6 ? "#172033;color:#fff" : "#fff;color:#172033") + '">6 meses</button><button type="button" data-history-range="12" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 12 ? "#172033;color:#fff" : "#fff;color:#172033") + '">1 ano</button></div>' +
+        '<div class="history-range-control" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px"><button type="button" data-history-range="1" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 1 ? "#172033;color:#fff" : "#fff;color:#172033") + '">1 mês</button><button type="button" data-history-range="2" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 2 ? "#172033;color:#fff" : "#fff;color:#172033") + '">2 meses</button><button type="button" data-history-range="6" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 6 ? "#172033;color:#fff" : "#fff;color:#172033") + '">6 meses</button><button type="button" data-history-range="12" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 12 ? "#172033;color:#fff" : "#fff;color:#172033") + '">1 ano</button></div>' +
         '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px"><div style="border:1px solid #e1e5ec;border-radius:10px;padding:10px"><small>Mínimo</small><strong style="display:block">' + money(history.min) + '</strong></div><div style="border:1px solid #e1e5ec;border-radius:10px;padding:10px"><small>Máximo</small><strong style="display:block">' + money(history.max) + '</strong></div><div style="border:1px solid #e1e5ec;border-radius:10px;padding:10px"><small>Atual</small><strong style="display:block">' + money(history.current) + '</strong></div></div>' +
         chart(points) +
         '<p style="margin:12px 0 0"><a href="' + escapeHtml(history.sourceUrl) + '" target="_blank" rel="noopener">Ver produto no Zoom →</a></p>' +
@@ -101,7 +101,7 @@
         button.addEventListener("click", function () { render(Number(button.dataset.historyRange)); });
       });
     };
-    render(12);
+    render(1);
     modal.dialog.showModal();
   }
 

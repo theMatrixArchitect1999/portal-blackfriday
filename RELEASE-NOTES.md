@@ -2,6 +2,8 @@
 
 ## v013 — 29/11/2026
 
+- Histórico Zoom agora oferece 1 mês, 2 meses, 6 meses e 1 ano; abre por padrão em 1 mês.
+
 ### Cobertura ampliada do histórico de preços
 
 - 29 históricos exatos ativos no portal: 26 TVs, 1 monitor Dell P2725QE, 1 Xiaomi X20 Max e 1 Kindle.
