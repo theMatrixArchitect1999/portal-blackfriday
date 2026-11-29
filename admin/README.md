@@ -58,3 +58,9 @@ Fontes bloqueadas ou que exijam login devem pausar e solicitar ação humana.
 - ofertas novas, usadas e recondicionadas permanecem separadas;
 - toda atualização precisa de URL e data;
 - vendedor empresa/pessoa física deve ser confirmado, não deduzido apenas pelo marketplace.
+
+### BenchPromos
+
+- `atualizar-historico-benchpromos.mjs` coleta 30 dias por SKU/slug na API GraphQL pública.
+- A série à vista e a série parcelada são mantidas separadas (valores da API em centavos, convertidos para BRL).
+- Integração atual: Samsung Odyssey OLED G8 32 LS32FG810SNXZD.

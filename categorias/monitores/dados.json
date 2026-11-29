@@ -667,6 +667,58 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "LS32FG810SNXZD",
+      "priceHistory": {
+        "source": "BenchPromos",
+        "sourceUrl": "https://benchpromos.com.br/monitores/monitor-gamer-samsung-odyssey-oled-g8-32-oled-4k-240hz--ls32fg810snxzd",
+        "date": "2026-11-29T21:31:19.507Z",
+        "currency": "BRL",
+        "productId": "monitor-gamer-samsung-odyssey-oled-g8-32-oled-4k-240hz--ls32fg810snxzd",
+        "periodMonths": 1,
+        "status": "partial",
+        "confidence": "alta",
+        "notes": [
+          "Histórico público do BenchPromos com cobertura de 30 dias.",
+          "Preço à vista em centavos no endpoint; convertido para BRL.",
+          "Fonte alternativa ao Zoom; corresponde exatamente ao SKU LS32FG810SNXZD."
+        ],
+        "points": [
+          {
+            "date": "2026-10-30",
+            "price": 7266.46
+          },
+          {
+            "date": "2026-11-29",
+            "price": 7266.46
+          }
+        ],
+        "installment": {
+          "points": [
+            {
+              "date": "2026-10-30",
+              "price": 7438.44
+            },
+            {
+              "date": "2026-11-10",
+              "price": 7898.32
+            },
+            {
+              "date": "2026-11-29",
+              "price": 7898.32
+            }
+          ],
+          "min": 7438.44,
+          "max": 7898.32,
+          "current": 7898.32
+        },
+        "rawPoints": 31,
+        "coverageStart": "2026-10-30",
+        "coverageEnd": "2026-11-29",
+        "min": 7266.46,
+        "max": 7266.46,
+        "current": 7266.46,
+        "currentDate": "2026-11-29"
       }
     },
     {

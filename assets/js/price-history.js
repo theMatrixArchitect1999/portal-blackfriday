@@ -31,10 +31,11 @@
     return history.points.filter(function (point) { return new Date(point.date + "T00:00:00") >= cutoff; });
   }
 
-  function chart(points) {
+  function chart(points, installmentPoints) {
     if (!points.length) return '<p>Sem pontos disponíveis para o período.</p>';
     var width = 760, height = 260, left = 54, right = 18, top = 18, bottom = 38;
     var values = points.map(function (point) { return point.price; });
+    if (installmentPoints) values = values.concat(installmentPoints.map(function (point) { return point.price; }));
     var low = Math.min.apply(null, values), high = Math.max.apply(null, values);
     var padding = Math.max((high - low) * 0.08, 1);
     var minY = low - padding, maxY = high + padding;
@@ -42,15 +43,13 @@
     var spanTime = Math.max(lastTime - firstTime, 86400000);
     var x = function (date) { return left + (Date.parse(date) - firstTime) / spanTime * (width - left - right); };
     var y = function (price) { return top + (maxY - price) / (maxY - minY) * (height - top - bottom); };
-    var path = "M " + x(points[0].date) + " " + y(points[0].price);
-    for (var i = 1; i < points.length; i += 1) {
-      path += " H " + x(points[i].date) + " V " + y(points[i].price);
-    }
+    function stepPath(series) { var out = "M " + x(series[0].date) + " " + y(series[0].price); for (var i = 1; i < series.length; i += 1) out += " H " + x(series[i].date) + " V " + y(series[i].price); return out; }
+    var path = stepPath(points), installmentPath = installmentPoints ? stepPath(installmentPoints) : null;
     var ticks = [high, (high + low) / 2, low].map(function (value) {
       var yy = y(value);
       return '<line x1="' + left + '" y1="' + yy + '" x2="' + (width - right) + '" y2="' + yy + '" stroke="#d9dde5" stroke-dasharray="4 4"/><text x="' + (left - 8) + '" y="' + (yy + 4) + '" text-anchor="end" font-size="12" fill="currentColor">' + escapeHtml(money(value)) + "</text>";
     }).join("");
-    return '<svg viewBox="0 0 ' + width + " " + height + '" role="img" aria-label="Gráfico em degraus do histórico de preços" style="display:block;width:100%;height:auto;min-height:180px"><rect width="100%" height="100%" fill="transparent"/>' + ticks + '<path d="' + path + '" fill="none" stroke="#167d55" stroke-width="3" vector-effect="non-scaling-stroke"/><text x="' + left + '" y="' + (height - 10) + '" font-size="12" fill="currentColor">' + escapeHtml(points[0].date.split("-").reverse().slice(0, 2).join("/")) + '</text><text x="' + (width - right) + '" y="' + (height - 10) + '" text-anchor="end" font-size="12" fill="currentColor">' + escapeHtml(points.at(-1).date.split("-").reverse().slice(0, 2).join("/")) + "</text></svg>";
+    return '<svg viewBox="0 0 ' + width + " " + height + '" role="img" aria-label="Gráfico em degraus do histórico de preços" style="display:block;width:100%;height:auto;min-height:180px"><rect width="100%" height="100%" fill="transparent"/>' + ticks + '<path d="' + path + '" fill="none" stroke="#167d55" stroke-width="3" vector-effect="non-scaling-stroke"/>' + (installmentPath ? '<path d="' + installmentPath + '" fill="none" stroke="#1351b4" stroke-width="3" stroke-dasharray="7 4" vector-effect="non-scaling-stroke"/>' : '') + '<text x="' + left + '" y="' + (height - 10) + '" font-size="12" fill="currentColor">' + escapeHtml(points[0].date.split("-").reverse().slice(0, 2).join("/")) + '</text><text x="' + (width - right) + '" y="' + (height - 10) + '" text-anchor="end" font-size="12" fill="currentColor">' + escapeHtml(points.at(-1).date.split("-").reverse().slice(0, 2).join("/")) + "</text></svg>";
   }
 
   function historyDialog() {
@@ -92,8 +91,9 @@
       body.innerHTML =
         '<div class="history-range-control" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px"><button type="button" data-history-range="1" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 1 ? "#172033;color:#fff" : "#fff;color:#172033") + '">1 mês</button><button type="button" data-history-range="2" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 2 ? "#172033;color:#fff" : "#fff;color:#172033") + '">2 meses</button><button type="button" data-history-range="6" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 6 ? "#172033;color:#fff" : "#fff;color:#172033") + '">6 meses</button><button type="button" data-history-range="12" style="padding:7px 11px;border-radius:999px;border:1px solid #ccd2dc;background:' + (months === 12 ? "#172033;color:#fff" : "#fff;color:#172033") + '">1 ano</button></div>' +
         '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px"><div style="border:1px solid #e1e5ec;border-radius:10px;padding:10px"><small>Mínimo</small><strong style="display:block">' + money(history.min) + '</strong></div><div style="border:1px solid #e1e5ec;border-radius:10px;padding:10px"><small>Máximo</small><strong style="display:block">' + money(history.max) + '</strong></div><div style="border:1px solid #e1e5ec;border-radius:10px;padding:10px"><small>Atual</small><strong style="display:block">' + money(history.current) + '</strong></div></div>' +
-        chart(points) +
-        '<p style="margin:12px 0 0"><a href="' + escapeHtml(history.sourceUrl) + '" target="_blank" rel="noopener">Ver produto no Zoom →</a></p>' +
+        (history.installment ? '<div style="display:flex;gap:14px;flex-wrap:wrap;margin:0 0 6px;font-size:13px"><span><b style="color:#167d55">—</b> À vista</span><span><b style="color:#1351b4">- -</b> Parcelado</span></div><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px"><div style="border:1px solid #dfe3ea;border-radius:10px;padding:10px"><small>Parcelado mínimo</small><strong style="display:block">' + money(history.installment.min) + '</strong></div><div style="border:1px solid #dfe3ea;border-radius:10px;padding:10px"><small>Parcelado máximo</small><strong style="display:block">' + money(history.installment.max) + '</strong></div><div style="border:1px solid #dfe3ea;border-radius:10px;padding:10px"><small>Parcelado atual</small><strong style="display:block">' + money(history.installment.current) + '</strong></div></div>' : '') +
+        chart(points, history.installment ? pointsFor({points:history.installment.points}, months) : null) +
+        '<p style="margin:12px 0 0"><a href="' + escapeHtml(history.sourceUrl) + '" target="_blank" rel="noopener">Ver produto no ' + escapeHtml(history.source) + ' →</a></p>' +
         '<p style="font-size:13px;color:#596273;margin:10px 0 0"><strong>Aviso:</strong> histórico do menor preço observado e diário; o preço pode mudar. A Amazon é excluída das ofertas/recomendações do portal.</p>' +
         (history.status === "partial" ? '<p style="font-size:13px;color:#8a4b08"><strong>Cobertura parcial:</strong> o período disponibilizado é menor ou incompleto.</p>' : "") +
         '<p style="font-size:12px;color:#6f7785">Fonte: ' + escapeHtml(history.source) + " · " + escapeHtml(history.date) + " · " + escapeHtml(history.confidence) + " confiança</p>";

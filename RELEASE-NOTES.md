@@ -11,6 +11,7 @@
 - TVs recebem histórico por SKU/key com 26 matches validados; 114 permanecem sem correspondência segura.
 - Celulares, tablets e aspiradores verticais continuam com `$` desabilitado até existir correspondência exata por SKU/capacidade/geração.
 - Buscapé não foi incorporado por falta de endpoint público/evidência técnica equivalente.
+- BenchPromos adicionado para o Samsung Odyssey OLED G8 LS32FG810SNXZD: 30 dias com séries À vista e Parcelado, legenda e métricas separadas.
 
 
 ### Histórico de preços ampliado
