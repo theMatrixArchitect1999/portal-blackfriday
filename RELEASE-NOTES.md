@@ -2,6 +2,15 @@
 
 ## v013 — 29/11/2026
 
+### Cobertura ampliada do histórico de preços
+
+- 29 históricos exatos ativos no portal: 26 TVs, 1 monitor Dell P2725QE, 1 Xiaomi X20 Max e 1 Kindle.
+- Mapa ampliado para 32 entradas; 3 permanecem demonstrativas sem associação ao catálogo.
+- TVs recebem histórico por SKU/key com 26 matches validados; 114 permanecem sem correspondência segura.
+- Celulares, tablets e aspiradores verticais continuam com `$` desabilitado até existir correspondência exata por SKU/capacidade/geração.
+- Buscapé não foi incorporado por falta de endpoint público/evidência técnica equivalente.
+
+
 ### Histórico de preços ampliado
 
 - O mapa Zoom agora aceita mais de quatro entradas e produtos por `id` ou `key`.

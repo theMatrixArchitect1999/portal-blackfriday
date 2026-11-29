@@ -144,6 +144,90 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-led-65-philips-4k-65pug8100-78",
+        "date": "2026-11-29T20:59:47.122Z",
+        "currency": "BRL",
+        "productId": "13994778",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-10-09",
+            "price": 3039
+          },
+          {
+            "date": "2026-10-22",
+            "price": 3229.05
+          },
+          {
+            "date": "2026-10-23",
+            "price": 3149.1
+          },
+          {
+            "date": "2026-10-26",
+            "price": 3229.05
+          },
+          {
+            "date": "2026-11-03",
+            "price": 2929.9
+          },
+          {
+            "date": "2026-11-05",
+            "price": 3127.08
+          },
+          {
+            "date": "2026-11-10",
+            "price": 2999.9
+          },
+          {
+            "date": "2026-11-12",
+            "price": 2899
+          },
+          {
+            "date": "2026-11-14",
+            "price": 3127.08
+          },
+          {
+            "date": "2026-11-19",
+            "price": 2800
+          },
+          {
+            "date": "2026-11-20",
+            "price": 3041.92
+          },
+          {
+            "date": "2026-11-25",
+            "price": 2902.5
+          },
+          {
+            "date": "2026-11-27",
+            "price": 2999.9
+          },
+          {
+            "date": "2026-11-28",
+            "price": 2944.05
+          },
+          {
+            "date": "2026-11-29",
+            "price": 2953.55
+          }
+        ],
+        "rawPoints": 52,
+        "coverageStart": "2026-10-09",
+        "coverageEnd": "2026-11-29",
+        "min": 2800,
+        "max": 3229.05,
+        "current": 2953.55,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -486,6 +570,502 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qled-65-hisense-4k-65q6qv",
+        "date": "2026-11-29T20:59:48.105Z",
+        "currency": "BRL",
+        "productId": "13993648",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "alta",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 2840.5
+          },
+          {
+            "date": "2025-12-03",
+            "price": 2499
+          },
+          {
+            "date": "2025-12-06",
+            "price": 2840.5
+          },
+          {
+            "date": "2025-12-17",
+            "price": 3299
+          },
+          {
+            "date": "2025-12-18",
+            "price": 3228.06
+          },
+          {
+            "date": "2025-12-19",
+            "price": 3199
+          },
+          {
+            "date": "2025-12-23",
+            "price": 3299
+          },
+          {
+            "date": "2026-01-05",
+            "price": 3109
+          },
+          {
+            "date": "2026-01-10",
+            "price": 3043.55
+          },
+          {
+            "date": "2026-01-12",
+            "price": 2945.37
+          },
+          {
+            "date": "2026-01-19",
+            "price": 3109
+          },
+          {
+            "date": "2026-01-21",
+            "price": 4559
+          },
+          {
+            "date": "2026-01-22",
+            "price": 3099
+          },
+          {
+            "date": "2026-01-24",
+            "price": 3109
+          },
+          {
+            "date": "2026-01-28",
+            "price": 3272.63
+          },
+          {
+            "date": "2026-01-30",
+            "price": 3199
+          },
+          {
+            "date": "2026-02-02",
+            "price": 3109
+          },
+          {
+            "date": "2026-02-03",
+            "price": 3148.2
+          },
+          {
+            "date": "2026-02-05",
+            "price": 3109
+          },
+          {
+            "date": "2026-02-06",
+            "price": 2945.37
+          },
+          {
+            "date": "2026-02-10",
+            "price": 3109
+          },
+          {
+            "date": "2026-02-11",
+            "price": 3099.76
+          },
+          {
+            "date": "2026-02-12",
+            "price": 3051.38
+          },
+          {
+            "date": "2026-02-13",
+            "price": 3002.86
+          },
+          {
+            "date": "2026-02-14",
+            "price": 3099
+          },
+          {
+            "date": "2026-02-17",
+            "price": 3109
+          },
+          {
+            "date": "2026-02-18",
+            "price": 3002.86
+          },
+          {
+            "date": "2026-02-24",
+            "price": 3099.76
+          },
+          {
+            "date": "2026-03-04",
+            "price": 3101.66
+          },
+          {
+            "date": "2026-03-05",
+            "price": 2999
+          },
+          {
+            "date": "2026-03-09",
+            "price": 2749.9
+          },
+          {
+            "date": "2026-03-12",
+            "price": 2999
+          },
+          {
+            "date": "2026-03-28",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-03-30",
+            "price": 3078
+          },
+          {
+            "date": "2026-03-31",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-04-01",
+            "price": 3074.48
+          },
+          {
+            "date": "2026-04-02",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-04-09",
+            "price": 3196.66
+          },
+          {
+            "date": "2026-04-11",
+            "price": 3292.98
+          },
+          {
+            "date": "2026-04-13",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-04-16",
+            "price": 3299
+          },
+          {
+            "date": "2026-04-17",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-04-18",
+            "price": 3299
+          },
+          {
+            "date": "2026-04-20",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-04-21",
+            "price": 3299
+          },
+          {
+            "date": "2026-04-22",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-04-23",
+            "price": 3199
+          },
+          {
+            "date": "2026-04-26",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-04-29",
+            "price": 3099.76
+          },
+          {
+            "date": "2026-05-06",
+            "price": 3097.86
+          },
+          {
+            "date": "2026-05-07",
+            "price": 3080.56
+          },
+          {
+            "date": "2026-05-13",
+            "price": 3039.05
+          },
+          {
+            "date": "2026-05-21",
+            "price": 3097.1
+          },
+          {
+            "date": "2026-05-23",
+            "price": 3154.68
+          },
+          {
+            "date": "2026-05-25",
+            "price": 3099
+          },
+          {
+            "date": "2026-05-26",
+            "price": 3001.94
+          },
+          {
+            "date": "2026-05-27",
+            "price": 2999
+          },
+          {
+            "date": "2026-05-29",
+            "price": 2991.12
+          },
+          {
+            "date": "2026-05-30",
+            "price": 2999
+          },
+          {
+            "date": "2026-06-01",
+            "price": 2870.56
+          },
+          {
+            "date": "2026-06-10",
+            "price": 2991.12
+          },
+          {
+            "date": "2026-06-12",
+            "price": 2821.17
+          },
+          {
+            "date": "2026-06-16",
+            "price": 2991.12
+          },
+          {
+            "date": "2026-06-17",
+            "price": 2906.15
+          },
+          {
+            "date": "2026-06-20",
+            "price": 2900.83
+          },
+          {
+            "date": "2026-06-21",
+            "price": 2789.1
+          },
+          {
+            "date": "2026-06-23",
+            "price": 2854
+          },
+          {
+            "date": "2026-06-24",
+            "price": 2900.83
+          },
+          {
+            "date": "2026-06-27",
+            "price": 3055.15
+          },
+          {
+            "date": "2026-06-29",
+            "price": 2999.9
+          },
+          {
+            "date": "2026-07-02",
+            "price": 3093.09
+          },
+          {
+            "date": "2026-07-03",
+            "price": 2991.12
+          },
+          {
+            "date": "2026-07-17",
+            "price": 3194.1
+          },
+          {
+            "date": "2026-07-25",
+            "price": 3399.99
+          },
+          {
+            "date": "2026-08-03",
+            "price": 3299.99
+          },
+          {
+            "date": "2026-08-07",
+            "price": 3245.99
+          },
+          {
+            "date": "2026-08-11",
+            "price": 3399
+          },
+          {
+            "date": "2026-08-12",
+            "price": 3299.99
+          },
+          {
+            "date": "2026-08-14",
+            "price": 3299
+          },
+          {
+            "date": "2026-08-18",
+            "price": 3399
+          },
+          {
+            "date": "2026-08-28",
+            "price": 3299
+          },
+          {
+            "date": "2026-09-03",
+            "price": 3399
+          },
+          {
+            "date": "2026-09-06",
+            "price": 1999.6999999999998
+          },
+          {
+            "date": "2026-09-07",
+            "price": 3399
+          },
+          {
+            "date": "2026-09-08",
+            "price": 3499
+          },
+          {
+            "date": "2026-09-09",
+            "price": 2199
+          },
+          {
+            "date": "2026-09-11",
+            "price": 3299.95
+          },
+          {
+            "date": "2026-09-14",
+            "price": 3750.55
+          },
+          {
+            "date": "2026-09-15",
+            "price": 3399.99
+          },
+          {
+            "date": "2026-09-25",
+            "price": 3120
+          },
+          {
+            "date": "2026-09-26",
+            "price": 3146
+          },
+          {
+            "date": "2026-09-27",
+            "price": 3399.99
+          },
+          {
+            "date": "2026-09-28",
+            "price": 3389.9
+          },
+          {
+            "date": "2026-09-29",
+            "price": 3299.99
+          },
+          {
+            "date": "2026-09-30",
+            "price": 3389.9
+          },
+          {
+            "date": "2026-10-01",
+            "price": 3248.45
+          },
+          {
+            "date": "2026-10-02",
+            "price": 3189.99
+          },
+          {
+            "date": "2026-10-06",
+            "price": 1999
+          },
+          {
+            "date": "2026-10-07",
+            "price": 3179.99
+          },
+          {
+            "date": "2026-10-22",
+            "price": 3249.95
+          },
+          {
+            "date": "2026-10-25",
+            "price": 3382.9
+          },
+          {
+            "date": "2026-10-27",
+            "price": 3229.99
+          },
+          {
+            "date": "2026-11-02",
+            "price": 3210
+          },
+          {
+            "date": "2026-11-03",
+            "price": 2999
+          },
+          {
+            "date": "2026-11-05",
+            "price": 3198.9
+          },
+          {
+            "date": "2026-11-07",
+            "price": 2987
+          },
+          {
+            "date": "2026-11-09",
+            "price": 3019.99
+          },
+          {
+            "date": "2026-11-11",
+            "price": 2669.913
+          },
+          {
+            "date": "2026-11-13",
+            "price": 3198.9
+          },
+          {
+            "date": "2026-11-16",
+            "price": 3099.99
+          },
+          {
+            "date": "2026-11-19",
+            "price": 3188.9
+          },
+          {
+            "date": "2026-11-20",
+            "price": 2999
+          },
+          {
+            "date": "2026-11-21",
+            "price": 3188.9
+          },
+          {
+            "date": "2026-11-23",
+            "price": 2999.99
+          },
+          {
+            "date": "2026-11-25",
+            "price": 2745
+          },
+          {
+            "date": "2026-11-26",
+            "price": 2609.9100000000003
+          },
+          {
+            "date": "2026-11-28",
+            "price": 3029.45
+          },
+          {
+            "date": "2026-11-29",
+            "price": 3029.45
+          }
+        ],
+        "rawPoints": 365,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 1999,
+        "max": 4559,
+        "current": 3029.45,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -831,6 +1411,46 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qled-65-tcl-4k-65p7l",
+        "date": "2026-11-29T20:59:49.154Z",
+        "currency": "BRL",
+        "productId": "13994972",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-11",
+            "price": 3149.1
+          },
+          {
+            "date": "2026-11-17",
+            "price": 3199
+          },
+          {
+            "date": "2026-11-28",
+            "price": 3229.05
+          },
+          {
+            "date": "2026-11-29",
+            "price": 3229.05
+          }
+        ],
+        "rawPoints": 19,
+        "coverageStart": "2026-11-11",
+        "coverageEnd": "2026-11-29",
+        "min": 3149.1,
+        "max": 3229.05,
+        "current": 3229.05,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -1173,6 +1793,86 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-lg-4k-65qned70bsa",
+        "date": "2026-11-29T20:59:50.216Z",
+        "currency": "BRL",
+        "productId": "13994868",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-10-26",
+            "price": 3497.38
+          },
+          {
+            "date": "2026-10-29",
+            "price": 3766.4
+          },
+          {
+            "date": "2026-10-31",
+            "price": 3497.38
+          },
+          {
+            "date": "2026-11-14",
+            "price": 3714.06
+          },
+          {
+            "date": "2026-11-16",
+            "price": 3497.38
+          },
+          {
+            "date": "2026-11-18",
+            "price": 3620.81
+          },
+          {
+            "date": "2026-11-21",
+            "price": 3745.47
+          },
+          {
+            "date": "2026-11-23",
+            "price": 3941.55
+          },
+          {
+            "date": "2026-11-24",
+            "price": 3620.81
+          },
+          {
+            "date": "2026-11-25",
+            "price": 3599
+          },
+          {
+            "date": "2026-11-26",
+            "price": 3476.3
+          },
+          {
+            "date": "2026-11-27",
+            "price": 3419.05
+          },
+          {
+            "date": "2026-11-28",
+            "price": 3476.3
+          },
+          {
+            "date": "2026-11-29",
+            "price": 3704.05
+          }
+        ],
+        "rawPoints": 35,
+        "coverageStart": "2026-10-26",
+        "coverageEnd": "2026-11-29",
+        "min": 3419.05,
+        "max": 3941.55,
+        "current": 3704.05,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -2089,6 +2789,518 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+        "date": "2026-11-29T20:59:51.252Z",
+        "currency": "BRL",
+        "productId": "13992309",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "alta",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 3766.24
+          },
+          {
+            "date": "2025-12-04",
+            "price": 3889.28
+          },
+          {
+            "date": "2025-12-05",
+            "price": 3752.1
+          },
+          {
+            "date": "2025-12-22",
+            "price": 3960.55
+          },
+          {
+            "date": "2025-12-23",
+            "price": 3752.1
+          },
+          {
+            "date": "2025-12-25",
+            "price": 3913.02
+          },
+          {
+            "date": "2025-12-26",
+            "price": 3960.55
+          },
+          {
+            "date": "2025-12-28",
+            "price": 4118.97
+          },
+          {
+            "date": "2025-12-29",
+            "price": 3960.55
+          },
+          {
+            "date": "2026-01-12",
+            "price": 4654.05
+          },
+          {
+            "date": "2026-01-13",
+            "price": 3859
+          },
+          {
+            "date": "2026-01-14",
+            "price": 4654.05
+          },
+          {
+            "date": "2026-01-15",
+            "price": 3960.55
+          },
+          {
+            "date": "2026-01-16",
+            "price": 4654.05
+          },
+          {
+            "date": "2026-01-17",
+            "price": 3960.55
+          },
+          {
+            "date": "2026-01-19",
+            "price": 4489
+          },
+          {
+            "date": "2026-01-20",
+            "price": 3709
+          },
+          {
+            "date": "2026-01-21",
+            "price": 4654.05
+          },
+          {
+            "date": "2026-01-23",
+            "price": 4489
+          },
+          {
+            "date": "2026-01-24",
+            "price": 4252.73
+          },
+          {
+            "date": "2026-01-28",
+            "price": 4040.1
+          },
+          {
+            "date": "2026-01-31",
+            "price": 4299.99
+          },
+          {
+            "date": "2026-02-04",
+            "price": 4040.1
+          },
+          {
+            "date": "2026-02-05",
+            "price": 4252.5
+          },
+          {
+            "date": "2026-02-07",
+            "price": 3989.05
+          },
+          {
+            "date": "2026-02-08",
+            "price": 4252.5
+          },
+          {
+            "date": "2026-02-10",
+            "price": 4299.99
+          },
+          {
+            "date": "2026-02-12",
+            "price": 3989.05
+          },
+          {
+            "date": "2026-02-19",
+            "price": 4439
+          },
+          {
+            "date": "2026-02-20",
+            "price": 4349
+          },
+          {
+            "date": "2026-02-24",
+            "price": 4439
+          },
+          {
+            "date": "2026-02-26",
+            "price": 4399
+          },
+          {
+            "date": "2026-02-27",
+            "price": 4351.76
+          },
+          {
+            "date": "2026-03-03",
+            "price": 4238.14
+          },
+          {
+            "date": "2026-03-06",
+            "price": 4179.05
+          },
+          {
+            "date": "2026-03-10",
+            "price": 4179
+          },
+          {
+            "date": "2026-03-11",
+            "price": 3989.05
+          },
+          {
+            "date": "2026-03-14",
+            "price": 4262.56
+          },
+          {
+            "date": "2026-03-19",
+            "price": 4292.48
+          },
+          {
+            "date": "2026-03-25",
+            "price": 4299
+          },
+          {
+            "date": "2026-03-27",
+            "price": 4199
+          },
+          {
+            "date": "2026-03-31",
+            "price": 4165.66
+          },
+          {
+            "date": "2026-04-02",
+            "price": 4068.76
+          },
+          {
+            "date": "2026-04-09",
+            "price": 4139.15
+          },
+          {
+            "date": "2026-04-13",
+            "price": 4084.05
+          },
+          {
+            "date": "2026-04-14",
+            "price": 4073.52
+          },
+          {
+            "date": "2026-04-17",
+            "price": 4049.1
+          },
+          {
+            "date": "2026-04-23",
+            "price": 4056.32
+          },
+          {
+            "date": "2026-04-25",
+            "price": 4093.2
+          },
+          {
+            "date": "2026-04-30",
+            "price": 4117.2
+          },
+          {
+            "date": "2026-05-01",
+            "price": 4047.12
+          },
+          {
+            "date": "2026-05-05",
+            "price": 4093.11
+          },
+          {
+            "date": "2026-05-06",
+            "price": 4068.76
+          },
+          {
+            "date": "2026-05-07",
+            "price": 3971.86
+          },
+          {
+            "date": "2026-05-10",
+            "price": 3929.31
+          },
+          {
+            "date": "2026-05-11",
+            "price": 3971.86
+          },
+          {
+            "date": "2026-05-13",
+            "price": 4084.05
+          },
+          {
+            "date": "2026-05-16",
+            "price": 3824.1
+          },
+          {
+            "date": "2026-05-17",
+            "price": 3976.76
+          },
+          {
+            "date": "2026-05-22",
+            "price": 3824.1
+          },
+          {
+            "date": "2026-05-23",
+            "price": 3976.88
+          },
+          {
+            "date": "2026-05-24",
+            "price": 3991.13
+          },
+          {
+            "date": "2026-05-25",
+            "price": 3972.25
+          },
+          {
+            "date": "2026-05-27",
+            "price": 3991.13
+          },
+          {
+            "date": "2026-05-28",
+            "price": 4093.11
+          },
+          {
+            "date": "2026-05-31",
+            "price": 4157.2
+          },
+          {
+            "date": "2026-06-01",
+            "price": 4047.12
+          },
+          {
+            "date": "2026-06-02",
+            "price": 3894.05
+          },
+          {
+            "date": "2026-06-03",
+            "price": 3695.12
+          },
+          {
+            "date": "2026-06-06",
+            "price": 3783.12
+          },
+          {
+            "date": "2026-06-09",
+            "price": 3871.12
+          },
+          {
+            "date": "2026-06-10",
+            "price": 3908.24
+          },
+          {
+            "date": "2026-06-11",
+            "price": 3932.72
+          },
+          {
+            "date": "2026-06-12",
+            "price": 3709.27
+          },
+          {
+            "date": "2026-06-16",
+            "price": 3908.24
+          },
+          {
+            "date": "2026-06-17",
+            "price": 3846.65
+          },
+          {
+            "date": "2026-06-19",
+            "price": 3599.1
+          },
+          {
+            "date": "2026-06-20",
+            "price": 3412.89
+          },
+          {
+            "date": "2026-06-25",
+            "price": 3668.92
+          },
+          {
+            "date": "2026-07-02",
+            "price": 3799.94
+          },
+          {
+            "date": "2026-07-03",
+            "price": 3799
+          },
+          {
+            "date": "2026-07-04",
+            "price": 3519.07
+          },
+          {
+            "date": "2026-07-06",
+            "price": 3519.12
+          },
+          {
+            "date": "2026-07-07",
+            "price": 3519.11
+          },
+          {
+            "date": "2026-07-16",
+            "price": 3514.05
+          },
+          {
+            "date": "2026-07-17",
+            "price": 3695.12
+          },
+          {
+            "date": "2026-07-27",
+            "price": 3601.96
+          },
+          {
+            "date": "2026-07-29",
+            "price": 3695.12
+          },
+          {
+            "date": "2026-08-31",
+            "price": 3959.12
+          },
+          {
+            "date": "2026-09-01",
+            "price": 4099
+          },
+          {
+            "date": "2026-09-02",
+            "price": 3999.24
+          },
+          {
+            "date": "2026-09-10",
+            "price": 3995.98
+          },
+          {
+            "date": "2026-09-12",
+            "price": 3963.6
+          },
+          {
+            "date": "2026-09-15",
+            "price": 3890.7
+          },
+          {
+            "date": "2026-09-16",
+            "price": 3883.36
+          },
+          {
+            "date": "2026-09-17",
+            "price": 3883.35
+          },
+          {
+            "date": "2026-09-18",
+            "price": 3883.36
+          },
+          {
+            "date": "2026-09-21",
+            "price": 3883.35
+          },
+          {
+            "date": "2026-09-23",
+            "price": 3963.6
+          },
+          {
+            "date": "2026-10-01",
+            "price": 4369
+          },
+          {
+            "date": "2026-10-02",
+            "price": 4084.05
+          },
+          {
+            "date": "2026-10-06",
+            "price": 4080.35
+          },
+          {
+            "date": "2026-10-07",
+            "price": 3899
+          },
+          {
+            "date": "2026-10-13",
+            "price": 3988.68
+          },
+          {
+            "date": "2026-10-15",
+            "price": 3953.24
+          },
+          {
+            "date": "2026-10-16",
+            "price": 3799
+          },
+          {
+            "date": "2026-10-20",
+            "price": 3868.2
+          },
+          {
+            "date": "2026-10-26",
+            "price": 3799
+          },
+          {
+            "date": "2026-10-27",
+            "price": 3999
+          },
+          {
+            "date": "2026-10-29",
+            "price": 3789
+          },
+          {
+            "date": "2026-11-02",
+            "price": 3704.05
+          },
+          {
+            "date": "2026-11-03",
+            "price": 3609.05
+          },
+          {
+            "date": "2026-11-04",
+            "price": 3599
+          },
+          {
+            "date": "2026-11-06",
+            "price": 3776.86
+          },
+          {
+            "date": "2026-11-07",
+            "price": 3959.01
+          },
+          {
+            "date": "2026-11-09",
+            "price": 3599.1
+          },
+          {
+            "date": "2026-11-14",
+            "price": 3799
+          },
+          {
+            "date": "2026-11-19",
+            "price": 3699
+          },
+          {
+            "date": "2026-11-24",
+            "price": 3584.35
+          },
+          {
+            "date": "2026-11-25",
+            "price": 3475.32
+          },
+          {
+            "date": "2026-11-27",
+            "price": 3441.6
+          },
+          {
+            "date": "2026-11-29",
+            "price": 3999
+          }
+        ],
+        "rawPoints": 363,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 3412.89,
+        "max": 4654.05,
+        "current": 3999,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -2545,6 +3757,170 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-philips-4k-hdr-65pml9118-78",
+        "date": "2026-11-29T20:59:52.309Z",
+        "currency": "BRL",
+        "productId": "12548004",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 4499.1
+          },
+          {
+            "date": "2025-12-02",
+            "price": 5615.61
+          },
+          {
+            "date": "2025-12-03",
+            "price": 6199
+          },
+          {
+            "date": "2025-12-04",
+            "price": 6048.97
+          },
+          {
+            "date": "2025-12-05",
+            "price": 4999
+          },
+          {
+            "date": "2025-12-08",
+            "price": 6199
+          },
+          {
+            "date": "2025-12-09",
+            "price": 4999
+          },
+          {
+            "date": "2026-01-02",
+            "price": 5207.53
+          },
+          {
+            "date": "2026-01-04",
+            "price": 4999
+          },
+          {
+            "date": "2026-01-05",
+            "price": 5199.32
+          },
+          {
+            "date": "2026-01-06",
+            "price": 5199
+          },
+          {
+            "date": "2026-01-07",
+            "price": 4916.5
+          },
+          {
+            "date": "2026-01-09",
+            "price": 4913.42
+          },
+          {
+            "date": "2026-01-10",
+            "price": 4897.67
+          },
+          {
+            "date": "2026-01-11",
+            "price": 4895.6
+          },
+          {
+            "date": "2026-01-12",
+            "price": 4895.96
+          },
+          {
+            "date": "2026-01-14",
+            "price": 4901.49
+          },
+          {
+            "date": "2026-01-15",
+            "price": 4649
+          },
+          {
+            "date": "2026-01-28",
+            "price": 4951.54
+          },
+          {
+            "date": "2026-01-30",
+            "price": 4948.28
+          },
+          {
+            "date": "2026-01-31",
+            "price": 4965.23
+          },
+          {
+            "date": "2026-02-02",
+            "price": 5075.57
+          },
+          {
+            "date": "2026-02-13",
+            "price": 5199
+          },
+          {
+            "date": "2026-03-02",
+            "price": 4599
+          },
+          {
+            "date": "2026-11-16",
+            "price": 5173.35
+          },
+          {
+            "date": "2026-11-18",
+            "price": 5154.3
+          },
+          {
+            "date": "2026-11-20",
+            "price": 5179.65
+          },
+          {
+            "date": "2026-11-21",
+            "price": 5182.32
+          },
+          {
+            "date": "2026-11-22",
+            "price": 5182.7
+          },
+          {
+            "date": "2026-11-23",
+            "price": 5169.65
+          },
+          {
+            "date": "2026-11-25",
+            "price": 5167.2
+          },
+          {
+            "date": "2026-11-26",
+            "price": 5166.11
+          },
+          {
+            "date": "2026-11-27",
+            "price": 5165.35
+          },
+          {
+            "date": "2026-11-28",
+            "price": 5163.25
+          },
+          {
+            "date": "2026-11-29",
+            "price": 5163.25
+          }
+        ],
+        "rawPoints": 115,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 4499.1,
+        "max": 6199,
+        "current": 5163.25,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -2773,6 +4149,42 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-65-lg-4k-65mrgb85bsc",
+        "date": "2026-11-29T20:59:53.360Z",
+        "currency": "BRL",
+        "productId": "13994923",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-05",
+            "price": 4899
+          },
+          {
+            "date": "2026-11-26",
+            "price": 5499
+          },
+          {
+            "date": "2026-11-29",
+            "price": 5499
+          }
+        ],
+        "rawPoints": 11,
+        "coverageStart": "2026-11-05",
+        "coverageEnd": "2026-11-29",
+        "min": 4899,
+        "max": 5499,
+        "current": 5499,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -2887,6 +4299,150 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-tcl-4k-hdr-65c7l",
+        "date": "2026-11-29T20:59:54.402Z",
+        "currency": "BRL",
+        "productId": "13994495",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-07-02",
+            "price": 5999
+          },
+          {
+            "date": "2026-07-06",
+            "price": 6381.91
+          },
+          {
+            "date": "2026-07-16",
+            "price": 5499
+          },
+          {
+            "date": "2026-07-17",
+            "price": 5999
+          },
+          {
+            "date": "2026-07-21",
+            "price": 6081.44
+          },
+          {
+            "date": "2026-07-22",
+            "price": 5999
+          },
+          {
+            "date": "2026-07-27",
+            "price": 5899
+          },
+          {
+            "date": "2026-08-04",
+            "price": 5999
+          },
+          {
+            "date": "2026-08-19",
+            "price": 7124.05
+          },
+          {
+            "date": "2026-08-24",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-08-27",
+            "price": 5999
+          },
+          {
+            "date": "2026-09-11",
+            "price": 6364.05
+          },
+          {
+            "date": "2026-09-13",
+            "price": 7349
+          },
+          {
+            "date": "2026-09-24",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-09-29",
+            "price": 6981.55
+          },
+          {
+            "date": "2026-09-30",
+            "price": 6174.05
+          },
+          {
+            "date": "2026-10-02",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-10-03",
+            "price": 6554.05
+          },
+          {
+            "date": "2026-10-08",
+            "price": 5999
+          },
+          {
+            "date": "2026-10-16",
+            "price": 5799
+          },
+          {
+            "date": "2026-10-20",
+            "price": 6099
+          },
+          {
+            "date": "2026-10-21",
+            "price": 5999
+          },
+          {
+            "date": "2026-11-10",
+            "price": 5699
+          },
+          {
+            "date": "2026-11-14",
+            "price": 6886.55
+          },
+          {
+            "date": "2026-11-16",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-11-17",
+            "price": 5999
+          },
+          {
+            "date": "2026-11-19",
+            "price": 6399
+          },
+          {
+            "date": "2026-11-21",
+            "price": 6886.55
+          },
+          {
+            "date": "2026-11-23",
+            "price": 5999
+          },
+          {
+            "date": "2026-11-29",
+            "price": 6364.05
+          }
+        ],
+        "rawPoints": 142,
+        "coverageStart": "2026-07-02",
+        "coverageEnd": "2026-11-29",
+        "min": 5499,
+        "max": 7349,
+        "current": 6364.05,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -3808,6 +5364,46 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-oled-evo-65-lg-4k-hdr-oled65g6psa",
+        "date": "2026-11-29T20:59:55.457Z",
+        "currency": "BRL",
+        "productId": "13994568",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-07-29",
+            "price": 17736.76
+          },
+          {
+            "date": "2026-07-30",
+            "price": 16999
+          },
+          {
+            "date": "2026-08-01",
+            "price": 17736.76
+          },
+          {
+            "date": "2026-11-29",
+            "price": 17736.76
+          }
+        ],
+        "rawPoints": 124,
+        "coverageStart": "2026-07-29",
+        "coverageEnd": "2026-11-29",
+        "min": 16999,
+        "max": 17736.76,
+        "current": 17736.76,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -4726,6 +6322,250 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qled-75-hisense-4k-75q6qv",
+        "date": "2026-11-29T20:59:56.507Z",
+        "currency": "BRL",
+        "productId": "13994384",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-04-15",
+            "price": 3850.49
+          },
+          {
+            "date": "2026-04-29",
+            "price": 3778.06
+          },
+          {
+            "date": "2026-05-01",
+            "price": 3738.48
+          },
+          {
+            "date": "2026-05-04",
+            "price": 3850.49
+          },
+          {
+            "date": "2026-05-08",
+            "price": 3979.55
+          },
+          {
+            "date": "2026-05-16",
+            "price": 4074.55
+          },
+          {
+            "date": "2026-05-22",
+            "price": 4194.8
+          },
+          {
+            "date": "2026-05-25",
+            "price": 4074.55
+          },
+          {
+            "date": "2026-05-26",
+            "price": 4194.8
+          },
+          {
+            "date": "2026-05-28",
+            "price": 4074.55
+          },
+          {
+            "date": "2026-05-29",
+            "price": 4030.2
+          },
+          {
+            "date": "2026-06-02",
+            "price": 4194.8
+          },
+          {
+            "date": "2026-06-03",
+            "price": 4359.52
+          },
+          {
+            "date": "2026-06-04",
+            "price": 4399
+          },
+          {
+            "date": "2026-06-06",
+            "price": 4299.99
+          },
+          {
+            "date": "2026-06-09",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-06-10",
+            "price": 4084
+          },
+          {
+            "date": "2026-06-11",
+            "price": 4497.39
+          },
+          {
+            "date": "2026-06-12",
+            "price": 4084
+          },
+          {
+            "date": "2026-06-16",
+            "price": 4313.68
+          },
+          {
+            "date": "2026-06-17",
+            "price": 4084
+          },
+          {
+            "date": "2026-06-19",
+            "price": 4130.73
+          },
+          {
+            "date": "2026-06-21",
+            "price": 3869.1
+          },
+          {
+            "date": "2026-06-23",
+            "price": 4457.47
+          },
+          {
+            "date": "2026-06-29",
+            "price": 4699
+          },
+          {
+            "date": "2026-06-30",
+            "price": 4464.05
+          },
+          {
+            "date": "2026-07-01",
+            "price": 4599.99
+          },
+          {
+            "date": "2026-07-06",
+            "price": 4792.98
+          },
+          {
+            "date": "2026-07-07",
+            "price": 4599.99
+          },
+          {
+            "date": "2026-07-09",
+            "price": 4792.98
+          },
+          {
+            "date": "2026-07-15",
+            "price": 4699
+          },
+          {
+            "date": "2026-07-16",
+            "price": 4464.05
+          },
+          {
+            "date": "2026-07-18",
+            "price": 4599.99
+          },
+          {
+            "date": "2026-07-22",
+            "price": 4464.05
+          },
+          {
+            "date": "2026-07-23",
+            "price": 4599.99
+          },
+          {
+            "date": "2026-07-24",
+            "price": 4464.05
+          },
+          {
+            "date": "2026-08-19",
+            "price": 4499.99
+          },
+          {
+            "date": "2026-08-20",
+            "price": 4499
+          },
+          {
+            "date": "2026-08-22",
+            "price": 4464.06
+          },
+          {
+            "date": "2026-08-24",
+            "price": 4469.58
+          },
+          {
+            "date": "2026-08-25",
+            "price": 4464.06
+          },
+          {
+            "date": "2026-08-26",
+            "price": 2650.98
+          },
+          {
+            "date": "2026-08-27",
+            "price": 4599
+          },
+          {
+            "date": "2026-08-28",
+            "price": 4399
+          },
+          {
+            "date": "2026-08-31",
+            "price": 4499
+          },
+          {
+            "date": "2026-09-15",
+            "price": 4599
+          },
+          {
+            "date": "2026-11-09",
+            "price": 4199.99
+          },
+          {
+            "date": "2026-11-11",
+            "price": 3779.991
+          },
+          {
+            "date": "2026-11-12",
+            "price": 4199.99
+          },
+          {
+            "date": "2026-11-13",
+            "price": 4699
+          },
+          {
+            "date": "2026-11-15",
+            "price": 4748.9
+          },
+          {
+            "date": "2026-11-16",
+            "price": 3779.991
+          },
+          {
+            "date": "2026-11-27",
+            "price": 3899
+          },
+          {
+            "date": "2026-11-28",
+            "price": 4010.05
+          },
+          {
+            "date": "2026-11-29",
+            "price": 4010.05
+          }
+        ],
+        "rawPoints": 166,
+        "coverageStart": "2026-04-15",
+        "coverageEnd": "2026-11-29",
+        "min": 2650.98,
+        "max": 4792.98,
+        "current": 4010.05,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -5068,6 +6908,334 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-led-75-hisense-75a6nv",
+        "date": "2026-11-29T20:59:57.561Z",
+        "currency": "BRL",
+        "productId": "13993646",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "alta",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 3699
+          },
+          {
+            "date": "2025-12-03",
+            "price": 3199
+          },
+          {
+            "date": "2025-12-05",
+            "price": 3030.63
+          },
+          {
+            "date": "2025-12-07",
+            "price": 3599.05
+          },
+          {
+            "date": "2026-01-04",
+            "price": 3551.69
+          },
+          {
+            "date": "2026-01-07",
+            "price": 3599.05
+          },
+          {
+            "date": "2026-01-22",
+            "price": 3751.55
+          },
+          {
+            "date": "2026-01-24",
+            "price": 3741.16
+          },
+          {
+            "date": "2026-01-28",
+            "price": 3554.1
+          },
+          {
+            "date": "2026-01-29",
+            "price": 3799
+          },
+          {
+            "date": "2026-01-30",
+            "price": 3554.1
+          },
+          {
+            "date": "2026-02-03",
+            "price": 3799
+          },
+          {
+            "date": "2026-02-04",
+            "price": 3554.1
+          },
+          {
+            "date": "2026-02-05",
+            "price": 3751.55
+          },
+          {
+            "date": "2026-02-07",
+            "price": 3741.16
+          },
+          {
+            "date": "2026-02-11",
+            "price": 3899
+          },
+          {
+            "date": "2026-03-01",
+            "price": 4099
+          },
+          {
+            "date": "2026-03-02",
+            "price": 3999
+          },
+          {
+            "date": "2026-03-04",
+            "price": 3949
+          },
+          {
+            "date": "2026-03-05",
+            "price": 4439
+          },
+          {
+            "date": "2026-03-14",
+            "price": 4199
+          },
+          {
+            "date": "2026-03-19",
+            "price": 3949
+          },
+          {
+            "date": "2026-04-01",
+            "price": 4199
+          },
+          {
+            "date": "2026-04-08",
+            "price": 3949
+          },
+          {
+            "date": "2026-04-25",
+            "price": 5309.52
+          },
+          {
+            "date": "2026-04-28",
+            "price": 4513.09
+          },
+          {
+            "date": "2026-05-07",
+            "price": 5309.52
+          },
+          {
+            "date": "2026-05-09",
+            "price": 5174.88
+          },
+          {
+            "date": "2026-05-11",
+            "price": 4398.65
+          },
+          {
+            "date": "2026-05-13",
+            "price": 3949
+          },
+          {
+            "date": "2026-05-20",
+            "price": 3948.99
+          },
+          {
+            "date": "2026-05-22",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-05-25",
+            "price": 4099.99
+          },
+          {
+            "date": "2026-05-27",
+            "price": 3945
+          },
+          {
+            "date": "2026-05-29",
+            "price": 4099.99
+          },
+          {
+            "date": "2026-05-30",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-06-10",
+            "price": 4099.99
+          },
+          {
+            "date": "2026-06-12",
+            "price": 4036.55
+          },
+          {
+            "date": "2026-06-17",
+            "price": 3799.05
+          },
+          {
+            "date": "2026-06-22",
+            "price": 3986.81
+          },
+          {
+            "date": "2026-06-23",
+            "price": 3799.05
+          },
+          {
+            "date": "2026-06-24",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-06-25",
+            "price": 3799.05
+          },
+          {
+            "date": "2026-06-26",
+            "price": 4099.99
+          },
+          {
+            "date": "2026-06-30",
+            "price": 3799.05
+          },
+          {
+            "date": "2026-07-05",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-07-06",
+            "price": 3999
+          },
+          {
+            "date": "2026-07-08",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-07-18",
+            "price": 3113.24
+          },
+          {
+            "date": "2026-07-19",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-08-07",
+            "price": 3759.06
+          },
+          {
+            "date": "2026-08-10",
+            "price": 3839.04
+          },
+          {
+            "date": "2026-08-29",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-09-02",
+            "price": 4099.95
+          },
+          {
+            "date": "2026-09-03",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-09-04",
+            "price": 4099.95
+          },
+          {
+            "date": "2026-09-05",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-09-07",
+            "price": 3719.07
+          },
+          {
+            "date": "2026-09-09",
+            "price": 4156.84
+          },
+          {
+            "date": "2026-10-04",
+            "price": 4799
+          },
+          {
+            "date": "2026-10-07",
+            "price": 4286.37
+          },
+          {
+            "date": "2026-10-09",
+            "price": 4277.07
+          },
+          {
+            "date": "2026-10-14",
+            "price": 4415.04
+          },
+          {
+            "date": "2026-10-15",
+            "price": 4277.07
+          },
+          {
+            "date": "2026-10-21",
+            "price": 3998.07
+          },
+          {
+            "date": "2026-10-28",
+            "price": 4277.07
+          },
+          {
+            "date": "2026-11-06",
+            "price": 4759.05
+          },
+          {
+            "date": "2026-11-08",
+            "price": 4743.71
+          },
+          {
+            "date": "2026-11-10",
+            "price": 4799
+          },
+          {
+            "date": "2026-11-11",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-11-13",
+            "price": 3869.955
+          },
+          {
+            "date": "2026-11-16",
+            "price": 4199.99
+          },
+          {
+            "date": "2026-11-18",
+            "price": 3779.991
+          },
+          {
+            "date": "2026-11-22",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-11-23",
+            "price": 3779.991
+          },
+          {
+            "date": "2026-11-29",
+            "price": 4799
+          }
+        ],
+        "rawPoints": 319,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 3030.63,
+        "max": 5309.52,
+        "current": 4799,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -5984,6 +8152,58 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-75-lg-4k-75qned70bsa",
+        "date": "2026-11-29T20:59:58.613Z",
+        "currency": "BRL",
+        "productId": "13994876",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-10-27",
+            "price": 4859.9
+          },
+          {
+            "date": "2026-11-04",
+            "price": 4799
+          },
+          {
+            "date": "2026-11-13",
+            "price": 4699
+          },
+          {
+            "date": "2026-11-22",
+            "price": 4937.37
+          },
+          {
+            "date": "2026-11-24",
+            "price": 4599
+          },
+          {
+            "date": "2026-11-26",
+            "price": 4349
+          },
+          {
+            "date": "2026-11-29",
+            "price": 4369.13
+          }
+        ],
+        "rawPoints": 34,
+        "coverageStart": "2026-10-27",
+        "coverageEnd": "2026-11-29",
+        "min": 4349,
+        "max": 4937.37,
+        "current": 4369.13,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -6102,6 +8322,54 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-85-lg-4k-85qned70bsa",
+        "date": "2026-11-29T20:59:59.658Z",
+        "currency": "BRL",
+        "productId": "13994957",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-11",
+            "price": 7559.1
+          },
+          {
+            "date": "2026-11-14",
+            "price": 7522.77
+          },
+          {
+            "date": "2026-11-18",
+            "price": 7559.1
+          },
+          {
+            "date": "2026-11-20",
+            "price": 7884.05
+          },
+          {
+            "date": "2026-11-24",
+            "price": 7429.18
+          },
+          {
+            "date": "2026-11-29",
+            "price": 7251.28
+          }
+        ],
+        "rawPoints": 19,
+        "coverageStart": "2026-11-11",
+        "coverageEnd": "2026-11-29",
+        "min": 7251.28,
+        "max": 7884.05,
+        "current": 7251.28,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -6334,6 +8602,62 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-nano-cristal-75-lg-4k-75nu855bpsa",
+        "date": "2026-11-29T21:00:00.718Z",
+        "currency": "BRL",
+        "productId": "13994964",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-11",
+            "price": 4668
+          },
+          {
+            "date": "2026-11-14",
+            "price": 4674.15
+          },
+          {
+            "date": "2026-11-16",
+            "price": 4499.1
+          },
+          {
+            "date": "2026-11-25",
+            "price": 4428.99
+          },
+          {
+            "date": "2026-11-26",
+            "price": 4418.1
+          },
+          {
+            "date": "2026-11-27",
+            "price": 4088.13
+          },
+          {
+            "date": "2026-11-28",
+            "price": 4229.1
+          },
+          {
+            "date": "2026-11-29",
+            "price": 4229.1
+          }
+        ],
+        "rawPoints": 19,
+        "coverageStart": "2026-11-11",
+        "coverageEnd": "2026-11-29",
+        "min": 4088.13,
+        "max": 4674.15,
+        "current": 4229.1,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -6448,6 +8772,42 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-nano-cristal-85-lg-4k-85nu855bpsa",
+        "date": "2026-11-29T21:00:01.758Z",
+        "currency": "BRL",
+        "productId": "13994960",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-11",
+            "price": 6699
+          },
+          {
+            "date": "2026-11-27",
+            "price": 6614.1
+          },
+          {
+            "date": "2026-11-29",
+            "price": 6649.05
+          }
+        ],
+        "rawPoints": 19,
+        "coverageStart": "2026-11-11",
+        "coverageEnd": "2026-11-29",
+        "min": 6614.1,
+        "max": 6699,
+        "current": 6649.05,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -6685,6 +9045,78 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-rgb-evo-75-lg-4k-75mrgb85bsc",
+        "date": "2026-11-29T21:00:02.815Z",
+        "currency": "BRL",
+        "productId": "13994974",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-11",
+            "price": 6731.01
+          },
+          {
+            "date": "2026-11-12",
+            "price": 6797.88
+          },
+          {
+            "date": "2026-11-13",
+            "price": 6799
+          },
+          {
+            "date": "2026-11-14",
+            "price": 7104.96
+          },
+          {
+            "date": "2026-11-15",
+            "price": 7299
+          },
+          {
+            "date": "2026-11-16",
+            "price": 8199
+          },
+          {
+            "date": "2026-11-17",
+            "price": 7275.1
+          },
+          {
+            "date": "2026-11-18",
+            "price": 7215.54
+          },
+          {
+            "date": "2026-11-20",
+            "price": 8199
+          },
+          {
+            "date": "2026-11-26",
+            "price": 7789.04
+          },
+          {
+            "date": "2026-11-28",
+            "price": 7789.05
+          },
+          {
+            "date": "2026-11-29",
+            "price": 7789.05
+          }
+        ],
+        "rawPoints": 19,
+        "coverageStart": "2026-11-11",
+        "coverageEnd": "2026-11-29",
+        "min": 6731.01,
+        "max": 8199,
+        "current": 7789.05,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -7259,6 +9691,210 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qned-86-lg-4k-86qned73asa",
+        "date": "2026-11-29T21:00:03.872Z",
+        "currency": "BRL",
+        "productId": "13994413",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-05-16",
+            "price": 7379.6
+          },
+          {
+            "date": "2026-05-22",
+            "price": 6674.11
+          },
+          {
+            "date": "2026-05-24",
+            "price": 6913.52
+          },
+          {
+            "date": "2026-05-29",
+            "price": 7002.52
+          },
+          {
+            "date": "2026-05-31",
+            "price": 7309.3
+          },
+          {
+            "date": "2026-06-01",
+            "price": 6900.13
+          },
+          {
+            "date": "2026-06-03",
+            "price": 6483.29
+          },
+          {
+            "date": "2026-06-10",
+            "price": 6830.01
+          },
+          {
+            "date": "2026-06-12",
+            "price": 6473.18
+          },
+          {
+            "date": "2026-06-16",
+            "price": 6775.12
+          },
+          {
+            "date": "2026-06-17",
+            "price": 6839.15
+          },
+          {
+            "date": "2026-06-18",
+            "price": 6609.95
+          },
+          {
+            "date": "2026-06-20",
+            "price": 6399.91
+          },
+          {
+            "date": "2026-06-24",
+            "price": 6350.46
+          },
+          {
+            "date": "2026-06-26",
+            "price": 6287.57
+          },
+          {
+            "date": "2026-07-02",
+            "price": 6483.29
+          },
+          {
+            "date": "2026-07-12",
+            "price": 6258.89
+          },
+          {
+            "date": "2026-07-15",
+            "price": 6282.26
+          },
+          {
+            "date": "2026-07-16",
+            "price": 6235.02
+          },
+          {
+            "date": "2026-07-17",
+            "price": 5983.12
+          },
+          {
+            "date": "2026-08-31",
+            "price": 6483.3
+          },
+          {
+            "date": "2026-09-01",
+            "price": 6851.66
+          },
+          {
+            "date": "2026-09-04",
+            "price": 6638.15
+          },
+          {
+            "date": "2026-09-11",
+            "price": 6851.66
+          },
+          {
+            "date": "2026-09-12",
+            "price": 6490.64
+          },
+          {
+            "date": "2026-09-15",
+            "price": 6851.66
+          },
+          {
+            "date": "2026-09-16",
+            "price": 6490.64
+          },
+          {
+            "date": "2026-09-30",
+            "price": 7852.28
+          },
+          {
+            "date": "2026-10-01",
+            "price": 7599.05
+          },
+          {
+            "date": "2026-10-04",
+            "price": 8525.9
+          },
+          {
+            "date": "2026-10-06",
+            "price": 7599.05
+          },
+          {
+            "date": "2026-10-07",
+            "price": 7499
+          },
+          {
+            "date": "2026-10-09",
+            "price": 7029.05
+          },
+          {
+            "date": "2026-10-15",
+            "price": 6490.64
+          },
+          {
+            "date": "2026-10-18",
+            "price": 8389.9
+          },
+          {
+            "date": "2026-10-23",
+            "price": 7884.05
+          },
+          {
+            "date": "2026-10-26",
+            "price": 7029.05
+          },
+          {
+            "date": "2026-10-28",
+            "price": 8389.9
+          },
+          {
+            "date": "2026-10-29",
+            "price": 7029.05
+          },
+          {
+            "date": "2026-11-02",
+            "price": 7475.11
+          },
+          {
+            "date": "2026-11-03",
+            "price": 7802.61
+          },
+          {
+            "date": "2026-11-07",
+            "price": 8081.61
+          },
+          {
+            "date": "2026-11-20",
+            "price": 8689.9
+          },
+          {
+            "date": "2026-11-25",
+            "price": 8216.55
+          },
+          {
+            "date": "2026-11-29",
+            "price": 8216.55
+          }
+        ],
+        "rawPoints": 198,
+        "coverageStart": "2026-05-16",
+        "coverageEnd": "2026-11-29",
+        "min": 5983.12,
+        "max": 8689.9,
+        "current": 8216.55,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -8187,6 +10823,142 @@
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": "Foto oficial n/i",
         "fieldnote": "Site oficial aiwa.com.br retorna 403 (bloqueio anti-bot); sem CDN oficial alternativa localizada"
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-dled-65-aiwa-4k-aws-tv-65-bl-01-g",
+        "date": "2026-11-29T21:00:04.919Z",
+        "currency": "BRL",
+        "productId": "13186227",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "alta",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 4267.03
+          },
+          {
+            "date": "2025-12-02",
+            "price": 4499.91
+          },
+          {
+            "date": "2026-01-10",
+            "price": 4649.91
+          },
+          {
+            "date": "2026-02-06",
+            "price": 4499.91
+          },
+          {
+            "date": "2026-02-12",
+            "price": 4649.91
+          },
+          {
+            "date": "2026-03-18",
+            "price": 4499.91
+          },
+          {
+            "date": "2026-04-18",
+            "price": 4649.91
+          },
+          {
+            "date": "2026-05-10",
+            "price": 4999.9
+          },
+          {
+            "date": "2026-05-11",
+            "price": 4749.91
+          },
+          {
+            "date": "2026-05-22",
+            "price": 4499.91
+          },
+          {
+            "date": "2026-05-26",
+            "price": 4499
+          },
+          {
+            "date": "2026-06-05",
+            "price": 3599.1
+          },
+          {
+            "date": "2026-06-09",
+            "price": 3999
+          },
+          {
+            "date": "2026-06-12",
+            "price": 3599.1
+          },
+          {
+            "date": "2026-06-16",
+            "price": 3999
+          },
+          {
+            "date": "2026-07-06",
+            "price": 3828.83
+          },
+          {
+            "date": "2026-08-19",
+            "price": 3999
+          },
+          {
+            "date": "2026-09-06",
+            "price": 3987.61
+          },
+          {
+            "date": "2026-09-07",
+            "price": 3899
+          },
+          {
+            "date": "2026-09-15",
+            "price": 3987.61
+          },
+          {
+            "date": "2026-10-16",
+            "price": 3999
+          },
+          {
+            "date": "2026-10-22",
+            "price": 3554.66
+          },
+          {
+            "date": "2026-10-23",
+            "price": 3999
+          },
+          {
+            "date": "2026-10-24",
+            "price": 3554.66
+          },
+          {
+            "date": "2026-10-26",
+            "price": 3999
+          },
+          {
+            "date": "2026-10-30",
+            "price": 3599.91
+          },
+          {
+            "date": "2026-11-20",
+            "price": 3999
+          },
+          {
+            "date": "2026-11-29",
+            "price": 3999
+          }
+        ],
+        "rawPoints": 366,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 3554.66,
+        "max": 4999.9,
+        "current": 3999,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -13660,6 +16432,78 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qled-85-tcl-4k-85p8l",
+        "date": "2026-11-29T21:00:05.984Z",
+        "currency": "BRL",
+        "productId": "13994954",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-10",
+            "price": 6506.55
+          },
+          {
+            "date": "2026-11-11",
+            "price": 6499
+          },
+          {
+            "date": "2026-11-13",
+            "price": 6849
+          },
+          {
+            "date": "2026-11-14",
+            "price": 6981.55
+          },
+          {
+            "date": "2026-11-16",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-11-17",
+            "price": 6554.05
+          },
+          {
+            "date": "2026-11-24",
+            "price": 6886.55
+          },
+          {
+            "date": "2026-11-25",
+            "price": 6485.06
+          },
+          {
+            "date": "2026-11-26",
+            "price": 5699
+          },
+          {
+            "date": "2026-11-27",
+            "price": 5524.15
+          },
+          {
+            "date": "2026-11-28",
+            "price": 5654.13
+          },
+          {
+            "date": "2026-11-29",
+            "price": 6209.1
+          }
+        ],
+        "rawPoints": 20,
+        "coverageStart": "2026-11-10",
+        "coverageEnd": "2026-11-29",
+        "min": 5524.15,
+        "max": 6981.55,
+        "current": 6209.1,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -14002,6 +16846,254 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qled-75-tcl-4k-75p7l",
+        "date": "2026-11-29T21:00:07.018Z",
+        "currency": "BRL",
+        "productId": "13994464",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-06-11",
+            "price": 5098.98
+          },
+          {
+            "date": "2026-06-12",
+            "price": 4589.08
+          },
+          {
+            "date": "2026-06-16",
+            "price": 5037.83
+          },
+          {
+            "date": "2026-06-17",
+            "price": 4814.96
+          },
+          {
+            "date": "2026-06-19",
+            "price": 4713.59
+          },
+          {
+            "date": "2026-06-21",
+            "price": 4472.1
+          },
+          {
+            "date": "2026-06-23",
+            "price": 4713.59
+          },
+          {
+            "date": "2026-06-24",
+            "price": 4742.05
+          },
+          {
+            "date": "2026-06-30",
+            "price": 4654.05
+          },
+          {
+            "date": "2026-07-01",
+            "price": 4742.05
+          },
+          {
+            "date": "2026-07-02",
+            "price": 4899
+          },
+          {
+            "date": "2026-07-03",
+            "price": 4679.1
+          },
+          {
+            "date": "2026-07-04",
+            "price": 4939.05
+          },
+          {
+            "date": "2026-07-06",
+            "price": 4899
+          },
+          {
+            "date": "2026-07-07",
+            "price": 4999
+          },
+          {
+            "date": "2026-07-14",
+            "price": 4613.87
+          },
+          {
+            "date": "2026-07-16",
+            "price": 4457.47
+          },
+          {
+            "date": "2026-07-21",
+            "price": 5039.1
+          },
+          {
+            "date": "2026-07-22",
+            "price": 4999
+          },
+          {
+            "date": "2026-07-26",
+            "price": 4499.1
+          },
+          {
+            "date": "2026-07-28",
+            "price": 4749.05
+          },
+          {
+            "date": "2026-08-03",
+            "price": 4499.1
+          },
+          {
+            "date": "2026-08-04",
+            "price": 4415.08
+          },
+          {
+            "date": "2026-08-13",
+            "price": 4599
+          },
+          {
+            "date": "2026-08-22",
+            "price": 4399.2
+          },
+          {
+            "date": "2026-08-25",
+            "price": 4699
+          },
+          {
+            "date": "2026-08-26",
+            "price": 4580.1
+          },
+          {
+            "date": "2026-09-03",
+            "price": 4699
+          },
+          {
+            "date": "2026-09-08",
+            "price": 4769.1
+          },
+          {
+            "date": "2026-09-14",
+            "price": 4699
+          },
+          {
+            "date": "2026-09-15",
+            "price": 4769.1
+          },
+          {
+            "date": "2026-09-16",
+            "price": 4999
+          },
+          {
+            "date": "2026-09-18",
+            "price": 4499.1
+          },
+          {
+            "date": "2026-09-23",
+            "price": 4949
+          },
+          {
+            "date": "2026-09-24",
+            "price": 4449
+          },
+          {
+            "date": "2026-09-29",
+            "price": 4799
+          },
+          {
+            "date": "2026-10-02",
+            "price": 4769.1
+          },
+          {
+            "date": "2026-10-15",
+            "price": 4499.1
+          },
+          {
+            "date": "2026-10-16",
+            "price": 4749.05
+          },
+          {
+            "date": "2026-10-19",
+            "price": 4699
+          },
+          {
+            "date": "2026-11-02",
+            "price": 4511.55
+          },
+          {
+            "date": "2026-11-05",
+            "price": 4749.05
+          },
+          {
+            "date": "2026-11-10",
+            "price": 4199
+          },
+          {
+            "date": "2026-11-12",
+            "price": 4299.3
+          },
+          {
+            "date": "2026-11-13",
+            "price": 4169
+          },
+          {
+            "date": "2026-11-15",
+            "price": 4521.05
+          },
+          {
+            "date": "2026-11-17",
+            "price": 4199
+          },
+          {
+            "date": "2026-11-18",
+            "price": 4464.05
+          },
+          {
+            "date": "2026-11-19",
+            "price": 4299
+          },
+          {
+            "date": "2026-11-20",
+            "price": 4464.05
+          },
+          {
+            "date": "2026-11-22",
+            "price": 4299
+          },
+          {
+            "date": "2026-11-24",
+            "price": 4399
+          },
+          {
+            "date": "2026-11-25",
+            "price": 4229.1
+          },
+          {
+            "date": "2026-11-27",
+            "price": 3959.1
+          },
+          {
+            "date": "2026-11-28",
+            "price": 4049.1
+          },
+          {
+            "date": "2026-11-29",
+            "price": 4229.1
+          }
+        ],
+        "rawPoints": 172,
+        "coverageStart": "2026-06-11",
+        "coverageEnd": "2026-11-29",
+        "min": 3959.1,
+        "max": 5098.98,
+        "current": 4229.1,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -14116,6 +17208,70 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-85-tcl-4k-85p7l",
+        "date": "2026-11-29T21:00:08.064Z",
+        "currency": "BRL",
+        "productId": "13994943",
+        "periodMonths": 12,
+        "status": "partial",
+        "confidence": "baixa",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-11-10",
+            "price": 6699
+          },
+          {
+            "date": "2026-11-11",
+            "price": 6499
+          },
+          {
+            "date": "2026-11-12",
+            "price": 6399
+          },
+          {
+            "date": "2026-11-13",
+            "price": 6349
+          },
+          {
+            "date": "2026-11-17",
+            "price": 6399
+          },
+          {
+            "date": "2026-11-18",
+            "price": 6249
+          },
+          {
+            "date": "2026-11-23",
+            "price": 5999
+          },
+          {
+            "date": "2026-11-25",
+            "price": 6199
+          },
+          {
+            "date": "2026-11-26",
+            "price": 5699
+          },
+          {
+            "date": "2026-11-29",
+            "price": 6397.47
+          }
+        ],
+        "rawPoints": 20,
+        "coverageStart": "2026-11-10",
+        "coverageEnd": "2026-11-29",
+        "min": 5699,
+        "max": 6699,
+        "current": 6397.47,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -14344,6 +17500,146 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-75-tcl-4k-75a400m",
+        "date": "2026-11-29T21:00:09.130Z",
+        "currency": "BRL",
+        "productId": "13994480",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2026-06-23",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-06-27",
+            "price": 7999
+          },
+          {
+            "date": "2026-06-30",
+            "price": 6499
+          },
+          {
+            "date": "2026-07-04",
+            "price": 6554.05
+          },
+          {
+            "date": "2026-07-07",
+            "price": 6554.04
+          },
+          {
+            "date": "2026-07-12",
+            "price": 6199
+          },
+          {
+            "date": "2026-07-14",
+            "price": 5669.09
+          },
+          {
+            "date": "2026-07-15",
+            "price": 6299
+          },
+          {
+            "date": "2026-07-16",
+            "price": 6174.05
+          },
+          {
+            "date": "2026-07-17",
+            "price": 5699.05
+          },
+          {
+            "date": "2026-07-21",
+            "price": 6174.05
+          },
+          {
+            "date": "2026-07-27",
+            "price": 5699.05
+          },
+          {
+            "date": "2026-08-04",
+            "price": 5580.5
+          },
+          {
+            "date": "2026-08-07",
+            "price": 5489.1
+          },
+          {
+            "date": "2026-08-11",
+            "price": 5672.07
+          },
+          {
+            "date": "2026-09-03",
+            "price": 5794.05
+          },
+          {
+            "date": "2026-09-04",
+            "price": 5751.86
+          },
+          {
+            "date": "2026-09-06",
+            "price": 5794.05
+          },
+          {
+            "date": "2026-09-10",
+            "price": 6364.05
+          },
+          {
+            "date": "2026-09-16",
+            "price": 6783.95
+          },
+          {
+            "date": "2026-09-18",
+            "price": 6364.05
+          },
+          {
+            "date": "2026-09-29",
+            "price": 6554.05
+          },
+          {
+            "date": "2026-11-16",
+            "price": 5813.05
+          },
+          {
+            "date": "2026-11-19",
+            "price": 6696.55
+          },
+          {
+            "date": "2026-11-22",
+            "price": 5999
+          },
+          {
+            "date": "2026-11-26",
+            "price": 5813.05
+          },
+          {
+            "date": "2026-11-27",
+            "price": 5999
+          },
+          {
+            "date": "2026-11-28",
+            "price": 5813.05
+          },
+          {
+            "date": "2026-11-29",
+            "price": 5999
+          }
+        ],
+        "rawPoints": 152,
+        "coverageStart": "2026-06-23",
+        "coverageEnd": "2026-11-29",
+        "min": 5489.1,
+        "max": 7999,
+        "current": 5999,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -15370,6 +18666,394 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-lcd-75-tcl-4k-75p6k",
+        "date": "2026-11-29T21:00:10.178Z",
+        "currency": "BRL",
+        "productId": "13993650",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "média",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 3599.1
+          },
+          {
+            "date": "2025-12-02",
+            "price": 3799.05
+          },
+          {
+            "date": "2025-12-03",
+            "price": 3890.25
+          },
+          {
+            "date": "2025-12-04",
+            "price": 3989.05
+          },
+          {
+            "date": "2025-12-05",
+            "price": 3779.1
+          },
+          {
+            "date": "2025-12-10",
+            "price": 3761.1
+          },
+          {
+            "date": "2025-12-20",
+            "price": 1249.9
+          },
+          {
+            "date": "2025-12-22",
+            "price": 3761.1
+          },
+          {
+            "date": "2026-01-02",
+            "price": 1989.96
+          },
+          {
+            "date": "2026-01-04",
+            "price": 3761.1
+          },
+          {
+            "date": "2026-01-07",
+            "price": 2800
+          },
+          {
+            "date": "2026-01-09",
+            "price": 1675.99
+          },
+          {
+            "date": "2026-01-11",
+            "price": 3761.1
+          },
+          {
+            "date": "2026-01-13",
+            "price": 3749
+          },
+          {
+            "date": "2026-01-18",
+            "price": 1999.9
+          },
+          {
+            "date": "2026-01-19",
+            "price": 1879
+          },
+          {
+            "date": "2026-01-21",
+            "price": 3749
+          },
+          {
+            "date": "2026-01-25",
+            "price": 3389
+          },
+          {
+            "date": "2026-01-26",
+            "price": 1599
+          },
+          {
+            "date": "2026-01-28",
+            "price": 1999
+          },
+          {
+            "date": "2026-01-29",
+            "price": 3998.55
+          },
+          {
+            "date": "2026-01-30",
+            "price": 1600
+          },
+          {
+            "date": "2026-02-01",
+            "price": 3598.69
+          },
+          {
+            "date": "2026-02-03",
+            "price": 3788.1
+          },
+          {
+            "date": "2026-02-04",
+            "price": 3598.69
+          },
+          {
+            "date": "2026-02-05",
+            "price": 3788.1
+          },
+          {
+            "date": "2026-02-11",
+            "price": 3998.55
+          },
+          {
+            "date": "2026-03-04",
+            "price": 4274.05
+          },
+          {
+            "date": "2026-03-05",
+            "price": 4074.05
+          },
+          {
+            "date": "2026-03-06",
+            "price": 3749
+          },
+          {
+            "date": "2026-03-10",
+            "price": 3749.01
+          },
+          {
+            "date": "2026-03-12",
+            "price": 4074.05
+          },
+          {
+            "date": "2026-03-22",
+            "price": 1269.9
+          },
+          {
+            "date": "2026-03-23",
+            "price": 4074.05
+          },
+          {
+            "date": "2026-04-01",
+            "price": 1200
+          },
+          {
+            "date": "2026-04-03",
+            "price": 4074.05
+          },
+          {
+            "date": "2026-04-08",
+            "price": 4139.1
+          },
+          {
+            "date": "2026-04-12",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-04-13",
+            "price": 4139.1
+          },
+          {
+            "date": "2026-04-14",
+            "price": 3909.15
+          },
+          {
+            "date": "2026-04-18",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-04-19",
+            "price": 3909.15
+          },
+          {
+            "date": "2026-04-21",
+            "price": 4599
+          },
+          {
+            "date": "2026-04-22",
+            "price": 3909.15
+          },
+          {
+            "date": "2026-04-24",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-04-25",
+            "price": 3909.15
+          },
+          {
+            "date": "2026-04-26",
+            "price": 4599
+          },
+          {
+            "date": "2026-04-27",
+            "price": 3909.15
+          },
+          {
+            "date": "2026-05-01",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-05-03",
+            "price": 3909.15
+          },
+          {
+            "date": "2026-05-09",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-05-13",
+            "price": 3909.15
+          },
+          {
+            "date": "2026-05-20",
+            "price": 4047.12
+          },
+          {
+            "date": "2026-05-21",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-05-25",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-05-28",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-05-29",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-06-02",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-06-03",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-06-04",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-06-05",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-06-07",
+            "price": 4844.05
+          },
+          {
+            "date": "2026-06-09",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-06-10",
+            "price": 4349
+          },
+          {
+            "date": "2026-06-18",
+            "price": 4749.05
+          },
+          {
+            "date": "2026-06-29",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-07-25",
+            "price": 4749.05
+          },
+          {
+            "date": "2026-08-17",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-08-20",
+            "price": 4599
+          },
+          {
+            "date": "2026-08-28",
+            "price": 4277.07
+          },
+          {
+            "date": "2026-08-30",
+            "price": 4405.38
+          },
+          {
+            "date": "2026-09-03",
+            "price": 4369.05
+          },
+          {
+            "date": "2026-09-05",
+            "price": 4405.38
+          },
+          {
+            "date": "2026-09-09",
+            "price": 4268.1
+          },
+          {
+            "date": "2026-09-10",
+            "price": 4599
+          },
+          {
+            "date": "2026-09-14",
+            "price": 4405.37
+          },
+          {
+            "date": "2026-09-17",
+            "price": 4598.99
+          },
+          {
+            "date": "2026-10-01",
+            "price": 4654.05
+          },
+          {
+            "date": "2026-10-06",
+            "price": 4323.05
+          },
+          {
+            "date": "2026-10-08",
+            "price": 4277.06
+          },
+          {
+            "date": "2026-10-12",
+            "price": 4598.99
+          },
+          {
+            "date": "2026-10-13",
+            "price": 4277.06
+          },
+          {
+            "date": "2026-10-19",
+            "price": 4598.99
+          },
+          {
+            "date": "2026-10-22",
+            "price": 5058.89
+          },
+          {
+            "date": "2026-10-24",
+            "price": 4654.05
+          },
+          {
+            "date": "2026-11-04",
+            "price": 4362.6
+          },
+          {
+            "date": "2026-11-11",
+            "price": 4315.69
+          },
+          {
+            "date": "2026-11-14",
+            "price": 4872.2
+          },
+          {
+            "date": "2026-11-16",
+            "price": 4579.87
+          },
+          {
+            "date": "2026-11-28",
+            "price": 4872.2
+          },
+          {
+            "date": "2026-11-29",
+            "price": 4872.2
+          }
+        ],
+        "rawPoints": 272,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 1200,
+        "max": 5058.89,
+        "current": 4872.2,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -15484,6 +19168,294 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-75-tcl-4k-75c755",
+        "date": "2026-11-29T21:00:11.221Z",
+        "currency": "BRL",
+        "productId": "12565700",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "alta",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 5151.76
+          },
+          {
+            "date": "2025-12-02",
+            "price": 5499
+          },
+          {
+            "date": "2025-12-03",
+            "price": 7124.05
+          },
+          {
+            "date": "2025-12-07",
+            "price": 5499
+          },
+          {
+            "date": "2025-12-10",
+            "price": 7124.05
+          },
+          {
+            "date": "2025-12-13",
+            "price": 5699.99
+          },
+          {
+            "date": "2025-12-24",
+            "price": 8899
+          },
+          {
+            "date": "2026-01-10",
+            "price": 5699.99
+          },
+          {
+            "date": "2026-01-12",
+            "price": 8899
+          },
+          {
+            "date": "2026-01-14",
+            "price": 5699.99
+          },
+          {
+            "date": "2026-01-20",
+            "price": 8899
+          },
+          {
+            "date": "2026-01-23",
+            "price": 6199.99
+          },
+          {
+            "date": "2026-01-27",
+            "price": 8899
+          },
+          {
+            "date": "2026-02-06",
+            "price": 10122
+          },
+          {
+            "date": "2026-02-20",
+            "price": 6799.99
+          },
+          {
+            "date": "2026-02-24",
+            "price": 8899
+          },
+          {
+            "date": "2026-02-25",
+            "price": 6799.99
+          },
+          {
+            "date": "2026-02-27",
+            "price": 6399.99
+          },
+          {
+            "date": "2026-03-03",
+            "price": 6799
+          },
+          {
+            "date": "2026-03-09",
+            "price": 6599.99
+          },
+          {
+            "date": "2026-03-11",
+            "price": 6399.99
+          },
+          {
+            "date": "2026-03-16",
+            "price": 8899
+          },
+          {
+            "date": "2026-03-18",
+            "price": 6899.99
+          },
+          {
+            "date": "2026-03-23",
+            "price": 5000
+          },
+          {
+            "date": "2026-03-25",
+            "price": 6899.99
+          },
+          {
+            "date": "2026-03-26",
+            "price": 8899
+          },
+          {
+            "date": "2026-03-30",
+            "price": 7399.99
+          },
+          {
+            "date": "2026-04-01",
+            "price": 6899.99
+          },
+          {
+            "date": "2026-04-02",
+            "price": 6699.99
+          },
+          {
+            "date": "2026-04-28",
+            "price": 4999.9
+          },
+          {
+            "date": "2026-04-30",
+            "price": 6699.99
+          },
+          {
+            "date": "2026-05-08",
+            "price": 10122
+          },
+          {
+            "date": "2026-06-05",
+            "price": 6399.99
+          },
+          {
+            "date": "2026-06-07",
+            "price": 6599.99
+          },
+          {
+            "date": "2026-06-09",
+            "price": 8899
+          },
+          {
+            "date": "2026-06-13",
+            "price": 4999.9
+          },
+          {
+            "date": "2026-06-14",
+            "price": 8899
+          },
+          {
+            "date": "2026-06-16",
+            "price": 8695.04
+          },
+          {
+            "date": "2026-06-18",
+            "price": 8732.27
+          },
+          {
+            "date": "2026-06-19",
+            "price": 8879.39
+          },
+          {
+            "date": "2026-06-20",
+            "price": 8893.67
+          },
+          {
+            "date": "2026-06-23",
+            "price": 6999.99
+          },
+          {
+            "date": "2026-06-26",
+            "price": 8899
+          },
+          {
+            "date": "2026-07-01",
+            "price": 6599.99
+          },
+          {
+            "date": "2026-07-02",
+            "price": 8899
+          },
+          {
+            "date": "2026-07-03",
+            "price": 8528.85
+          },
+          {
+            "date": "2026-07-04",
+            "price": 8528.84
+          },
+          {
+            "date": "2026-07-05",
+            "price": 8430.37
+          },
+          {
+            "date": "2026-07-06",
+            "price": 6599.99
+          },
+          {
+            "date": "2026-07-08",
+            "price": 8432.53
+          },
+          {
+            "date": "2026-07-09",
+            "price": 8899
+          },
+          {
+            "date": "2026-07-13",
+            "price": 6999.99
+          },
+          {
+            "date": "2026-07-16",
+            "price": 6799.99
+          },
+          {
+            "date": "2026-07-20",
+            "price": 6599.99
+          },
+          {
+            "date": "2026-07-23",
+            "price": 6299.99
+          },
+          {
+            "date": "2026-07-26",
+            "price": 6599.99
+          },
+          {
+            "date": "2026-07-28",
+            "price": 6299.98
+          },
+          {
+            "date": "2026-08-03",
+            "price": 8549.05
+          },
+          {
+            "date": "2026-08-05",
+            "price": 6399.99
+          },
+          {
+            "date": "2026-08-09",
+            "price": 8549.05
+          },
+          {
+            "date": "2026-08-10",
+            "price": 4954.6
+          },
+          {
+            "date": "2026-08-11",
+            "price": 8549.05
+          },
+          {
+            "date": "2026-08-15",
+            "price": 4954.6
+          },
+          {
+            "date": "2026-08-17",
+            "price": 8549.05
+          },
+          {
+            "date": "2026-11-12",
+            "price": 8899
+          },
+          {
+            "date": "2026-11-29",
+            "price": 8899
+          }
+        ],
+        "rawPoints": 306,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 4954.6,
+        "max": 10122,
+        "current": 8899,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -16064,6 +20036,226 @@
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": "Foto oficial n/i",
         "fieldnote": "Modelo não encontrado na loja oficial Multi (multilaser.com.br, licenciada Toshiba BR); toshiba-tv.com sem página BR estática do modelo"
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-oled-65-toshiba-4k-hdr-65x9900ls-tb018m-4-hdmi",
+        "date": "2026-11-29T21:00:12.271Z",
+        "currency": "BRL",
+        "productId": "12484340",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "alta",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 7919.21
+          },
+          {
+            "date": "2025-12-06",
+            "price": 8799.12
+          },
+          {
+            "date": "2025-12-09",
+            "price": 7999.2
+          },
+          {
+            "date": "2025-12-31",
+            "price": 7119.2
+          },
+          {
+            "date": "2026-01-05",
+            "price": 7999.2
+          },
+          {
+            "date": "2026-01-06",
+            "price": 6999
+          },
+          {
+            "date": "2026-02-06",
+            "price": 8009.1
+          },
+          {
+            "date": "2026-04-15",
+            "price": 8276.07
+          },
+          {
+            "date": "2026-04-18",
+            "price": 8965.9
+          },
+          {
+            "date": "2026-04-27",
+            "price": 9658.91
+          },
+          {
+            "date": "2026-05-04",
+            "price": 9625.94
+          },
+          {
+            "date": "2026-05-19",
+            "price": 9616.65
+          },
+          {
+            "date": "2026-05-27",
+            "price": 8965.9
+          },
+          {
+            "date": "2026-06-11",
+            "price": 8915.89
+          },
+          {
+            "date": "2026-06-14",
+            "price": 8965.9
+          },
+          {
+            "date": "2026-06-19",
+            "price": 8520.95
+          },
+          {
+            "date": "2026-06-20",
+            "price": 8965.9
+          },
+          {
+            "date": "2026-07-01",
+            "price": 8899
+          },
+          {
+            "date": "2026-07-14",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-07-18",
+            "price": 8899
+          },
+          {
+            "date": "2026-07-24",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-07-27",
+            "price": 7884.05
+          },
+          {
+            "date": "2026-08-02",
+            "price": 8365.9
+          },
+          {
+            "date": "2026-08-15",
+            "price": 8899
+          },
+          {
+            "date": "2026-08-19",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-08-22",
+            "price": 8899
+          },
+          {
+            "date": "2026-09-02",
+            "price": 8799.12
+          },
+          {
+            "date": "2026-09-03",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-09-05",
+            "price": 8799.12
+          },
+          {
+            "date": "2026-09-07",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-09-09",
+            "price": 8799.12
+          },
+          {
+            "date": "2026-09-10",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-09-11",
+            "price": 8799.12
+          },
+          {
+            "date": "2026-09-26",
+            "price": 8899
+          },
+          {
+            "date": "2026-10-09",
+            "price": 7999
+          },
+          {
+            "date": "2026-10-14",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-10-16",
+            "price": 7999
+          },
+          {
+            "date": "2026-10-22",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-10-23",
+            "price": 7999
+          },
+          {
+            "date": "2026-11-04",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-11-10",
+            "price": 9284.48
+          },
+          {
+            "date": "2026-11-11",
+            "price": 8454.05
+          },
+          {
+            "date": "2026-11-13",
+            "price": 8009.1
+          },
+          {
+            "date": "2026-11-17",
+            "price": 7649.99
+          },
+          {
+            "date": "2026-11-19",
+            "price": 7999
+          },
+          {
+            "date": "2026-11-24",
+            "price": 6999
+          },
+          {
+            "date": "2026-11-26",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-11-27",
+            "price": 5949.15
+          },
+          {
+            "date": "2026-11-29",
+            "price": 5949.15
+          }
+        ],
+        "rawPoints": 366,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 5949.15,
+        "max": 9658.91,
+        "current": 5949.15,
+        "currentDate": "2026-11-29"
       }
     },
     {
@@ -16179,6 +20371,182 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29T16:18:37-03:00",
         "fallback": null
+      },
+      "priceHistory": {
+        "source": "Zoom",
+        "sourceUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-toshiba-4k-65z870ms-tb019mb",
+        "date": "2026-11-29T21:00:13.320Z",
+        "currency": "BRL",
+        "productId": "13993587",
+        "periodMonths": 12,
+        "status": "ok",
+        "confidence": "alta",
+        "notes": [
+          "Série histórica de menor preço diário observada pelo Zoom; não é garantia de preço atual.",
+          "Amazon é excluída das ofertas/recomendações deste portal; consulte o Zoom para o histórico completo de lojistas.",
+          "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+        ],
+        "points": [
+          {
+            "date": "2025-11-29",
+            "price": 6999
+          },
+          {
+            "date": "2026-01-21",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-01-28",
+            "price": 6999
+          },
+          {
+            "date": "2026-01-30",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-02-07",
+            "price": 6999
+          },
+          {
+            "date": "2026-02-26",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-03-19",
+            "price": 6999
+          },
+          {
+            "date": "2026-03-24",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-04-01",
+            "price": 6999
+          },
+          {
+            "date": "2026-04-17",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-04-18",
+            "price": 6509.07
+          },
+          {
+            "date": "2026-04-19",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-04-23",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-04-29",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-04-30",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-05-05",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-05-06",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-05-07",
+            "price": 6999
+          },
+          {
+            "date": "2026-05-11",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-05-28",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-05-29",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-06-06",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-06-17",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-06-26",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-07-04",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-07-05",
+            "price": 6089.13
+          },
+          {
+            "date": "2026-07-17",
+            "price": 6509.07
+          },
+          {
+            "date": "2026-07-23",
+            "price": 6579.06
+          },
+          {
+            "date": "2026-07-29",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-08-13",
+            "price": 6772.46
+          },
+          {
+            "date": "2026-08-14",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-09-02",
+            "price": 6159.12
+          },
+          {
+            "date": "2026-09-26",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-11-12",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-11-20",
+            "price": 6369.09
+          },
+          {
+            "date": "2026-11-25",
+            "price": 6649.05
+          },
+          {
+            "date": "2026-11-26",
+            "price": 6299.1
+          },
+          {
+            "date": "2026-11-29",
+            "price": 6299.1
+          }
+        ],
+        "rawPoints": 366,
+        "coverageStart": "2025-11-29",
+        "coverageEnd": "2026-11-29",
+        "min": 6089.13,
+        "max": 6999,
+        "current": 6299.1,
+        "currentDate": "2026-11-29"
       }
     }
   ],

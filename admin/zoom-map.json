@@ -79,6 +79,519 @@
       "notes": [
         "Correspondência manual exata: marca Dell, modelo P2725QE, 27 polegadas e resolução 4K."
       ]
+    },
+    {
+      "sku": "65pug8100",
+      "zoomProductId": "13994778",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-led-65-philips-4k-65pug8100-78",
+      "brand": "Philips",
+      "model": "65PUG8100/78",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65PUG8100",
+        "identity": {
+          "brand": "Philips",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65q6qv",
+      "zoomProductId": "13993648",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qled-65-hisense-4k-65q6qv",
+      "brand": "Hisense",
+      "model": "65Q6QV",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65Q6QV",
+        "identity": {
+          "brand": "Hisense",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65p7l",
+      "zoomProductId": "13994972",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qled-65-tcl-4k-65p7l",
+      "brand": "TCL",
+      "model": "65P7L",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65P7L",
+        "identity": {
+          "brand": "TCL",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65qned70bsa",
+      "zoomProductId": "13994868",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-lg-4k-65qned70bsa",
+      "brand": "LG",
+      "model": "65QNED70BSA",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65QNED70BSA",
+        "identity": {
+          "brand": "LG",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65c6k",
+      "zoomProductId": "13992309",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+      "brand": "TCL",
+      "model": "65C6K",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65C6K",
+        "identity": {
+          "brand": "TCL",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65pml9118",
+      "zoomProductId": "12548004",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-philips-4k-hdr-65pml9118-78",
+      "brand": "Philips",
+      "model": "65PML9118/78",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65PML9118",
+        "identity": {
+          "brand": "Philips",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65mrgb85bsc",
+      "zoomProductId": "13994923",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-65-lg-4k-65mrgb85bsc",
+      "brand": "LG",
+      "model": "65MRGB85BSC",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65MRGB85BSC",
+        "identity": {
+          "brand": "LG",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65c7l",
+      "zoomProductId": "13994495",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-tcl-4k-hdr-65c7l",
+      "brand": "TCL",
+      "model": "65C7L",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65C7L",
+        "identity": {
+          "brand": "TCL",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "oled65g6psa",
+      "zoomProductId": "13994568",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-oled-evo-65-lg-4k-hdr-oled65g6psa",
+      "brand": "LG",
+      "model": "OLED65G6PSA",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "OLED65G6PSA",
+        "identity": {
+          "brand": "LG",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75q6qv",
+      "zoomProductId": "13994384",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qled-75-hisense-4k-75q6qv",
+      "brand": "Hisense",
+      "model": "75Q6QV",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75Q6QV",
+        "identity": {
+          "brand": "Hisense",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75a6nv",
+      "zoomProductId": "13993646",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-led-75-hisense-75a6nv",
+      "brand": "Hisense",
+      "model": "75A6NV",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75A6NV",
+        "identity": {
+          "brand": "Hisense",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75qned70bsa",
+      "zoomProductId": "13994876",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-75-lg-4k-75qned70bsa",
+      "brand": "LG",
+      "model": "75QNED70BSA",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75QNED70BSA",
+        "identity": {
+          "brand": "LG",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "85qned70bsa",
+      "zoomProductId": "13994957",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-85-lg-4k-85qned70bsa",
+      "brand": "LG",
+      "model": "85QNED70BSA",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "85QNED70BSA",
+        "identity": {
+          "brand": "LG",
+          "size": 85
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75nu855bpsa",
+      "zoomProductId": "13994964",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-nano-cristal-75-lg-4k-75nu855bpsa",
+      "brand": "LG",
+      "model": "75NU855BPSA",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75NU855BPSA",
+        "identity": {
+          "brand": "LG",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "85nu855bpsa",
+      "zoomProductId": "13994960",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-nano-cristal-85-lg-4k-85nu855bpsa",
+      "brand": "LG",
+      "model": "85NU855BPSA",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "85NU855BPSA",
+        "identity": {
+          "brand": "LG",
+          "size": 85
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75mrgb85bsc",
+      "zoomProductId": "13994974",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-rgb-evo-75-lg-4k-75mrgb85bsc",
+      "brand": "LG",
+      "model": "75MRGB85BSC",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75MRGB85BSC",
+        "identity": {
+          "brand": "LG",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "86qned73asa",
+      "zoomProductId": "13994413",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qned-86-lg-4k-86qned73asa",
+      "brand": "LG",
+      "model": "86QNED73ASA",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "86QNED73ASA",
+        "identity": {
+          "brand": "LG",
+          "size": 86
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "aws-tv-65-bl-01-g",
+      "zoomProductId": "13186227",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-dled-65-aiwa-4k-aws-tv-65-bl-01-g",
+      "brand": "Aiwa",
+      "model": "AWS-TV-65-BL-01-G",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "AWS-TV-65-BL-01-G",
+        "identity": {
+          "brand": "Aiwa",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "85p8l",
+      "zoomProductId": "13994954",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qled-85-tcl-4k-85p8l",
+      "brand": "TCL",
+      "model": "85P8L",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "85P8L",
+        "identity": {
+          "brand": "TCL",
+          "size": 85
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75p7l",
+      "zoomProductId": "13994464",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qled-75-tcl-4k-75p7l",
+      "brand": "TCL",
+      "model": "75P7L",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75P7L",
+        "identity": {
+          "brand": "TCL",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "85p7l",
+      "zoomProductId": "13994943",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-85-tcl-4k-85p7l",
+      "brand": "TCL",
+      "model": "85P7L",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "85P7L",
+        "identity": {
+          "brand": "TCL",
+          "size": 85
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75a400m",
+      "zoomProductId": "13994480",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-75-tcl-4k-75a400m",
+      "brand": "TCL",
+      "model": "75A400M",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75A400M",
+        "identity": {
+          "brand": "TCL",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75p6k",
+      "zoomProductId": "13993650",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-lcd-75-tcl-4k-75p6k",
+      "brand": "TCL",
+      "model": "75P6K",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75P6K",
+        "identity": {
+          "brand": "TCL",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "75c755",
+      "zoomProductId": "12565700",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-75-tcl-4k-75c755",
+      "brand": "TCL",
+      "model": "75C755",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "75C755",
+        "identity": {
+          "brand": "TCL",
+          "size": 75
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65x9900ls",
+      "zoomProductId": "12484340",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-oled-65-toshiba-4k-hdr-65x9900ls-tb018m-4-hdmi",
+      "brand": "Toshiba",
+      "model": "65X9900LS TB018M",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65X9900LS",
+        "identity": {
+          "brand": "Toshiba",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "65z870ms",
+      "zoomProductId": "13993587",
+      "zoomUrl": "https://www.zoom.com.br/tv/smart-tv-mini-led-65-toshiba-4k-65z870ms-tb019mb",
+      "brand": "Toshiba",
+      "model": "65Z870MS TB019MB",
+      "portalMatch": {
+        "dataFile": "categorias/tvs/dados.json",
+        "collection": "tvs",
+        "id": "65Z870MS",
+        "identity": {
+          "brand": "Toshiba",
+          "size": 65
+        }
+      },
+      "notes": [
+        "Correspondência exata: modelo/SKU, marca e tamanho validados no JSON-LD da página canônica Zoom."
+      ]
+    },
+    {
+      "sku": "xiaomi-robot-vacuum-x20-max",
+      "zoomProductId": "13992077",
+      "zoomUrl": "https://www.zoom.com.br/aspirador-po-agua/aspirador-de-po-robo-xiaomi-robot-vacuum-x20-max",
+      "brand": "Xiaomi",
+      "model": "Robot Vacuum X20 Max",
+      "portalMatch": {
+        "dataFile": "categorias/robos-aspiradores/dados.json",
+        "collection": "robots",
+        "id": "xiaomi-x20-max",
+        "identity": {
+          "brand": "Xiaomi",
+          "model": "Robot Vacuum X20 Max"
+        }
+      },
+      "notes": [
+        "Correspondência exata: marca e modelo."
+      ]
     }
   ]
 }
