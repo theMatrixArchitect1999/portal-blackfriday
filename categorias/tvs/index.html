@@ -187,8 +187,8 @@ a:hover{color:var(--primary-hover)}
 .pc-tab td{padding-top:16px;padding-bottom:16px}
 .pc-tab tbody tr:last-child td{border-bottom:0}
 .c-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.specbtn{color:var(--primary);border-color:color-mix(in srgb,var(--primary) 35%,var(--line));padding-inline:13px}
-.specbtn svg{width:17px;height:17px;flex:none}
+.specbtn{width:38px;min-height:38px;padding:0;color:var(--primary);border-color:color-mix(in srgb,var(--primary) 35%,var(--line))}
+.specbtn svg{width:18px;height:18px;flex:none}
 .spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0}
 .spec-grid>div{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
 .spec-grid dt{margin:0;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
@@ -300,10 +300,10 @@ footer.foot{max-width:1800px;margin:0 auto;padding:16px var(--gutter) 28px;borde
 .modal-body p{max-width:none}
 body.modal-open{overflow:hidden}
 @media (max-width:700px){
-  .brand small{display:none}
-  .brand b{font-size:16px}
-  .portal-home{width:44px;padding:0;justify-content:center}
-  .portal-home span{display:none}
+  .appbar .brand{display:none}
+  .appbar-actions{width:100%}
+  .portal-home{margin-right:auto}
+  .portal-home{padding:0 12px;justify-content:center}
   .toolrow,.cards,.gcards{grid-template-columns:minmax(0,1fr)}
   .filters summary{padding:15px 18px}
   .frow{gap:14px;padding:4px 18px 18px}
@@ -375,7 +375,7 @@ function stBadge(t){return t.status==='sem-estoque'?' <span class="badge st-out"
 function star(t){return t.flagship?' <span class="star" role="img" aria-label="Flagship da '+esc(t.brand)+'" title="Flagship da '+esc(t.brand)+': melhor modelo entre os comparados">★</span>':'';}
 function modelTags(t){ return '<span class="model-tags">'+(t.flagship?'<span class="badge model-tag-flag">Flagship</span>':'')+'<span class="badge model-tag-4k">4K</span>'+(t.hzNum?'<span class="badge model-tag-hz">'+esc(t.hzNum)+' Hz</span>':'')+'</span>'; }
 function flTags(b){ return '<span class="model-tags"><span class="badge model-tag-flag">Flagship</span><span class="badge model-tag-4k">4K</span>'+(b.hz?'<span class="badge model-tag-hz">'+esc(b.hz)+'</span>':'')+'</span>'; }
-function specBtn(t){ return '<button class="btn specbtn" type="button" data-spec="'+esc(t.key)+'" aria-label="Ver ficha técnica de '+esc(t.name)+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>Ficha técnica</button>'; }
+function specBtn(t){ return '<button class="btn specbtn" type="button" data-spec="'+esc(t.key)+'" aria-label="Ver ficha técnica de '+esc(t.name)+'" title="Ficha técnica"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></button>'; }
 function specHtml(t){
   var fields=[
     ['Fabricante',t.brand],['Tela',t.size?t.size+'"':null],['Tecnologia',t.tech],['Grupo tecnológico',t.techGroup],
@@ -752,7 +752,7 @@ function initInfo(){
     if(tv) open(btn,'Ficha técnica · '+tv.name,specHtml(tv));
   });
   var projectInfo=document.getElementById('project-info-open');
-  if(projectInfo) projectInfo.addEventListener('click',function(){ open(this,'Informações desta página','<section class="nsec"><h3>Versão</h3><p><strong>v006</strong></p></section><section class="nsec"><h3>Última atualização</h3><p>29/11/2026</p></section><section class="nsec"><h3>Autores</h3><p>Tony Caravana e Copilot</p></section>'); });
+  if(projectInfo) projectInfo.addEventListener('click',function(){ open(this,'Informações desta página','<section class="nsec"><h3>Versão</h3><p><strong>v007</strong></p></section><section class="nsec"><h3>Última atualização</h3><p>29/11/2026</p></section><section class="nsec"><h3>Autores</h3><p>Tony Caravana e Copilot</p></section>'); });
   function line(label,t,html,id){ return '<div class="infoline"><button class="infobig" type="button" id="'+id+'" aria-haspopup="dialog" aria-controls="info-modal" aria-label="'+esc(label)+'" title="'+esc(label)+'">i</button><span class="lbl">'+esc(label)+'</span></div>'; }
   var sec=DATA.sections.filter(function(x){return x.id==='tecnologias';})[0];
   var m=sec&&sec.html.match(CRIT_RE), gp=document.getElementById('panel-tecnologias');

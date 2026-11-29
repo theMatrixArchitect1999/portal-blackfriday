@@ -32,6 +32,7 @@ dialog{width:min(720px,calc(100% - 28px));max-height:88vh;border:1px solid var(-
 @media(max-width:760px){.pc-grid,.pc-cols{grid-template-columns:1fr}.top-inner{min-height:68px}.brand small{display:none}.hero{padding-top:36px}.hero h1{font-size:39px}.lead{font-size:17px}.kpis{grid-template-columns:repeat(2,1fr)}.filter-grid,.specs,.notes,.highlights{grid-template-columns:1fr}.field.search{grid-column:auto}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.tablewrap{max-height:70vh}.spec-grid{grid-template-columns:35% 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.topbar,.tabs,.filters,.details-btn,.foot{display:none}.panel{display:block!important}.grid{grid-template-columns:1fr 1fr}.card{break-inside:avoid;box-shadow:none}}
+.spec-icon{display:inline-grid;place-items:center;width:38px;min-height:38px;padding:0;border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--blue);cursor:pointer}.spec-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.spec-icon:hover{background:var(--soft);border-color:var(--blue)}.card-foot{position:relative;padding-right:68px}.card-foot>.spec-icon{position:absolute;right:20px;bottom:20px}
 </style>
 </head>
 <body>
@@ -125,6 +126,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const money=v=>v==null?"n/i":v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const ni=v=>v==null||v===""||v==="n/i"?'<span class="ni">n/i</span>':esc(Array.isArray(v)?v.join(", "):v);
+const specIcon=(id,label)=>`<button class="spec-icon" type="button" data-spec="${esc(id)}" aria-label="Ver ficha técnica de ${esc(label)}" title="Ficha técnica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></button>`;
 let tableMode=false;
 const state={q:"",resolution:"",hz:0,panel:"",hdr:"",connect:"",shape:"",brand:"",price:0,stock:"",seller:"",condition:""};
 const tabs=[["modelos","Produtos"],["precos","Preço por loja"],["destaques","Destaques"],["flagships","Flagships"],["proscontras","Prós e contras"],["fichas","Fichas técnicas"],["orientacoes","Orientações"],["fontes","Fontes e ressalvas"]];
@@ -192,12 +194,12 @@ function card(m){
     <div class="card-head"><div class="badges">${m.flagship?'<span class="badge flagship">★ Flagship</span>':""}<span class="badge">${esc(m.resolution)} · ${m.hz} Hz</span><span class="badge ${m.available?"available":"unavailable"}">${m.available?"Disponível":"Indisponível"}</span>${tagMarkup(m)}</div>
     <h3>${esc(m.brand)}<small>${esc(m.model)}</small></h3><p class="price">${money(m.bestPrice)}<small>${m.bestPrice==null?"Preço não confirmado":esc(m.priceBasis)}</small></p></div>
     <ul class="facts"><li>Resolução<strong>${esc(m.pixels)}</strong></li><li>Painel<strong>${ni(m.panel)}</strong></li><li>Taxa<strong>${m.hz} Hz</strong></li><li>HDR<strong>${ni(m.hdr)}</strong></li><li>Formato<strong>${ni(m.shape)}</strong></li><li>Cor<strong>${ni(m.colorGamut)}</strong></li></ul>
-    <div class="card-foot"><strong>${esc(m.highlight)}</strong><button class="details-btn" type="button" data-spec="${esc(m.id)}">Abrir ficha técnica</button><p class="caveat">${esc(m.caveat)}</p></div>
+    <div class="card-foot"><strong>${esc(m.highlight)}</strong>${specIcon(m.id,m.brand+" "+m.model)}<p class="caveat">${esc(m.caveat)}</p></div>
   </article>`;
 }
 function tagMarkup(m){return `<span class="badge">${esc(m.resolution)}</span><span class="badge">${m.hz} Hz</span>`+(m.panel?`<span class="badge">${esc(m.panel)}</span>`:"");}
 function renderTable(rows){
-  const cols=[["Modelo",m=>`<strong>${esc(m.brand)}</strong><br>${esc(m.model)}`],["Preço",m=>money(m.bestPrice)],["Resolução",m=>esc(m.resolution)+" · "+esc(m.pixels)],["Painel",m=>ni(m.panel)],["Hz",m=>m.hz],["HDR",m=>ni(m.hdr)],["Formato",m=>ni(m.shape)],["Conectividade",m=>ni(m.connectivity)],["Fabricante",m=>esc(m.brand)],["Loja",m=>m.stores.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("<br>")],["Ficha",m=>`<button class="btn" data-spec="${esc(m.id)}" type="button">Abrir</button>`]];
+  const cols=[["Modelo",m=>`<strong>${esc(m.brand)}</strong><br>${esc(m.model)}`],["Preço",m=>money(m.bestPrice)],["Resolução",m=>esc(m.resolution)+" · "+esc(m.pixels)],["Painel",m=>ni(m.panel)],["Hz",m=>m.hz],["HDR",m=>ni(m.hdr)],["Formato",m=>ni(m.shape)],["Conectividade",m=>ni(m.connectivity)],["Fabricante",m=>esc(m.brand)],["Loja",m=>m.stores.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("<br>")],["Ficha",m=>specIcon(m.id,m.brand+" "+m.model)]];
   $("#table-wrap").innerHTML=rows.length?`<table><thead><tr>${cols.map(c=>`<th>${c[0]}</th>`).join("")}</tr></thead><tbody>${rows.map(m=>`<tr>${cols.map(c=>`<td>${c[1](m)}</td>`).join("")}</tr>`).join("")}</tbody></table>`:'<div class="empty">Nenhum modelo combina esses filtros.</div>';
 }
 function best(rows,cmp){return rows.filter(x=>x).reduce((a,b)=>!a||cmp(b,a)?b:a,null)}
@@ -211,12 +213,12 @@ function renderHighlights(){
     ["4K mais rápido",best(M.filter(m=>m.resolution==="4K"),(a,b)=>a.hz>b.hz),"Maior taxa de atualização entre os 4K comparados."],
     ["Produtividade e hub",best(M.filter(m=>m.connectivity.join(" ").includes("USB-C")),(a,b)=>(a.connectivity.join(" ").includes("Hub")&&!b.connectivity.join(" ").includes("Hub"))||a.bestPrice>b.bestPrice),"Prioriza USB-C/hub de conectividade. O preço não é o único critério."]
   ];
-  $("#highlights").innerHTML=values.map(([label,m,why])=>m?`<article class="highlight-card"><p class="label">${esc(label)}</p><h3>${esc(m.brand)} ${esc(m.model)}</h3><p><strong>${money(m.bestPrice)}</strong> · ${esc(m.highlight)}<br>${esc(why)}</p><button class="btn jump" data-spec="${esc(m.id)}" type="button">Ver ficha e lojas</button></article>`:"").join("");
+  $("#highlights").innerHTML=values.map(([label,m,why])=>m?`<article class="highlight-card"><p class="label">${esc(label)}</p><h3>${esc(m.brand)} ${esc(m.model)}</h3><p><strong>${money(m.bestPrice)}</strong> · ${esc(m.highlight)}<br>${esc(why)}</p><div class="jump">${specIcon(m.id,m.brand+" "+m.model)}</div></article>`:"").join("");
   $("#highlights").onclick=e=>{const b=e.target.closest("[data-spec]");if(b)openSpec(b.dataset.spec);};
 }
 function specCard(m){
   const pairs=[["Tamanho","32\" nominal ("+m.displaySize+'” ativo)'],["Resolução",m.resolution+" · "+m.pixels],["Painel",m.panel],["Taxa de atualização",m.hz+" Hz"],["Resposta",m.response],["HDR",m.hdr],["Tela",m.shape+(m.curvature&&m.curvature!=="n/a"?" · "+m.curvature:"")],["Conectividade",m.connectivity],["Adaptive-Sync",m.adaptiveSync],["Gama de cores",m.colorGamut],["Brilho",m.brightness],["Contraste",m.contrast],["Áudio",m.speakers],["Ergonomia",m.ergonomics],["VESA",m.vesa],["Garantia",m.warranty],["Preço",money(m.bestPrice)],["Confiança",m.confidence],["Ressalva",m.caveat]];
-  return `<article class="spec-card"><h3>${esc(m.brand)} ${esc(m.model)} ${m.flagship?'<span class="badge flagship">★ Flagship</span>':""}</h3><dl class="spec-grid">${pairs.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${ni(v)}</dd>`).join("")}</dl>${storeMarkup(m)}<button class="btn" type="button" data-spec="${esc(m.id)}">Abrir em janela</button><ul class="source-list">${m.sourceUrls.map((u,i)=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">Fonte ${i+1}</a></li>`).join("")}</ul></article>`;
+  return `<article class="spec-card"><h3>${esc(m.brand)} ${esc(m.model)} ${m.flagship?'<span class="badge flagship">★ Flagship</span>':""}</h3><dl class="spec-grid">${pairs.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${ni(v)}</dd>`).join("")}</dl>${storeMarkup(m)}${specIcon(m.id,m.brand+" "+m.model)}<ul class="source-list">${m.sourceUrls.map((u,i)=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">Fonte ${i+1}</a></li>`).join("")}</ul></article>`;
 }
 function sellerLabel(v){return {empresa:"empresa",pessoa_fisica:"pessoa física",n_i:"n/i"}[v]||"n/i"}
 function conditionLabel(v){return {novo:"novo",usado:"usado",recondicionado:"recondicionado",n_i:"n/i"}[v]||"n/i"}
