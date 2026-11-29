@@ -1,6 +1,6 @@
 # Portal Black Friday 2026
 
-Portal de comparativos independentes de eletrônicos.
+Portal de comparativos independentes de eletrônicos para a Black Friday 2026.
 
 ## Estrutura
 
