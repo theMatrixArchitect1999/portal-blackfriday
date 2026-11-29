@@ -152,9 +152,9 @@ function bind(){
     state.resolution=$("#f-resolution").value;state.hz=+$(' #f-hz').value;state.panel=$("#f-panel").value;
     state.hdr=$("#f-hdr").value;state.connect=$("#f-connect").value;state.shape=$("#f-shape").value;
     state.brand=$("#f-brand").value;state.price=+$("#f-price").value;state.stock=$("#f-stock").value;state.seller=$("#f-seller").value;state.condition=$("#f-condition").value;
-    renderModels();
+    renderModels(); renderPrices();
   });
-  $("#f-reset").onclick=()=>{document.querySelectorAll("#filters input,#filters select").forEach(el=>el.value=el.type==="search"?"":el.options?.length?el.options[0].value:"");Object.keys(state).forEach(k=>state[k]=k==="q"||k==="resolution"||k==="panel"||k==="hdr"||k==="connect"||k==="shape"||k==="brand"||k==="stock"||k==="seller"||k==="condition"?"":0);renderModels();};
+  $("#f-reset").onclick=()=>{document.querySelectorAll("#filters input,#filters select").forEach(el=>el.value=el.type==="search"?"":el.options?.length?el.options[0].value:"");Object.keys(state).forEach(k=>state[k]=k==="q"||k==="resolution"||k==="panel"||k==="hdr"||k==="connect"||k==="shape"||k==="brand"||k==="stock"||k==="seller"||k==="condition"?"":0);renderModels();renderPrices();};
   $("#toggle-view").onclick=()=>{tableMode=!tableMode;renderModels();};
   $("#cards").onclick=e=>{const b=e.target.closest("[data-spec]");if(b)openSpec(b.dataset.spec);};
   $("#specs").onclick=e=>{const b=e.target.closest("[data-spec]");if(b)openSpec(b.dataset.spec);};
@@ -165,6 +165,8 @@ function bind(){
 function selectTab(id){
   document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===id)));
   document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+id));
+  const filters=document.querySelector(".filters"), products=document.getElementById("panel-modelos"), prices=document.getElementById("panel-precos");
+  if(filters&&products&&prices&&(id==="modelos"||id==="precos")){ const target=id==="precos"?prices:products; const anchor=target.querySelector(".section-head"); if(anchor) anchor.insertAdjacentElement("afterend",filters); }
   history.replaceState(null,"","#"+id);window.scrollTo({top:document.querySelector(".tabs").offsetTop,behavior:"smooth"});
 }
 function passes(m){
@@ -231,7 +233,7 @@ function openSpec(id){
   $("#spec-dialog").showModal();
 }
 function renderPrices(){
-  const rows=M.flatMap(m=>m.stores.map(s=>({m,s}))).sort((a,b)=>(a.s.price??Infinity)-(b.s.price??Infinity));
+  const rows=M.filter(passes).flatMap(m=>m.stores.map(s=>({m,s}))).sort((a,b)=>(a.s.price??Infinity)-(b.s.price??Infinity));
   $("#price-table").innerHTML=`<table><thead><tr><th>Produto</th><th>Loja</th><th>Preço</th><th>Disponibilidade</th><th>Vendedor</th><th>Condição</th><th>Consultado</th></tr></thead><tbody>${rows.map(({m,s})=>`<tr><td><div class="product-cell"><strong>${esc(m.brand)} ${esc(m.model)}</strong><div class="product-actions">${m.flagship?'<span class="badge flagship">★ Flagship</span>':''}<span class="badge">${esc(m.resolution)}</span><span class="badge">${m.hz} Hz</span>${specIcon(m.id,m.brand+" "+m.model)}</div></div></td><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${money(s.price)}</td><td>${s.available?"Disponível":"Indisponível"}</td><td>${sellerLabel(s.sellerType)}</td><td>${conditionLabel(s.condition)}</td><td>${esc(s.accessed||m.priceDate)}</td></tr>`).join("")}</tbody></table>`;
 }
 function renderFlagships(){
