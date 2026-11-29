@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "title": "Aspiradores robôs premium",
+    "asOf": "2026-11-29",
+    "currency": "BRL",
+    "scope": "Robôs aspiradores premium/flagship com oferta ou presença comercial brasileira confirmada em fontes locais na data-base. Eufy foi excluída: não foi confirmada uma oferta brasileira atual de seu modelo topo sem depender de anúncio não verificável.",
+    "method": "Especificações priorizam páginas oficiais do fabricante; comercialização brasileira é indicada por Amazon, Magazine Luiza ou Mercado Livre. Quando preço, disponibilidade, vendedor ou condição não puderam ser lidos de forma confiável, o valor permaneceu n/i em vez de ser inferido.",
+    "note": "Pa é dado do fabricante e não equivale a desempenho medido. Vapor significa geração de vapor; água quente na base é tratamento diferente. Preços podem variar por CEP, vendedor, cupom, cor e disponibilidade."
+  },
+  "robots": [
+    {
+      "id": "samsung-bespoke-ai-steam",
+      "brand": "Samsung",
+      "model": "Bespoke AI Steam 3-in-1",
+      "sku": "n/i",
+      "flagship": true,
+      "suctionPa": 6000,
+      "mop": "Panos rotativos + limpeza a vapor",
+      "mopPressure": "n/i",
+      "dockWashesMop": true,
+      "dockDriesMop": true,
+      "hotWater": true,
+      "steam": true,
+      "obstacles": "LiDAR dToF + IA e câmera",
+      "ai": true,
+      "petHair": true,
+      "runtimeMin": null,
+      "batteryMah": null,
+      "dustStorageDays": "n/i",
+      "autoEmpty": true,
+      "mopLift": "automático",
+      "waterConnection": false,
+      "hz": null,
+      "tags": ["Flagship", "IA", "Vapor", "Mop"],
+      "available": true,
+      "bestPrice": null,
+      "highlight": "Único flagship consultado com limpeza a vapor integrada",
+      "confidence": "média",
+      "caveat": "O nome comercial e os recursos 3-em-1 variam por mercado. SKU e carga da oferta brasileira devem ser conferidos no carrinho; preço local n/i na consulta.",
+      "pros": ["Base multifuncional 3-em-1", "Navegação dToF, IA e limpeza a vapor", "Até 180 min declarados"],
+      "cons": ["Preço brasileiro não confirmado", "Sucção publicamente comparável menor que a de concorrentes chineses", "Dimensões e autonomia real dependem do modo"],
+      "sourceUrls": [
+        "https://www.samsung.com/br/home-appliances/bespoke-home/"
+      ],
+      "stores": [
+        {
+          "name": "Loja Samsung Brasil (catálogo)",
+          "price": null,
+          "available": true,
+          "url": "https://www.samsung.com/br/home-appliances/bespoke-home/",
+          "note": "Página oficial consultada para presença comercial da linha Bespoke; oferta específica e preço n/i.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "sourceUrl": "https://www.samsung.com/br/home-appliances/bespoke-home/",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-x20-max",
+      "brand": "Xiaomi",
+      "model": "Robot Vacuum X20 Max",
+      "flagship": true,
+      "suctionPa": 8000,
+      "mop": "Panos rotativos, extensão de borda",
+      "mopPressure": "n/i",
+      "dockWashesMop": true,
+      "dockDriesMop": true,
+      "hotWater": true,
+      "steam": false,
+      "obstacles": "Luz estruturada + laser de borda",
+      "ai": true,
+      "petHair": true,
+      "runtimeMin": 120,
+      "batteryMah": 5200,
+      "dustStorageDays": 75,
+      "autoEmpty": true,
+      "mopLift": "10 mm",
+      "waterConnection": false,
+      "hz": null,
+      "tags": ["Flagship", "IA", "Mop"],
+      "available": true,
+      "bestPrice": null,
+      "highlight": "Base com lavagem a 55 °C e escova antiemaranhamento",
+      "confidence": "média",
+      "caveat": "Especificações oficiais globais; a página global não prova garantia ou assistência no Brasil. Comercialização local foi indicada por busca de loja, sem preço confiável na consulta.",
+      "pros": ["Lavagem dos panos a até 55 °C", "8.000 Pa e 75 dias de coleta declarados", "Extensão do mop e tecnologia anticorte de pelos"],
+      "cons": ["Preço/garantia local n/i", "120 min abaixo de alguns rivais", "Sem vapor"],
+      "sourceUrls": [
+        "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-max/",
+        "https://www.mi.com/br/"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil (busca)",
+          "price": null,
+          "available": true,
+          "url": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max",
+          "note": "Resultado de busca brasileiro consultado; vendedor e preço n/i porque o resultado era dinâmico.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20+Max",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-x20-plus",
+      "brand": "Xiaomi",
+      "model": "Robot Vacuum X20+",
+      "flagship": false,
+      "suctionPa": 6000,
+      "mop": "Panos rotativos",
+      "mopPressure": "n/i",
+      "dockWashesMop": true,
+      "dockDriesMop": true,
+      "hotWater": false,
+      "steam": false,
+      "obstacles": "S-Cross + LiDAR",
+      "ai": true,
+      "petHair": true,
+      "runtimeMin": 140,
+      "batteryMah": 5200,
+      "dustStorageDays": 75,
+      "autoEmpty": true,
+      "mopLift": "7 mm",
+      "waterConnection": false,
+      "hz": null,
+      "tags": ["IA", "Mop"],
+      "available": true,
+      "bestPrice": null,
+      "highlight": "X20 premium com 140 min e base de 4 L",
+      "confidence": "média",
+      "caveat": "Página global confirma especificações; oferta brasileira consultada por busca, sem preço estável. Não confundir com X20 Max.",
+      "pros": ["Até 140 min declarados", "Base lava e seca os panos", "Tanque da base de 4 L"],
+      "cons": ["6.000 Pa", "Sem lavagem a água quente", "Sem vapor"],
+      "sourceUrls": [
+        "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-plus/",
+        "https://www.mi.com/br/"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil (busca)",
+          "price": null,
+          "available": true,
+          "url": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B",
+          "note": "Busca brasileira consultada; preço, vendedor e condição n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://www.amazon.com.br/s?k=Xiaomi+Robot+Vacuum+X20%2B",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "roborock-s8-maxv-ultra",
+      "brand": "Roborock",
+      "model": "S8 MaxV Ultra",
+      "flagship": true,
+      "suctionPa": 10000,
+      "mop": "VibraRise 3.0 vibratório + braço FlexiArm",
+      "mopPressure": "n/i",
+      "dockWashesMop": true,
+      "dockDriesMop": true,
+      "hotWater": true,
+      "steam": false,
+      "obstacles": "Reactive AI 2.0 + 3D luz estruturada",
+      "ai": true,
+      "petHair": true,
+      "runtimeMin": 180,
+      "batteryMah": 5200,
+      "dustStorageDays": "n/i",
+      "autoEmpty": true,
+      "mopLift": "20 mm",
+      "waterConnection": false,
+      "hz": null,
+      "tags": ["Flagship", "IA", "Mop"],
+      "available": true,
+      "bestPrice": null,
+      "highlight": "10.000 Pa, bateria de 5.200 mAh e IA 3D",
+      "confidence": "média",
+      "caveat": "Especificações globais do modelo; ofertas brasileiras do ASIN B0CQM5D1JG foram localizadas, mas o preço não foi registrado porque a página é dinâmica e condicionada ao vendedor.",
+      "pros": ["10.000 Pa e VibraRise 3.0", "Reconhecimento de obstáculos com IA", "Até 180 min e base lava/seca"],
+      "cons": ["Sem vapor", "Preço e disponibilidade locais variáveis", "Base volumosa"],
+      "sourceUrls": [
+        "https://us.roborock.com/pages/roborock-s8-maxv-ultra",
+        "https://www.amazon.com.br/dp/B0CQM5D1JG"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil",
+          "price": null,
+          "available": true,
+          "url": "https://www.amazon.com.br/dp/B0CQM5D1JG",
+          "note": "Produto listado no Brasil; vendedor, condição e preço n/i na captura.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://www.amazon.com.br/dp/B0CQM5D1JG",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "dreame-l40-ultra",
+      "brand": "Dreame",
+      "model": "L40 Ultra",
+      "flagship": true,
+      "suctionPa": 11000,
+      "mop": "Pano dobrável MopExtend + elevação",
+      "mopPressure": "n/i",
+      "dockWashesMop": true,
+      "dockDriesMop": true,
+      "hotWater": true,
+      "steam": false,
+      "obstacles": "IA 3D + LDS",
+      "ai": true,
+      "petHair": true,
+      "runtimeMin": 194,
+      "batteryMah": 5200,
+      "dustStorageDays": 75,
+      "autoEmpty": true,
+      "mopLift": "10,5 mm",
+      "waterConnection": false,
+      "hz": null,
+      "tags": ["Flagship", "IA", "Mop"],
+      "available": true,
+      "bestPrice": 2499,
+      "highlight": "Menor preço confirmado da amostra premium",
+      "confidence": "alta",
+      "caveat": "O preço de R$ 2.499 foi exibido pela loja oficial Dreame no Mercado Livre na busca de 29/11/2026, sem garantia de validade no momento de compra.",
+      "pros": ["Preço brasileiro confirmado", "MopExtend, IA e elevação de 10,5 mm", "Lavagem a quente e até 194 min declarados"],
+      "cons": ["11.000 Pa abaixo de flagships de 2025/2026", "Sem vapor", "Acesso à oferta depende de estoque"],
+      "sourceUrls": [
+        "https://www.mercadolivre.com.br/loja/dreame",
+        "https://global.dreametech.com/"
+      ],
+      "stores": [
+        {
+          "name": "Dreame — Loja Oficial Mercado Livre",
+          "price": 2499,
+          "available": true,
+          "url": "https://www.mercadolivre.com.br/loja/dreame",
+          "note": "R$ 2.499 em 10x sem juros exibidos para o Dreame L40 na busca; confira se a variante é L40 Ultra antes de pagar.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "sourceUrl": "https://www.mercadolivre.com.br/loja/dreame",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "ecovacs-deebot-t30s-combo",
+      "brand": "Ecovacs",
+      "model": "DEEBOT T30S Combo Complete",
+      "flagship": true,
+      "suctionPa": 11000,
+      "mop": "OZMO Turbo 2.0 (discos rotativos)",
+      "mopPressure": "n/i",
+      "dockWashesMop": true,
+      "dockDriesMop": true,
+      "hotWater": true,
+      "steam": false,
+      "obstacles": "TrueDetect 3D + LDS TrueMapping",
+      "ai": true,
+      "petHair": true,
+      "runtimeMin": null,
+      "batteryMah": null,
+      "dustStorageDays": "n/i",
+      "autoEmpty": true,
+      "mopLift": "9 mm",
+      "waterConnection": false,
+      "hz": null,
+      "tags": ["Flagship", "IA", "Mop"],
+      "available": true,
+      "bestPrice": null,
+      "highlight": "Base Combo inclui aspirador de mão",
+      "confidence": "média",
+      "caveat": "Presença local confirmada em busca da Amazon/Magalu, mas preço e disponibilidade variavam. Especificações de fabricante podem diferir conforme a versão Combo.",
+      "pros": ["Estação Combo com aspirador manual", "11.000 Pa e navegação 3D", "Base lava/seca com água quente"],
+      "cons": ["Sem vapor", "Preço local n/i", "Especificação e acessórios variam por kit regional"],
+      "sourceUrls": [
+        "https://www.ecovacs.com/global",
+        "https://www.magazineluiza.com.br/busca/ecovacs+deebot/"
+      ],
+      "stores": [
+        {
+          "name": "Magazine Luiza (busca)",
+          "price": null,
+          "available": true,
+          "url": "https://www.magazineluiza.com.br/busca/ecovacs+deebot/",
+          "note": "A busca local confirmou catálogo Ecovacs; anúncio, vendedor e preço do kit n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://www.magazineluiza.com.br/busca/ecovacs+deebot/",
+          "accessed": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Samsung Brasil — Bespoke AI",
+      "url": "https://www.samsung.com/br/home-appliances/bespoke-home/",
+      "accessed": "2026-11-29",
+      "role": "presença brasileira da linha Bespoke"
+    },
+    {
+      "name": "Xiaomi Global — X20 Max",
+      "url": "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-max/",
+      "accessed": "2026-11-29",
+      "role": "sucção, base, mop, obstáculos, bateria"
+    },
+    {
+      "name": "Xiaomi Global — X20+",
+      "url": "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-plus/",
+      "accessed": "2026-11-29",
+      "role": "especificações e declarações laboratoriais"
+    },
+    {
+      "name": "Roborock S8 MaxV Ultra",
+      "url": "https://us.roborock.com/pages/roborock-s8-maxv-ultra",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais do fabricante"
+    },
+    {
+      "name": "Amazon Brasil — Roborock S8 MaxV Ultra",
+      "url": "https://www.amazon.com.br/dp/B0CQM5D1JG",
+      "accessed": "2026-11-29",
+      "role": "comercialização brasileira; preço dinâmico"
+    },
+    {
+      "name": "Dreame Brasil — loja oficial Mercado Livre",
+      "url": "https://www.mercadolivre.com.br/loja/dreame",
+      "accessed": "2026-11-29",
+      "role": "preço observado de R$ 2.499 e comercialização local"
+    },
+    {
+      "name": "ECOVACS Global",
+      "url": "https://www.ecovacs.com/global",
+      "accessed": "2026-11-29",
+      "role": "catálogo global; kit local deve ser conferido"
+    },
+    {
+      "name": "Magazine Luiza — busca Ecovacs",
+      "url": "https://www.magazineluiza.com.br/busca/ecovacs+deebot/",
+      "accessed": "2026-11-29",
+      "role": "evidência de comercialização brasileira"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Pa não é nota de limpeza",
+      "text": "Pa mede a pressão máxima anunciada pelo fabricante. Escovas, selagem, trajetória e método de teste também afetam a coleta de poeira e pelos."
+    },
+    {
+      "title": "Água quente não é vapor",
+      "text": "Lavar o pano a 55–75 °C na base não o torna um robô a vapor. A etiqueta Vapor só aparece quando o fabricante declara geração/uso de vapor."
+    },
+    {
+      "title": "Pelos de animal",
+      "text": "A amostra prioriza modelos com escova antienroscamento ou estratégia declarada para pelos. Isto não garante zero manutenção; comprimento e tipo de pelo importam."
+    },
+    {
+      "title": "Garantia e importação",
+      "text": "Anúncios de marketplace podem vir de importadores sem garantia oficial nacional. Seller n_i indica que a fonte dinâmica não permitiu confirmar o vendedor; confira CNPJ e nota fiscal."
+    },
+    {
+      "title": "Eufy",
+      "text": "O eufy S1 Pro foi descontinuado pelo site dos EUA em 2026 e o sucessor S2 Pro não teve comercialização brasileira atual confirmada na pesquisa. A marca foi, portanto, deixada fora desta edição."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Atualização de fontes do portal
+
+Este diretório ainda não executa coletas automáticas. Ele preserva o mapa necessário para
+que um agente atualize o portal futuramente por prompt ou, depois, por um botão no portal
+administrativo.
+
+## Arquivos
+
+- `fontes-atualizacao.json`: manifesto versionado com 166 produtos, ofertas, URLs, datas,
+  finalidade da coleta e estratégia planejada.
+- `sincronizar-dados.mjs`: sincroniza cada `dados.json` com o JSON embutido da página,
+  preservando o funcionamento offline.
+
+## Fluxo atual por prompt
+
+1. Informar a categoria ou os modelos desejados.
+2. Ler o manifesto e restringir a coleta às fontes habilitadas ou indicadas.
+3. Validar página, login/captcha e região Brasil.
+4. Coletar apenas ficha, preço e disponibilidade visíveis.
+5. Classificar `sellerType` e `condition`; usar `n_i` quando não houver confirmação.
+6. Atualizar `dados.json` e o JSON embutido em `index.html`.
+7. Executar `node admin/sincronizar-dados.mjs`.
+8. Validar dados, JavaScript, filtros, modal e layout móvel antes de publicar.
+
+## Preparação para o portal admin
+
+As fontes usam `enabled: false` e `strategy: manual-browser-then-parser` deliberadamente.
+O botão futuro deverá chamar um worker de atualização, nunca expor credenciais no front-end.
+Fontes bloqueadas ou que exijam login devem pausar e solicitar ação humana.
+
+## Garantias
+
+- nenhum dado é inventado;
+- ausência vira `n/i`;
+- ofertas novas, usadas e recondicionadas permanecem separadas;
+- toda atualização precisa de URL e data;
+- vendedor empresa/pessoa física deve ser confirmado, não deduzido apenas pelo marketplace.

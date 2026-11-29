@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "title": "Aspiradores verticais premium",
+    "asOf": "2026-11-29",
+    "currency": "BRL",
+    "scope": "Aspiradores verticais e lava-e-seca premium/flagship com oferta ou página comercial brasileira observada em 29/11/2026. Variações de nomes e voltagens foram mantidas separadas quando a fonte não comprovou equivalência.",
+    "method": "Especificações usam páginas oficiais de fabricante. Presença no Brasil usa lojas brasileiras ou busca explícita de varejo. Preço, condição e tipo de vendedor ficam n/i quando a página é dinâmica ou a identificação não pôde ser confirmada; nenhum valor é inferido.",
+    "note": "Pa mede sucção declarada; AW e W são métricas diferentes e não devem ser convertidas entre si. Autonomia, temperatura e peso são valores de laboratório/fabricante. Preços dependem de CEP, cupom, cor, voltagem e vendedor."
+  },
+  "products": [
+    {
+      "id": "roborock-f25-ace",
+      "brand": "Roborock",
+      "model": "F25 Ace",
+      "sku": "n/i",
+      "flagship": true,
+      "suctionValue": 25000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": true,
+      "steam": false,
+      "drying": true,
+      "runtimeMin": null,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Flagship", "Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "Versão Ace da família F25, com sucção de 25.000 Pa e base para autolimpeza.",
+      "caveat": "Página brasileira específica, SKU, voltagem, autonomia e peso n/i na consulta. Não presumir que 25.000 Pa se aplique a outra variante F25.",
+      "pros": ["25.000 Pa declarados", "Lava e seca com autolimpeza", "Acionamento sem fio e formato de piso plano"],
+      "cons": ["Oferta, preço, voltagem e garantia local n/i", "Peso e autonomia n/i", "Sem vapor confirmado"],
+      "sourceUrls": [
+        "https://global.roborock.com/",
+        "https://lista.mercadolivre.com.br/roborock-f25-ace"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/roborock-f25-ace",
+          "note": "Busca brasileira consultada; anúncio específico, preço, condição e vendedor n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/roborock-f25-ace",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "roborock-f25-alt",
+      "brand": "Roborock",
+      "model": "F25 ALT",
+      "sku": "n/i",
+      "flagship": true,
+      "suctionValue": null,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": null,
+      "steam": null,
+      "drying": null,
+      "runtimeMin": null,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Flagship", "Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "Variação ALT da F25; ficha mantida separada por falta de prova de equivalência.",
+      "caveat": "Especificações oficiais e anúncio brasileiro identificáveis não foram obtidos na consulta; a linha não foi normalizada como F25 Ace.",
+      "pros": ["Variação premium da família F25", "Lavagem de piso e autolimpeza de rolo"],
+      "cons": ["Sucção, autonomia e peso n/i", "Preço e garantia local n/i", "Equivalência com outras F25 n/i"],
+      "sourceUrls": [
+        "https://global.roborock.com/",
+        "https://lista.mercadolivre.com.br/roborock-f25-alt"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/roborock-f25-alt",
+          "note": "Busca brasileira consultada; produto, preço, condição e vendedor n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/roborock-f25-alt",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "roborock-f25",
+      "brand": "Roborock",
+      "model": "F25",
+      "sku": "n/i",
+      "flagship": false,
+      "suctionValue": 20000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": null,
+      "steam": false,
+      "drying": null,
+      "runtimeMin": null,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "F25 base com 20.000 Pa e limpeza úmida/seca.",
+      "caveat": "A Roborock usa denominações regionais; confirmar se F25, F25 RT ou F25 ALT são o mesmo SKU antes da compra.",
+      "pros": ["20.000 Pa declarados", "Rolo para sujeira seca e líquida", "Base de autolimpeza"],
+      "cons": ["Autonomia e peso n/i", "Preço brasileiro e voltagem n/i", "Sem vapor"],
+      "sourceUrls": [
+        "https://global.roborock.com/",
+        "https://lista.mercadolivre.com.br/roborock-f25"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/roborock-f25",
+          "note": "Busca brasileira consultada; anúncio específico, preço, condição e vendedor n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/roborock-f25",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "dreame-h15-pro-heat",
+      "brand": "Dreame",
+      "model": "H15 Pro Heat",
+      "sku": "n/i",
+      "flagship": true,
+      "suctionValue": 22000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": true,
+      "steam": false,
+      "drying": true,
+      "runtimeMin": 72,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Flagship", "Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": 4492.66,
+      "highlight": "Variante com água quente, 22.000 Pa e autolimpeza térmica.",
+      "caveat": "Preço foi observado em página de resultado/marketplace; conferir voltagem 127 V, vendedor, garantia e preço final no carrinho. Não confundir H15 Pro Heat com H15 Pro.",
+      "pros": ["22.000 Pa declarados", "Água quente e secagem na base", "Até 72 min declarados no modo econômico"],
+      "cons": ["Produto importado/marketplace pode variar em garantia", "Voltagem deve ser conferida", "Peso n/i"],
+      "sourceUrls": [
+        "https://global.dreametech.com/",
+        "https://lista.mercadolivre.com.br/dreame-h15-pro-heat"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": 4492.66,
+          "available": true,
+          "url": "https://lista.mercadolivre.com.br/dreame-h15-pro-heat",
+          "note": "Preço observado em listagem agregada; oferta, frete, vendedor e condição precisam ser revalidados.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h15-pro-heat",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "dreame-h15-pro",
+      "brand": "Dreame",
+      "model": "H15 Pro",
+      "sku": "n/i",
+      "flagship": true,
+      "suctionValue": 21000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": false,
+      "steam": false,
+      "drying": true,
+      "runtimeMin": 60,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Flagship", "Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "H15 Pro sem água quente, com braço para bordas e secagem da escova.",
+      "caveat": "Preços de lojas brasileiras são dinâmicos; valor, voltagem, condição e vendedor ficaram n/i.",
+      "pros": ["21.000 Pa declarados", "Detecção de sujeira e cobertura de bordas", "Autolimpeza e secagem na base"],
+      "cons": ["Sem água quente na variante padrão", "Oferta local variável", "Peso n/i"],
+      "sourceUrls": [
+        "https://global.dreametech.com/",
+        "https://www.amazon.com.br/s?k=Dreame+H15+Pro"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://www.amazon.com.br/s?k=Dreame+H15+Pro",
+          "note": "Busca brasileira consultada; anúncio exato, vendedor, preço e condição n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://www.amazon.com.br/s?k=Dreame+H15+Pro",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "dreame-h14-pro",
+      "brand": "Dreame",
+      "model": "H14 Pro",
+      "sku": "n/i",
+      "flagship": false,
+      "suctionValue": 18000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": true,
+      "steam": false,
+      "drying": true,
+      "runtimeMin": 40,
+      "weightKg": 5.7,
+      "autocleanBase": true,
+      "tags": ["Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "Dobra a 180° e usa autolimpeza a 60 °C.",
+      "caveat": "Especificações variam entre H14 e H14 Pro; confirmar o sufixo e a voltagem no anúncio.",
+      "pros": ["Alcance plano de 180°", "Lavagem da escova a 60 °C", "18.000 Pa declarados"],
+      "cons": ["Preço brasileiro n/i", "40 min abaixo dos flagships H15", "5,7 kg"],
+      "sourceUrls": [
+        "https://global.dreametech.com/",
+        "https://lista.mercadolivre.com.br/dreame-h14-pro"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/dreame-h14-pro",
+          "note": "Busca brasileira consultada; anúncio exato, vendedor e condição n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h14-pro",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "dreame-h13-pro",
+      "brand": "Dreame",
+      "model": "H13 Pro",
+      "sku": "n/i",
+      "flagship": false,
+      "suctionValue": 18000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": true,
+      "steam": false,
+      "drying": true,
+      "runtimeMin": 40,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "Variante H13 Pro com limpeza plano e base de autolimpeza.",
+      "caveat": "A nomenclatura regional pode alternar H13 Pro/H12 Pro Ultra; oferta brasileira exata, peso e temperatura n/i.",
+      "pros": ["18.000 Pa declarados", "Alcance sob móveis", "Base lava e seca"],
+      "cons": ["Oferta brasileira exata n/i", "40 min", "Equivalência regional precisa ser conferida"],
+      "sourceUrls": [
+        "https://global.dreametech.com/",
+        "https://lista.mercadolivre.com.br/dreame-h13-pro"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/dreame-h13-pro",
+          "note": "Busca brasileira consultada; anúncio, preço, condição e vendedor n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h13-pro",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "dreame-h12-pro",
+      "brand": "Dreame",
+      "model": "H12 Pro",
+      "sku": "n/i",
+      "flagship": false,
+      "suctionValue": 16000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": true,
+      "hotWater": true,
+      "steam": false,
+      "drying": true,
+      "runtimeMin": 35,
+      "weightKg": 4.9,
+      "autocleanBase": true,
+      "tags": ["Aspira", "Passa pano", "Aspira+Mop", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "H12 Pro combina 16.000 Pa com secagem por ar quente.",
+      "caveat": "Preço, vendedor, condição e voltagem brasileira n/i; confirmar se o anúncio não é H12 Dual ou H12S.",
+      "pros": ["16.000 Pa declarados", "Detecção automática da sujeira", "Base lava e seca o rolo"],
+      "cons": ["35 min", "Sem vapor", "Preço e garantia local n/i"],
+      "sourceUrls": [
+        "https://global.dreametech.com/",
+        "https://lista.mercadolivre.com.br/dreame-h12-pro"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/dreame-h12-pro",
+          "note": "Busca brasileira consultada; anúncio exato, preço, condição e vendedor n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/dreame-h12-pro",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-truclean-w20",
+      "brand": "Xiaomi",
+      "model": "Truclean W20 Wet Dry Vacuum",
+      "sku": "n/i",
+      "flagship": true,
+      "suctionValue": 15000,
+      "suctionUnit": "Pa",
+      "mop": true,
+      "twoInOne": false,
+      "threeInOne": true,
+      "selfClean": true,
+      "hotWater": false,
+      "steam": false,
+      "drying": true,
+      "runtimeMin": 30,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Flagship", "Aspira", "Passa pano", "Aspira+Mop", "Base", "3-em-1"],
+      "bestPrice": null,
+      "highlight": "15.000 Pa, rolo de 500 rpm e autolimpeza em fluxo de água.",
+      "caveat": "Página oficial global confirma especificações; preço, SKU homologado, garantia e oferta brasileira n/i.",
+      "pros": ["15.000 Pa declarados", "Rolo a 500 rpm", "Tanques de 780 ml e 550 ml"],
+      "cons": ["Apenas 30 min declarados", "Peso e voltagem n/i", "Sem água quente ou vapor"],
+      "sourceUrls": [
+        "https://www.mi.com/global/product/xiaomi-truclean-w20-wet-dry-vacuum/",
+        "https://lista.mercadolivre.com.br/xiaomi-truclean-w20"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/xiaomi-truclean-w20",
+          "note": "Busca brasileira consultada; anúncio, preço, condição e vendedor n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/xiaomi-truclean-w20",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-vacuum-g20-max",
+      "brand": "Xiaomi",
+      "model": "Vacuum Cleaner G20 Max",
+      "sku": "n/i",
+      "flagship": true,
+      "suctionValue": 180,
+      "suctionUnit": "AW",
+      "mop": false,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": false,
+      "hotWater": false,
+      "steam": false,
+      "drying": false,
+      "runtimeMin": 60,
+      "weightKg": 2.1,
+      "autocleanBase": false,
+      "tags": ["Flagship", "Aspira", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "Top vertical de 180 AW, 60 min e filtragem multiciclônica.",
+      "caveat": "Não lava piso. Oferta brasileira, voltagem e garantia n/i; AW não equivale a Pa ou W.",
+      "pros": ["180 AW declarados", "Até 60 min", "Leve e portátil"],
+      "cons": ["Não passa pano", "Preço brasileiro n/i", "Sem base de autolimpeza"],
+      "sourceUrls": [
+        "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20-max/",
+        "https://www.mibrasil.com.br/"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre Brasil (busca)",
+          "price": null,
+          "available": false,
+          "url": "https://lista.mercadolivre.com.br/xiaomi-g20-max",
+          "note": "Busca brasileira consultada; anúncio, preço, condição e vendedor n/i.",
+          "sellerType": "n_i",
+          "condition": "n_i",
+          "sourceUrl": "https://lista.mercadolivre.com.br/xiaomi-g20-max",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "wap-floor-cleaner-mob",
+      "brand": "WAP",
+      "model": "Floor Cleaner Mob",
+      "sku": "3 em 1",
+      "flagship": true,
+      "suctionValue": null,
+      "suctionUnit": "W",
+      "mop": true,
+      "twoInOne": false,
+      "threeInOne": true,
+      "selfClean": true,
+      "hotWater": false,
+      "steam": false,
+      "drying": null,
+      "runtimeMin": 45,
+      "weightKg": null,
+      "autocleanBase": true,
+      "tags": ["Flagship", "Aspira", "Passa pano", "Aspira+Mop", "Base", "3-em-1"],
+      "bestPrice": null,
+      "highlight": "Aspirador vertical 3 em 1 da WAP para piso seco e molhado.",
+      "caveat": "Potência nominal, peso e preço n/i. A autonomia de 45 min e os recursos de base devem ser conferidos no lote/SKU vendido.",
+      "pros": ["Aspirar, lavar e autolimpar em um aparelho", "Assistência e loja brasileira", "45 min declarados"],
+      "cons": ["Sucção e peso n/i", "Preço n/i na consulta", "Sem água quente ou vapor confirmado"],
+      "sourceUrls": [
+        "https://loja.wap.ind.br/",
+        "https://lista.mercadolivre.com.br/wap-floor-cleaner-mob"
+      ],
+      "stores": [
+        {
+          "name": "WAP Loja (catálogo)",
+          "price": null,
+          "available": true,
+          "url": "https://loja.wap.ind.br/",
+          "note": "Catálogo oficial da marca consultado; SKU específico e preço n/i.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "sourceUrl": "https://loja.wap.ind.br/",
+          "accessed": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "samsung-bespoke-jet-ai",
+      "brand": "Samsung",
+      "model": "Bespoke Jet AI",
+      "sku": "VS28C9794QK/AZ",
+      "flagship": true,
+      "suctionValue": 280,
+      "suctionUnit": "W",
+      "mop": false,
+      "twoInOne": true,
+      "threeInOne": false,
+      "selfClean": false,
+      "hotWater": false,
+      "steam": false,
+      "drying": false,
+      "runtimeMin": 100,
+      "weightKg": 2.76,
+      "autocleanBase": true,
+      "tags": ["Flagship", "Aspira", "Base", "2-em-1"],
+      "bestPrice": null,
+      "highlight": "Flagship sem fio de 280 W, IA de modo e estação Clean Station.",
+      "caveat": "O SKU brasileiro pode mudar entre 127 V e 220 V. Modo de limpeza não equivale a passagem de pano. Preço local n/i na consulta.",
+      "pros": ["280 W declarados", "Até 100 min com duas baterias", "Clean Station para esvaziamento"],
+      "cons": ["Não aspira+passa pano", "Preço brasileiro n/i", "Clean Station ocupa espaço"],
+      "sourceUrls": [
+        "https://www.samsung.com/br/home-appliances/bespoke-home/",
+        "https://lista.mercadolivre.com.br/samsung-bespoke-jet-ai"
+      ],
+      "stores": [
+        {
+          "name": "Samsung Brasil (catálogo)",
+          "price": null,
+          "available": true,
+          "url": "https://www.samsung.com/br/home-appliances/bespoke-home/",
+          "note": "Página oficial Bespoke consultada; oferta específica, preço e SKU n/i.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "sourceUrl": "https://www.samsung.com/br/home-appliances/bespoke-home/",
+          "accessed": "2026-11-29"
+        }
+      ]
+    }
+  ]
+}
