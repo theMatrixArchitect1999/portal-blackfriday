@@ -5,7 +5,10 @@
     "currency": "BRL",
     "scope": "Modelos de 32 polegadas (inclui painéis ativos de 31,5 polegadas comercializados como 32) e resoluções 1920×1080 ou 3840×2160 oferecidos no Brasil.",
     "note": "Preços são instantâneos, pesquisados em 29/11/2026. Os valores publicados não incluem necessariamente frete, CEP, cupom, comissão de pagamento ou variações de fornecedor. Produtos indisponíveis ou com preço n/i não são ofertas ativas.",
-    "method": "Somente valores publicados em lojas brasileiras ou páginas oficiais brasileiras foram registrados. Um dado ausente foi marcado como n/i. sellerType e condition são informados apenas quando a fonte ou o vendedor permite confirmá-los; caso contrário são n_i."
+    "method": "Somente valores publicados em lojas brasileiras ou páginas oficiais brasileiras foram registrados. Um dado ausente foi marcado como n/i. sellerType e condition são informados apenas quando a fonte ou o vendedor permite confirmá-los; caso contrário são n_i.",
+    "updatedAt": "2026-11-29T11:41:00-03:00",
+    "timeZone": "America/Sao_Paulo",
+    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)"
   },
   "sources": [
     {

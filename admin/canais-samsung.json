@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29T11:41:00-03:00",
+  "timeZone": "America/Sao_Paulo",
+  "brand": "Samsung",
+  "channels": [
+    {
+      "id": "samsung-shop",
+      "label": "Samsung Shop",
+      "tag": "Samsung Shop",
+      "url": "https://shop.samsung.com/br",
+      "offersUrl": "https://shop.samsung.com/br/blackfriday",
+      "access": "public",
+      "sellerType": "empresa",
+      "condition": "novo",
+      "enabled": true,
+      "strategy": "browser-product-pages",
+      "notes": "Loja direta Samsung; preços, parcelas e cupons devem ser confirmados na página do SKU."
+    },
+    {
+      "id": "samsung-vip",
+      "label": "Samsung VIP",
+      "tag": "Samsung VIP",
+      "url": null,
+      "offersUrl": null,
+      "access": "login-required",
+      "sellerType": "empresa",
+      "condition": "novo",
+      "enabled": false,
+      "strategy": "manual-login-then-browser",
+      "notes": "A home pública informa benefícios (pontos Rewards, cupom mensal de 5%, Samsung Care+ e frete), mas não expõe catálogo/preço VIP. O OAuth autenticou em uma sessão separada, porém a página compartilhada voltou ao estado público após loop/refresh. Login feito não estabilizou a sessão para crawler nesta execução; manter ofertas VIP como n/i até sessão persistente."
+    }
+  ],
+  "rules": {
+    "separateChannels": true,
+    "neverShareCredentials": true,
+    "pauseOnLogin": true,
+    "validateSku": true,
+    "capturePrice": true,
+    "captureCoupon": true,
+    "captureEligibility": true,
+    "captureSeller": true,
+    "captureCondition": true,
+    "recordLoginDifference": true
+  },
+  "observations": [
+    {
+      "observedAt": "2026-11-29T11:52:00-03:00",
+      "context": "Samsung Shop",
+      "withoutLogin": {
+        "catalog": "available",
+        "publicOffers": "available",
+        "prices": "available-on-product-page",
+        "cartCoupons": "requires-cart-and-cep",
+        "personalizedBenefits": "limited"
+      }
+    },
+    {
+      "observedAt": "2026-11-29T11:52:00-03:00",
+      "context": "Samsung VIP",
+      "withoutLogin": {
+        "benefitDescriptions": "available",
+        "catalog": "not-available",
+        "products": "not-available",
+        "prices": "not-available",
+        "coupons": "not-available"
+      },
+      "withLoginAttempt": {
+        "result": "unstable",
+        "oauth": "success-reported-by-user",
+        "crawlerSession": "expired-or-not-propagated",
+        "prices": "not-available",
+        "nextAction": "Use persistent headed browser; wait for successful post-login page and validate account state before catalog crawl."
+      }
+    }
+  ]
+}

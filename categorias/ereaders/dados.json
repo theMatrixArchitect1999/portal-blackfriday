@@ -1,6 +1,865 @@
 {
-  "categoria": "ereaders",
-  "titulo": "Comparativo de leitores digitais",
-  "status": "em_breve",
-  "itens": []
+  "meta": {
+    "title": "eReaders premium e relevantes para o Brasil",
+    "asOf": "2026-11-29",
+    "currency": "BRL",
+    "scope": "Kindle, Kobo, PocketBook e dispositivos de leitura/escrita premium. Brasil prevalece; modelos globais entram apenas quando justificam importação ou comparação técnica.",
+    "note": "Preços são instantâneos e, quando não puderam ser confirmados sem selecionar oferta, foram marcados n/i. Valores em USD não incluem impostos, frete, câmbio ou desembaraço no Brasil. Confirme variante, CEP, vendedor, garantia e condição no carrinho.",
+    "method": "Prioridade a páginas oficiais e storefronts/lojas brasileiras. Dado ausente não foi estimado. Mercado global é identificado por produto/loja e nunca tratado como custo nacional.",
+    "updatedAt": "2026-11-29T11:41:44.967-03:00"
+  },
+  "sources": [
+    {
+      "name": "Amazon Brasil — Kindle e storefronts",
+      "url": "https://www.amazon.com.br/kindle/s?k=kindle",
+      "accessed": "2026-11-29",
+      "role": "evidência de comercialização brasileira; preços/vendedores variam por oferta"
+    },
+    {
+      "name": "Rakuten Kobo — lineup EUA",
+      "url": "https://ereader.kobo.com/en-us/collections/ereaders",
+      "accessed": "2026-11-29",
+      "role": "ficha, lineup e recursos oficiais dos e-readers Kobo"
+    },
+    {
+      "name": "Amazon Brasil — loja Kobo",
+      "url": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC",
+      "accessed": "2026-11-29",
+      "role": "evidência da oferta Kobo no Brasil"
+    },
+    {
+      "name": "PocketBook — catálogo",
+      "url": "https://pocketbook.ch/en-ch/catalog/e-readers",
+      "accessed": "2026-11-29",
+      "role": "linha oficial e tecnologias"
+    },
+    {
+      "name": "reMarkable Paper Pro",
+      "url": "https://remarkable.com/products/remarkable-paper/pro",
+      "accessed": "2026-11-29",
+      "role": "preço inicial oficial, recursos e proposta do produto"
+    },
+    {
+      "name": "Boox Shop — Note Air4 C",
+      "url": "https://shop.boox.com/products/noteair4c",
+      "accessed": "2026-11-29",
+      "role": "produto global e base de oferta importável"
+    },
+    {
+      "name": "Huawei — MatePad Paper",
+      "url": "https://consumer.huawei.com/en/tablets/matepad-paper/",
+      "accessed": "2026-11-29",
+      "role": "página oficial global usada como referência; sem oferta atual confirmada"
+    }
+  ],
+  "products": [
+    {
+      "id": "kindle-2024",
+      "brand": "Amazon",
+      "model": "Kindle (16 GB, 2024)",
+      "screenSize": 6,
+      "technology": "E Ink Carta 1300 monocromático",
+      "color": false,
+      "light": "Branco ajustável",
+      "resolution": "1072×1448",
+      "ppi": 300,
+      "formats": "KFX, AZW3, AZW, TXT, PDF, MOBI, PRC; EPUB via Envio para Kindle",
+      "waterproof": "Não",
+      "audio": "Bluetooth para Audible",
+      "stylus": "Não",
+      "weight": 158,
+      "battery": "Até 6 semanas",
+      "storage": 16,
+      "ecosystem": "Kindle / Amazon",
+      "flagship": false,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Amazon Brasil expõe a linha Kindle; preço depende da oferta ativa e CEP.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "entrada",
+        "compacto",
+        "kindle",
+        "monocromático"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/kindle/s?k=kindle",
+          "note": "Página da categoria consultada; preço e vendedor variam por oferta.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/kindle/s?k=kindle"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.amazon.com.br/kindle/s?k=kindle",
+        "https://www.amazon.com.br/dp/B0CNVCRZJ7"
+      ],
+      "confidence": "média",
+      "highlight": "Entrada da Amazon com 300 ppi",
+      "caveat": "O preço e a disponibilidade da variante exata não estavam legíveis na página de busca; especificações são as publicadas pela Amazon para a geração 2024.",
+      "pros": [
+        "Tela compacta de 300 ppi e 158 g",
+        "Integração simples com Kindle, Audible e Envio para Kindle"
+      ],
+      "cons": [
+        "Sem resistência à água e sem caneta",
+        "Ecossistema fechado para compras; EPUB requer conversão/envio"
+      ]
+    },
+    {
+      "id": "kindle-paperwhite-2024",
+      "brand": "Amazon",
+      "model": "Kindle Paperwhite (16 GB, 2024)",
+      "screenSize": 7,
+      "technology": "E Ink Carta 1300 monocromático",
+      "color": false,
+      "light": "Branco e âmbar ajustável",
+      "resolution": "1264×1680",
+      "ppi": 300,
+      "formats": "KFX, AZW3, AZW, TXT, PDF, MOBI, PRC; EPUB via Envio para Kindle",
+      "waterproof": "IPX8",
+      "audio": "Bluetooth para Audible",
+      "stylus": "Não",
+      "weight": 211,
+      "battery": "Até 12 semanas",
+      "storage": 16,
+      "ecosystem": "Kindle / Amazon",
+      "flagship": false,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Preço atual não confirmado sem abrir anúncio da Amazon Brasil.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "água",
+        "leitura",
+        "kindle",
+        "luz quente"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/kindle-paperwhite/s?k=kindle+paperwhite",
+          "note": "Linha listada na Amazon Brasil; preço da variante deve ser revisto no carrinho.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/kindle-paperwhite/s?k=kindle+paperwhite"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.amazon.com.br/kindle-paperwhite/s?k=kindle+paperwhite"
+      ],
+      "confidence": "média",
+      "highlight": "Equilíbrio de leitura: 7 polegadas, IPX8 e 12 semanas",
+      "caveat": "A Amazon Brasil confirma comercialização da linha, mas preços dinâmicos da variante não foram capturados.",
+      "pros": [
+        "Tela 7 polegadas de 300 ppi e luz quente",
+        "IPX8; autonomia declarada de até 12 semanas"
+      ],
+      "cons": [
+        "Sem armazenamento expansível nem caneta",
+        "Compra e sincronização centradas no ecossistema Kindle"
+      ]
+    },
+    {
+      "id": "kindle-paperwhite-signature-2024",
+      "brand": "Amazon",
+      "model": "Paperwhite Signature Edition (32 GB, 2024)",
+      "screenSize": 7,
+      "technology": "E Ink Carta 1300 monocromático",
+      "color": false,
+      "light": "Branco/âmbar com ajuste automático",
+      "resolution": "1264×1680",
+      "ppi": 300,
+      "formats": "KFX, AZW3, AZW, TXT, PDF, MOBI, PRC; EPUB via Envio para Kindle",
+      "waterproof": "IPX8",
+      "audio": "Bluetooth para Audible",
+      "stylus": "Não",
+      "weight": 214,
+      "battery": "Até 12 semanas",
+      "storage": 32,
+      "ecosystem": "Kindle / Amazon",
+      "flagship": true,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Preço atual não confirmado sem abrir anúncio da Amazon Brasil.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "premium",
+        "água",
+        "sem fio",
+        "kindle"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/kindle-paperwhite-signature/s?k=kindle+paperwhite+signature",
+          "note": "Variante premium localizada na linha Kindle; confirmar preço e vendedor.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/kindle-paperwhite-signature/s?k=kindle+paperwhite+signature"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.amazon.com.br/kindle-paperwhite-signature/s?k=kindle+paperwhite+signature"
+      ],
+      "confidence": "média",
+      "highlight": "Versão premium: 32 GB, luz automática e carga sem fio",
+      "caveat": "Preço e oferta podem variar; a ficha segue as especificações oficiais da família Signature Edition 2024.",
+      "pros": [
+        "32 GB, carga sem fio e luz automática",
+        "Tela de 300 ppi, IPX8 e até 12 semanas"
+      ],
+      "cons": [
+        "Prêmio alto por recursos que não ampliam a qualidade de texto",
+        "Sem caneta e com ecossistema Kindle fechado"
+      ]
+    },
+    {
+      "id": "kindle-colorsoft-signature",
+      "brand": "Amazon",
+      "model": "Kindle Colorsoft Signature Edition (32 GB)",
+      "screenSize": 7,
+      "technology": "E Ink Colorsoft (Kaleido)",
+      "color": true,
+      "light": "Branco/âmbar com ajuste automático",
+      "resolution": "1264×1680 (PB)",
+      "ppi": 300,
+      "formats": "KFX, AZW3, AZW, TXT, PDF, MOBI, PRC; EPUB via Envio para Kindle",
+      "waterproof": "IPX8",
+      "audio": "Bluetooth para Audible",
+      "stylus": "Não",
+      "weight": 219,
+      "battery": "Até 8 semanas",
+      "storage": 32,
+      "ecosystem": "Kindle / Amazon",
+      "flagship": true,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Preço atual não confirmado na Amazon Brasil; revisar oferta selecionada.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "cor",
+        "premium",
+        "kindle",
+        "sem fio"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/s?k=kindle+colorsoft",
+          "note": "Linha Colorsoft pesquisada na Amazon Brasil; confirmar variante, vendedor e total no carrinho.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/s?k=kindle+colorsoft"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.amazon.com.br/s?k=kindle+colorsoft"
+      ],
+      "confidence": "média",
+      "highlight": "Primeiro Kindle colorido da comparação",
+      "caveat": "Densidade colorida é menor que a monocromática; preço brasileiro atual não foi confirmado.",
+      "pros": [
+        "Cor em tela E Ink, 32 GB e carga sem fio",
+        "IPX8, luz automática e integração Kindle"
+      ],
+      "cons": [
+        "Cor E Ink sacrifica densidade e vivacidade",
+        "Ecossistema fechado; ainda sem escrita à mão"
+      ]
+    },
+    {
+      "id": "kindle-scribe-2024",
+      "brand": "Amazon",
+      "model": "Kindle Scribe (2024)",
+      "screenSize": 10.2,
+      "technology": "E Ink Carta 1200 monocromático",
+      "color": false,
+      "light": "Branco/âmbar ajustável",
+      "resolution": "1860×2480",
+      "ppi": 300,
+      "formats": "KFX, AZW3, AZW, TXT, PDF, MOBI, PRC; EPUB via Envio para Kindle",
+      "waterproof": "Não",
+      "audio": "Bluetooth para Audible",
+      "stylus": "Premium Pen incluída",
+      "weight": 433,
+      "battery": "Até 12 semanas (leitura)",
+      "storage": 32,
+      "ecosystem": "Kindle / Amazon",
+      "flagship": true,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Preço dinâmico na Amazon Brasil não foi confirmado.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "caneta",
+        "anotações",
+        "premium",
+        "10 polegadas"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/s?k=kindle+scribe",
+          "note": "A linha Scribe aparece na busca brasileira; preço varia por capacidade e caneta.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/s?k=kindle+scribe"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.amazon.com.br/s?k=kindle+scribe"
+      ],
+      "confidence": "média",
+      "highlight": "Leitura e escrita em 10,2 polegadas",
+      "caveat": "O Scribe prioriza PDFs/notas e leitura grande; ferramentas de escrita dependem de atualizações e do ecossistema Amazon.",
+      "pros": [
+        "Tela 10,2 pol. de 300 ppi e caneta premium",
+        "Capacidade e bateria voltadas a documentos extensos"
+      ],
+      "cons": [
+        "Grande, sem IPX8 e não substitui leitor compacto",
+        "Compra e anotações mais limitadas fora do ecossistema Kindle"
+      ]
+    },
+    {
+      "id": "kobo-clara-bw",
+      "brand": "Kobo",
+      "model": "Clara BW",
+      "screenSize": 6,
+      "technology": "E Ink Carta 1300 monocromático",
+      "color": false,
+      "light": "ComfortLight PRO ajustável",
+      "resolution": "1448×1072",
+      "ppi": 300,
+      "formats": "EPUB, EPUB3, PDF, MOBI, TXT, HTML, CBR, CBZ, JPEG, PNG, TIFF, BMP, GIF",
+      "waterproof": "IPX8",
+      "audio": "Bluetooth para audiobooks Kobo",
+      "stylus": "Não",
+      "weight": 174,
+      "battery": "Até semanas (uso variável)",
+      "storage": 16,
+      "ecosystem": "Kobo / EPUB aberto",
+      "flagship": false,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Oferta brasileira varia por marketplace; preço oficial atual não capturado.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "epub",
+        "água",
+        "compacto",
+        "kobo"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil — loja Kobo",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC",
+          "note": "Loja Kobo na Amazon Brasil lista Clara BW, Colour, Libra e Elipsa; preço não estável.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC"
+        }
+      ],
+      "sourceUrls": [
+        "https://ereader.kobo.com/en-us/products/kobo-clara-bw",
+        "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC"
+      ],
+      "confidence": "média",
+      "highlight": "Leitura EPUB compacta, 300 ppi e IPX8",
+      "caveat": "A Kobo publica preço no mercado americano; para o Brasil, o comparativo mantêm preço n/i até a variante aparecer com total claro.",
+      "pros": [
+        "EPUB nativo, biblioteca/DRM Kobo e IPX8",
+        "6 polegadas, 300 ppi e luz quente"
+      ],
+      "cons": [
+        "Sem caneta e com tela pequena para PDFs",
+        "Áudio depende de audiobooks Kobo por Bluetooth"
+      ]
+    },
+    {
+      "id": "kobo-clara-colour",
+      "brand": "Kobo",
+      "model": "Clara Colour",
+      "screenSize": 6,
+      "technology": "E Ink Kaleido 3 colorida",
+      "color": true,
+      "light": "ComfortLight PRO ajustável",
+      "resolution": "1448×1072 PB / 724×536 cor",
+      "ppi": 300,
+      "formats": "EPUB, EPUB3, PDF, MOBI, TXT, HTML, CBR, CBZ, JPEG, PNG, TIFF, BMP, GIF",
+      "waterproof": "IPX8",
+      "audio": "Bluetooth para audiobooks Kobo",
+      "stylus": "Não",
+      "weight": 174,
+      "battery": "Até semanas (uso variável)",
+      "storage": 16,
+      "ecosystem": "Kobo / EPUB aberto",
+      "flagship": false,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Preço brasileiro dinâmico não confirmado.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "cor",
+        "epub",
+        "água",
+        "compacto"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil — loja Kobo",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC",
+          "note": "A loja oficial Kobo na Amazon Brasil lista o Clara Colour.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC"
+        }
+      ],
+      "sourceUrls": [
+        "https://ereader.kobo.com/en-us/products/kobo-clara-colour"
+      ],
+      "confidence": "média",
+      "highlight": "Cor em 6 polegadas sem abrir mão de IPX8",
+      "caveat": "A cor E Ink usa menor densidade efetiva; preço brasileiro não foi fixado.",
+      "pros": [
+        "Cor para capas, HQs e destaques; EPUB nativo",
+        "Formato compacto, IPX8 e ComfortLight PRO"
+      ],
+      "cons": [
+        "Cor E Ink menos definida que monocromático",
+        "16 GB e sem caneta"
+      ]
+    },
+    {
+      "id": "kobo-libra-colour",
+      "brand": "Kobo",
+      "model": "Libra Colour",
+      "screenSize": 7,
+      "technology": "E Ink Kaleido 3 colorida",
+      "color": true,
+      "light": "ComfortLight PRO ajustável",
+      "resolution": "1264×1680 PB / 632×840 cor",
+      "ppi": 300,
+      "formats": "EPUB, EPUB3, PDF, MOBI, TXT, HTML, CBR, CBZ, JPEG, PNG, TIFF, BMP, GIF",
+      "waterproof": "IPX8",
+      "audio": "Bluetooth para audiobooks Kobo",
+      "stylus": "Compatível com Kobo Stylus 2",
+      "weight": 199.5,
+      "battery": "Até semanas (uso variável)",
+      "storage": 32,
+      "ecosystem": "Kobo / EPUB aberto",
+      "flagship": true,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Preço brasileiro dinâmico não confirmado.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "cor",
+        "caneta",
+        "botões",
+        "água",
+        "premium"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil — loja Kobo",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC",
+          "note": "Loja Kobo Brasil lista Libra Colour; stylus pode ser vendido separadamente.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC"
+        }
+      ],
+      "sourceUrls": [
+        "https://ereader.kobo.com/en-us/products/kobo-libra-colour"
+      ],
+      "confidence": "média",
+      "highlight": "Cor, botões físicos, IPX8 e anotações opcionais",
+      "caveat": "A caneta Kobo Stylus 2 é opcional; o preço da oferta brasileira não foi capturado.",
+      "pros": [
+        "32 GB, botões físicos, EPUB e IPX8",
+        "Tela maior e suporte à Kobo Stylus 2"
+      ],
+      "cons": [
+        "Cor com menor densidade; caneta custa à parte",
+        "Bateria e preço variam muito conforme rede, luz e uso"
+      ]
+    },
+    {
+      "id": "kobo-elipsa-2e",
+      "brand": "Kobo",
+      "model": "Elipsa 2E",
+      "screenSize": 10.3,
+      "technology": "E Ink Carta 1200 monocromático",
+      "color": false,
+      "light": "ComfortLight PRO ajustável",
+      "resolution": "1404×1872",
+      "ppi": 227,
+      "formats": "EPUB, EPUB3, PDF, MOBI, TXT, HTML, CBR, CBZ, JPEG, PNG, TIFF, BMP, GIF",
+      "waterproof": "Não",
+      "audio": "Bluetooth para audiobooks Kobo",
+      "stylus": "Kobo Stylus 2 incluída",
+      "weight": 390,
+      "battery": "Até semanas (uso variável)",
+      "storage": 32,
+      "ecosystem": "Kobo / Dropbox / Google Drive",
+      "flagship": true,
+      "market": "Brasil",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Preço brasileiro dinâmico não confirmado.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "caneta",
+        "pdf",
+        "documentos",
+        "grande"
+      ],
+      "stores": [
+        {
+          "name": "Amazon Brasil — loja Kobo",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil",
+          "url": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC",
+          "note": "Elipsa 2E está na loja Kobo brasileira; confirmar a inclusão da Stylus 2 na unidade escolhida.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://www.amazon.com.br/stores/Kobo/page/2D685A06-DEE7-4E48-97BF-A0C6748541DC"
+        }
+      ],
+      "sourceUrls": [
+        "https://ereader.kobo.com/en-us/products/kobo-elipsa-2e"
+      ],
+      "confidence": "média",
+      "highlight": "PDFs, anotações e 10,3 pol. com caneta",
+      "caveat": "Não oferece IPX8; peso e tamanho o afastam do leitor de bolso.",
+      "pros": [
+        "Tela 10,3 pol., 32 GB e Stylus 2",
+        "EPUB nativo e integrações Google Drive/Dropbox"
+      ],
+      "cons": [
+        "227 ppi e 390 g",
+        "Sem resistência à água e sem experiência de apps"
+      ]
+    },
+    {
+      "id": "pocketbook-verse-pro",
+      "brand": "PocketBook",
+      "model": "Verse Pro",
+      "screenSize": 6,
+      "technology": "E Ink Carta 1200 monocromático",
+      "color": false,
+      "light": "SMARTlight branco/âmbar",
+      "resolution": "1448×1072",
+      "ppi": 300,
+      "formats": "PDF, EPUB, CBR, CBZ, FB2, MOBI, DOC/DOCX, RTF, TXT, HTML, JPEG, PNG, TIFF, BMP",
+      "waterproof": "IPX8",
+      "audio": "Alto-falante e Bluetooth; TTS conforme licença/arquivo",
+      "stylus": "Não",
+      "weight": 186,
+      "battery": "Até semanas; célula de 1.900 mAh",
+      "storage": 16,
+      "ecosystem": "PocketBook Cloud / Adobe DRM",
+      "flagship": false,
+      "market": "Brasil (importação)",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "BRL",
+      "priceBasis": "Ofertas de importadores brasileiros variam; preço não confirmado.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "formatos",
+        "água",
+        "amazonbr",
+        "tts"
+      ],
+      "stores": [
+        {
+          "name": "Mercado Livre (busca)",
+          "price": null,
+          "currency": "BRL",
+          "available": true,
+          "market": "Brasil (importação)",
+          "url": "https://lista.mercadolivre.com.br/pocketbook-verse-pro",
+          "note": "Resultados podem ser de vendedores diferentes; conferir nota fiscal, garantia e variante.",
+          "sellerType": "n_i",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://lista.mercadolivre.com.br/pocketbook-verse-pro"
+        }
+      ],
+      "sourceUrls": [
+        "https://pocketbook.ch/en-ch/catalog/e-readers",
+        "https://lista.mercadolivre.com.br/pocketbook-verse-pro"
+      ],
+      "confidence": "média",
+      "highlight": "Máxima amplitude de formatos e IPX8",
+      "caveat": "Oferta brasileira depende de importador; o comparativo não trata disponibilidade da página de busca como garantia de estoque.",
+      "pros": [
+        "EPUB, PDF, DOC/DOCX, CBR/CBZ e Adobe DRM",
+        "IPX8, TTS/áudio e 300 ppi"
+      ],
+      "cons": [
+        "Garantia/importação dependem do vendedor",
+        "Sem caneta"
+      ]
+    },
+    {
+      "id": "onyx-boox-note-air4-c",
+      "brand": "Onyx Boox",
+      "model": "Note Air4 C",
+      "screenSize": 10.3,
+      "technology": "E Ink Kaleido 3 colorida",
+      "color": true,
+      "light": "Frente dupla (branca/âmbar)",
+      "resolution": "2480×1860 PB / 1240×930 cor",
+      "ppi": 300,
+      "formats": "EPUB, PDF, MOBI, TXT, DOCX, CBR/CBZ e apps Android compatíveis",
+      "waterproof": "Não",
+      "audio": "Alto-falantes/Bluetooth via Android",
+      "stylus": "Pen Plus incluída ou em bundle conforme loja",
+      "weight": 420,
+      "battery": "3.700 mAh",
+      "storage": 64,
+      "ecosystem": "Android / Boox / apps de terceiros",
+      "flagship": true,
+      "market": "Global / importação",
+      "available": true,
+      "bestPrice": null,
+      "bestCurrency": "USD",
+      "priceBasis": "Preço global dinâmico; o fabricante/lojista deve ser confirmado antes de comparar impostos.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "android",
+        "cor",
+        "caneta",
+        "pdf",
+        "premium"
+      ],
+      "stores": [
+        {
+          "name": "Boox Shop",
+          "price": null,
+          "currency": "USD",
+          "available": true,
+          "market": "Global / importação",
+          "url": "https://shop.boox.com/products/noteair4c",
+          "note": "Oferta global; consultar preço, frete, impostos e entrega no Brasil.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://shop.boox.com/products/noteair4c"
+        }
+      ],
+      "sourceUrls": [
+        "https://shop.boox.com/products/noteair4c",
+        "https://www.boox.com/note-air4-c/"
+      ],
+      "confidence": "média",
+      "highlight": "Android, cor, caneta e 64 GB em 10,3 pol.",
+      "caveat": "Entrega e garantia no Brasil são pontos críticos; preço global sem impostos não equivale ao custo final.",
+      "pros": [
+        "Android amplia apps, formatos e nuvem",
+        "Caneta, cor, 64 GB e grande tela"
+      ],
+      "cons": [
+        "Sem IPX8; complexidade de apps e atualizações",
+        "Importação pode adicionar impostos e suporte limitado"
+      ]
+    },
+    {
+      "id": "remarkable-paper-pro",
+      "brand": "reMarkable",
+      "model": "Paper Pro",
+      "screenSize": 11.8,
+      "technology": "Canvas Color (display de tinta colorida)",
+      "color": true,
+      "light": "Ajustável",
+      "resolution": "2160×1620",
+      "ppi": 229,
+      "formats": "PDF, EPUB; conversão de documentos via apps/serviços",
+      "waterproof": "Não",
+      "audio": "Não",
+      "stylus": "Marker incluída",
+      "weight": 525,
+      "battery": "Até 2 semanas",
+      "storage": 64,
+      "ecosystem": "reMarkable / apps e nuvem Connect",
+      "flagship": true,
+      "market": "Global / importação",
+      "available": true,
+      "bestPrice": 629,
+      "bestCurrency": "USD",
+      "priceBasis": "A partir de US$ 629 na loja reMarkable; Marker incluída.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "caneta",
+        "foco",
+        "cor",
+        "premium",
+        "documentos"
+      ],
+      "stores": [
+        {
+          "name": "reMarkable",
+          "price": 629,
+          "currency": "USD",
+          "available": true,
+          "market": "Global / importação",
+          "url": "https://remarkable.com/products/remarkable-paper/pro",
+          "note": "Preço inicial oficial dos EUA consultado; frete, impostos e custo no Brasil não incluídos.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://remarkable.com/products/remarkable-paper/pro"
+        }
+      ],
+      "sourceUrls": [
+        "https://remarkable.com/products/remarkable-paper/pro"
+      ],
+      "confidence": "alta",
+      "highlight": "Experiência premium de papel em 11,8 pol.",
+      "caveat": "Connect pode acrescentar custos para algumas funções; produto é caderno digital de foco, não tablet de apps.",
+      "pros": [
+        "Escrita de baixa latência, luz ajustável e tela grande",
+        "64 GB, Marker incluída e sincronização dedicada"
+      ],
+      "cons": [
+        "Sem apps gerais, áudio ou IPX8",
+        "Preço alto e acesso ao Brasil sem garantia oficial clara"
+      ]
+    },
+    {
+      "id": "huawei-matepad-paper",
+      "brand": "Huawei",
+      "model": "MatePad Paper",
+      "screenSize": 10.3,
+      "technology": "E Ink Carta 1200 monocromático",
+      "color": false,
+      "light": "Branca frontal ajustável",
+      "resolution": "1872×1404",
+      "ppi": 227,
+      "formats": "PDF, EPUB, TXT, Office, HTML e imagens",
+      "waterproof": "Não",
+      "audio": "Alto-falantes/voz por app, conforme versão",
+      "stylus": "M-Pencil de 2ª geração",
+      "weight": 360,
+      "battery": "3.625 mAh",
+      "storage": 64,
+      "ecosystem": "HarmonyOS / Huawei",
+      "flagship": false,
+      "market": "Global / legado",
+      "available": false,
+      "bestPrice": null,
+      "bestCurrency": "USD",
+      "priceBasis": "Preço novo oficial n/i; verificar apenas revendas e estoque remanescente.",
+      "priceDate": "2026-11-29",
+      "tags": [
+        "legado",
+        "caneta",
+        "harmonyos",
+        "documentos"
+      ],
+      "stores": [
+        {
+          "name": "Huawei — referência global",
+          "price": null,
+          "currency": "USD",
+          "available": false,
+          "market": "Global / legado",
+          "url": "https://consumer.huawei.com/en/tablets/matepad-paper/",
+          "note": "Modelo de referência sem preço/estoque oficial atual confirmados; incluído apenas como benchmark legado.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-11-29",
+          "sourceUrl": "https://consumer.huawei.com/en/tablets/matepad-paper/"
+        }
+      ],
+      "sourceUrls": [
+        "https://consumer.huawei.com/en/tablets/matepad-paper/"
+      ],
+      "confidence": "baixa",
+      "highlight": "Benchmark legado com HarmonyOS e caneta",
+      "caveat": "Não foi confirmado um canal oficial atual no Brasil/global; não é oferta ativa.",
+      "pros": [
+        "64 GB, 360 g e caneta",
+        "HarmonyOS permite funções além de um e-reader fechado"
+      ],
+      "cons": [
+        "Produto legado sem oferta oficial confirmada",
+        "227 ppi, sem cor e risco de suporte/software"
+      ]
+    }
+  ],
+  "insights": [
+    "Densidade em telas coloridas precisa ser lida em dois níveis: a resolução monocromática costuma ser maior que a efetiva da camada colorida.",
+    "Kindle e Kobo favorecem compra integrada nas lojas próprias; PocketBook e dispositivos Android tendem a aceitar mais formatos, mas importação/garantia variam.",
+    "Para leitura compacta, 6–7 polegadas, IPX8 e 180–220 g são o melhor equilíbrio. Para PDFs e escrita, considere 10,3 pol. ou mais e aceite peso maior.",
+    "Bateria declarada depende de iluminação, Wi-Fi, sincronização, índice de anotações e tempo de leitura. Não converta “semanas” em garantia absoluta.",
+    "IPX8 é importante para piscina/praia, mas não autoriza uso em todo tipo de líquido nem garante proteção contra impacto.",
+    "Preços n/i foram preservados de propósito: em marketplaces, uma busca ou unidade diferente do vendedor não comprova o preço final."
+  ]
 }

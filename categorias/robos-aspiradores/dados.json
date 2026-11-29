@@ -5,7 +5,10 @@
     "currency": "BRL",
     "scope": "Robôs aspiradores premium/flagship com oferta ou presença comercial brasileira confirmada em fontes locais na data-base. Eufy foi excluída: não foi confirmada uma oferta brasileira atual de seu modelo topo sem depender de anúncio não verificável.",
     "method": "Especificações priorizam páginas oficiais do fabricante; comercialização brasileira é indicada por Amazon, Magazine Luiza ou Mercado Livre. Quando preço, disponibilidade, vendedor ou condição não puderam ser lidos de forma confiável, o valor permaneceu n/i em vez de ser inferido.",
-    "note": "Pa é dado do fabricante e não equivale a desempenho medido. Vapor significa geração de vapor; água quente na base é tratamento diferente. Preços podem variar por CEP, vendedor, cupom, cor e disponibilidade."
+    "note": "Pa é dado do fabricante e não equivale a desempenho medido. Vapor significa geração de vapor; água quente na base é tratamento diferente. Preços podem variar por CEP, vendedor, cupom, cor e disponibilidade.",
+    "updatedAt": "2026-11-29T11:41:00-03:00",
+    "timeZone": "America/Sao_Paulo",
+    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)"
   },
   "robots": [
     {
@@ -31,14 +34,27 @@
       "mopLift": "automático",
       "waterConnection": false,
       "hz": null,
-      "tags": ["Flagship", "IA", "Vapor", "Mop"],
+      "tags": [
+        "Flagship",
+        "IA",
+        "Vapor",
+        "Mop"
+      ],
       "available": true,
       "bestPrice": null,
       "highlight": "Único flagship consultado com limpeza a vapor integrada",
       "confidence": "média",
       "caveat": "O nome comercial e os recursos 3-em-1 variam por mercado. SKU e carga da oferta brasileira devem ser conferidos no carrinho; preço local n/i na consulta.",
-      "pros": ["Base multifuncional 3-em-1", "Navegação dToF, IA e limpeza a vapor", "Até 180 min declarados"],
-      "cons": ["Preço brasileiro não confirmado", "Sucção publicamente comparável menor que a de concorrentes chineses", "Dimensões e autonomia real dependem do modo"],
+      "pros": [
+        "Base multifuncional 3-em-1",
+        "Navegação dToF, IA e limpeza a vapor",
+        "Até 180 min declarados"
+      ],
+      "cons": [
+        "Preço brasileiro não confirmado",
+        "Sucção publicamente comparável menor que a de concorrentes chineses",
+        "Dimensões e autonomia real dependem do modo"
+      ],
       "sourceUrls": [
         "https://www.samsung.com/br/home-appliances/bespoke-home/"
       ],
@@ -52,7 +68,10 @@
           "sellerType": "empresa",
           "condition": "novo",
           "sourceUrl": "https://www.samsung.com/br/home-appliances/bespoke-home/",
-          "accessed": "2026-11-29"
+          "accessed": "2026-11-29",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         }
       ]
     },
@@ -78,14 +97,26 @@
       "mopLift": "10 mm",
       "waterConnection": false,
       "hz": null,
-      "tags": ["Flagship", "IA", "Mop"],
+      "tags": [
+        "Flagship",
+        "IA",
+        "Mop"
+      ],
       "available": true,
       "bestPrice": null,
       "highlight": "Base com lavagem a 55 °C e escova antiemaranhamento",
       "confidence": "média",
       "caveat": "Especificações oficiais globais; a página global não prova garantia ou assistência no Brasil. Comercialização local foi indicada por busca de loja, sem preço confiável na consulta.",
-      "pros": ["Lavagem dos panos a até 55 °C", "8.000 Pa e 75 dias de coleta declarados", "Extensão do mop e tecnologia anticorte de pelos"],
-      "cons": ["Preço/garantia local n/i", "120 min abaixo de alguns rivais", "Sem vapor"],
+      "pros": [
+        "Lavagem dos panos a até 55 °C",
+        "8.000 Pa e 75 dias de coleta declarados",
+        "Extensão do mop e tecnologia anticorte de pelos"
+      ],
+      "cons": [
+        "Preço/garantia local n/i",
+        "120 min abaixo de alguns rivais",
+        "Sem vapor"
+      ],
       "sourceUrls": [
         "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-max/",
         "https://www.mi.com/br/"
@@ -126,14 +157,25 @@
       "mopLift": "7 mm",
       "waterConnection": false,
       "hz": null,
-      "tags": ["IA", "Mop"],
+      "tags": [
+        "IA",
+        "Mop"
+      ],
       "available": true,
       "bestPrice": null,
       "highlight": "X20 premium com 140 min e base de 4 L",
       "confidence": "média",
       "caveat": "Página global confirma especificações; oferta brasileira consultada por busca, sem preço estável. Não confundir com X20 Max.",
-      "pros": ["Até 140 min declarados", "Base lava e seca os panos", "Tanque da base de 4 L"],
-      "cons": ["6.000 Pa", "Sem lavagem a água quente", "Sem vapor"],
+      "pros": [
+        "Até 140 min declarados",
+        "Base lava e seca os panos",
+        "Tanque da base de 4 L"
+      ],
+      "cons": [
+        "6.000 Pa",
+        "Sem lavagem a água quente",
+        "Sem vapor"
+      ],
       "sourceUrls": [
         "https://www.mi.com/global/product/xiaomi-robot-vacuum-x20-plus/",
         "https://www.mi.com/br/"
@@ -174,14 +216,26 @@
       "mopLift": "20 mm",
       "waterConnection": false,
       "hz": null,
-      "tags": ["Flagship", "IA", "Mop"],
+      "tags": [
+        "Flagship",
+        "IA",
+        "Mop"
+      ],
       "available": true,
       "bestPrice": null,
       "highlight": "10.000 Pa, bateria de 5.200 mAh e IA 3D",
       "confidence": "média",
       "caveat": "Especificações globais do modelo; ofertas brasileiras do ASIN B0CQM5D1JG foram localizadas, mas o preço não foi registrado porque a página é dinâmica e condicionada ao vendedor.",
-      "pros": ["10.000 Pa e VibraRise 3.0", "Reconhecimento de obstáculos com IA", "Até 180 min e base lava/seca"],
-      "cons": ["Sem vapor", "Preço e disponibilidade locais variáveis", "Base volumosa"],
+      "pros": [
+        "10.000 Pa e VibraRise 3.0",
+        "Reconhecimento de obstáculos com IA",
+        "Até 180 min e base lava/seca"
+      ],
+      "cons": [
+        "Sem vapor",
+        "Preço e disponibilidade locais variáveis",
+        "Base volumosa"
+      ],
       "sourceUrls": [
         "https://us.roborock.com/pages/roborock-s8-maxv-ultra",
         "https://www.amazon.com.br/dp/B0CQM5D1JG"
@@ -222,14 +276,26 @@
       "mopLift": "10,5 mm",
       "waterConnection": false,
       "hz": null,
-      "tags": ["Flagship", "IA", "Mop"],
+      "tags": [
+        "Flagship",
+        "IA",
+        "Mop"
+      ],
       "available": true,
       "bestPrice": 2499,
       "highlight": "Menor preço confirmado da amostra premium",
       "confidence": "alta",
       "caveat": "O preço de R$ 2.499 foi exibido pela loja oficial Dreame no Mercado Livre na busca de 29/11/2026, sem garantia de validade no momento de compra.",
-      "pros": ["Preço brasileiro confirmado", "MopExtend, IA e elevação de 10,5 mm", "Lavagem a quente e até 194 min declarados"],
-      "cons": ["11.000 Pa abaixo de flagships de 2025/2026", "Sem vapor", "Acesso à oferta depende de estoque"],
+      "pros": [
+        "Preço brasileiro confirmado",
+        "MopExtend, IA e elevação de 10,5 mm",
+        "Lavagem a quente e até 194 min declarados"
+      ],
+      "cons": [
+        "11.000 Pa abaixo de flagships de 2025/2026",
+        "Sem vapor",
+        "Acesso à oferta depende de estoque"
+      ],
       "sourceUrls": [
         "https://www.mercadolivre.com.br/loja/dreame",
         "https://global.dreametech.com/"
@@ -270,14 +336,26 @@
       "mopLift": "9 mm",
       "waterConnection": false,
       "hz": null,
-      "tags": ["Flagship", "IA", "Mop"],
+      "tags": [
+        "Flagship",
+        "IA",
+        "Mop"
+      ],
       "available": true,
       "bestPrice": null,
       "highlight": "Base Combo inclui aspirador de mão",
       "confidence": "média",
       "caveat": "Presença local confirmada em busca da Amazon/Magalu, mas preço e disponibilidade variavam. Especificações de fabricante podem diferir conforme a versão Combo.",
-      "pros": ["Estação Combo com aspirador manual", "11.000 Pa e navegação 3D", "Base lava/seca com água quente"],
-      "cons": ["Sem vapor", "Preço local n/i", "Especificação e acessórios variam por kit regional"],
+      "pros": [
+        "Estação Combo com aspirador manual",
+        "11.000 Pa e navegação 3D",
+        "Base lava/seca com água quente"
+      ],
+      "cons": [
+        "Sem vapor",
+        "Preço local n/i",
+        "Especificação e acessórios variam por kit regional"
+      ],
       "sourceUrls": [
         "https://www.ecovacs.com/global",
         "https://www.magazineluiza.com.br/busca/ecovacs+deebot/"

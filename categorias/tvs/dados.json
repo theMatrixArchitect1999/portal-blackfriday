@@ -3,7 +3,10 @@
     "title": "Comparativo Geral de TVs 65 4K",
     "asOf": "2026-11-28",
     "currency": "BRL",
-    "note": "Preços de 28/11/2026 (Black Friday), sem cupom, CEP ou desconto de cartão. Confira no carrinho antes de comprar."
+    "note": "Preços de 28/11/2026 (Black Friday), sem cupom, CEP ou desconto de cartão. Confira no carrinho antes de comprar.",
+    "updatedAt": "2026-11-29T11:41:00-03:00",
+    "timeZone": "America/Sao_Paulo",
+    "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)"
   },
   "storeNames": [
     "Amazon",
@@ -589,7 +592,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -1119,7 +1125,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[3.514](https://www.kabum.com.br/produto/1071517/smart-tv-samsung-un65m75hagxzd-65-mini-led-4k-preto-bivolt) · 10x 369,90",
@@ -2710,7 +2719,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -3028,7 +3040,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[9.999](https://www.kabum.com.br/produto/1060850/samsung-tv-65-oled-s85h) · 10x 999,90",
@@ -3346,7 +3361,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[9.362](https://www.kabum.com.br/produto/1095191/samsung-vision-ai-tv-65-micro-rgb-4k-r85h-2027-bivolt) · 10x 1.028,80",
@@ -3770,7 +3788,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -3876,7 +3897,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -9753,7 +9777,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[4.534](https://www.kabum.com.br/produto/1077370) · 10x 453,37",
@@ -9863,7 +9890,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -9973,7 +10003,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -10083,7 +10116,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[4.792](https://www.kabum.com.br/produto/1067458) · 10x 532,44",
@@ -10189,7 +10225,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[8.610](https://www.kabum.com.br/produto/1071515) · 10x 860,99",
@@ -10299,7 +10338,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -10405,7 +10447,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[11.015](https://www.kabum.com.br/produto/1077295) · 10x 1.223,89",
@@ -10511,7 +10556,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -10617,7 +10665,10 @@
           "flag": false,
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -10723,7 +10774,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -10939,7 +10993,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -11045,7 +11102,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -11155,7 +11215,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -11261,7 +11324,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -11371,7 +11437,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "[6.170](https://www.kabum.com.br/produto/874572) · 10x 616,96",
@@ -11478,7 +11547,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -11585,7 +11657,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -11797,7 +11872,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -11903,7 +11981,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",
@@ -12009,7 +12090,10 @@
           "flag": true,
           "sellerType": "n_i",
           "condition": "n_i",
-          "accessed": "2026-11-28"
+          "accessed": "2026-11-28",
+          "channel": "samsung-shop",
+          "channelLabel": "Samsung Shop",
+          "authRequired": false
         },
         "Kabum": {
           "md": "—",

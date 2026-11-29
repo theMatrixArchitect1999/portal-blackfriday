@@ -1,6 +1,58 @@
 # Release notes
 
+## v008 — 29/11/2026
+
+### Celulares
+
+- Nova categoria com 12 smartphones premium, flagships e dobráveis do Brasil e global.
+- Mercado/país, OS, GMS, importação e garantia local explicitados por produto.
+- Filtros de formato/proporção, tela, plataforma, chip, RAM, storage, câmeras, bateria, carga, peso, mercado, preço, vendedor e condição.
+- Cards, tabela, preços/ofertas, destaques, flagships, prós/contras, fichas, modais e fontes.
+- JSON incorporado para funcionamento offline e manifesto do sincronizador atualizado.
+
+### Tablets
+
+- Nova categoria com 16 tablets Apple, Huawei, Xiaomi, Redmi, Samsung e OnePlus.
+- Brasil/global, chips, caneta, teclado e ofertas separados por produto.
+- Filtros, cards/tabela, fichas, destaques, flagships, preços e fontes.
+
+### E-readers
+
+- Nova categoria com 13 leitores Kindle, Kobo, PocketBook, Boox, reMarkable e Huawei.
+- Filtros de tela, tinta eletrônica, luz, formato, ecossistema, caneta, água, áudio, bateria e preço.
+- Fichas, destaques, prós/contras, fontes e operação offline.
+
+### Atualização recorrente
+
+- Data e hora no fuso de Brasília nas categorias e no portal.
+- Samsung Shop e Samsung VIP agora são canais distintos.
+- Stub de acesso registra catálogo, preço, cupom, login, sessão, bloqueio e diferença antes/depois do login.
+- Sincronizador valida o lote inteiro antes de gravar e escapa JSON incorporado.
+- Contrato de fontes v2 criado com providers, canais, fontes, produtos, ofertas, reviews, assets e execuções.
+
 ## Backlog de próximas versões
+
+### Coleta Samsung autenticada e cupons
+
+- [ ] No Samsung VIP autenticado, coletar catálogo e testar cupons, incluindo `LIVESHOP`, `BF2026` e outros exibidos pelo próprio site.
+- [ ] Registrar por SKU: preço-base, preço-final, cupom aceito/rejeitado, parcelas, Rewards, frete, estoque e elegibilidade.
+- [ ] Repetir a validação no carrinho da Samsung Shop pública.
+- [ ] Não inferir funcionamento de cupom fora do SKU, conta, CEP ou período exibido.
+- [ ] Pausar em login, MFA, captcha ou loop; solicitar intervenção manual sem receber senha/token no chat.
+
+### Fotos e resumo editorial
+
+- [ ] Adicionar foto principal por produto, priorizando imagens oficiais do fabricante.
+- [ ] Guardar URL, fonte/crédito, data, proporção e fallback local da imagem.
+- [ ] Exibir bottom line curto do consenso de veículos/especialistas, com link para a análise.
+- [ ] Separar opinião editorial, ficha técnica e oferta comercial.
+
+### Repositório de fontes e reviews
+
+- [ ] Catalogar fabricantes, lojas, marketplaces, comparadores, shopping Google/Bing, buscadores, órgãos de teste e veículos.
+- [ ] Guardar papel, prioridade, confiança, frequência, bloqueio/login, estratégia e status por fonte.
+- [ ] Incluir PCWorld, The Verge, Tom's Guide, RTINGS, Wirecutter, TechRadar, CNET e fontes regionais relevantes, respeitando copyright.
+- [ ] Registrar `public`, `login`, `captcha`, `forbidden`, `unstable` ou `retired` como estado da fonte.
 
 ### Datas e rastreabilidade
 
@@ -9,37 +61,38 @@
 
 ### Canais Samsung
 
-- [ ] Tratar Samsung Shop e Samsung VIP como canais distintos, com tags próprias.
+- [x] Tratar Samsung Shop e Samsung VIP como canais distintos, com tags próprias.
 - [ ] Registrar promoções, cupons, condições, CNPJ/vendedor, condição do produto e elegibilidade de cada canal.
-- [ ] Se Samsung VIP exigir autenticação ou área restrita, pausar e solicitar que o usuário entre com o login; não pedir senha, código ou token no chat.
+- [x] Samsung VIP exige autenticação: sem sessão, o canal e seus preços permanecem n/i; não são inferidos.
 
 ### Celulares
 
-- [ ] Criar categoria de celulares.
-- [ ] Separar e filtrar modelos dobráveis/foldables.
-- [ ] Mapear celulares compactos, altos, largos e com proporções de tela/tela externa diferentes.
-- [ ] Considerar modelos Huawei futuros e de fora do Brasil, identificando explicitamente mercado, sistema operacional, origem da oferta e ausência/presença de GMS.
-- [ ] Incluir chips, sistema, RAM, armazenamento, câmeras, bateria, carregamento, dimensões, peso, formatos e preços.
-- [ ] Distinguir lançamento global/importação/oferta local sem inventar garantia ou suporte.
+- [x] Criar categoria de celulares.
+- [x] Separar e filtrar modelos dobráveis/foldables.
+- [x] Mapear celulares compactos, altos, largos e com proporções de tela/tela externa diferentes.
+- [x] Considerar modelos Huawei futuros e de fora do Brasil, identificando mercado, OS, origem da oferta e GMS.
+- [x] Incluir chips, sistema, RAM, armazenamento, câmeras, bateria, carregamento, dimensões, peso, formatos e preços.
+- [x] Distinguir lançamento global/importação/oferta local sem inventar garantia ou suporte.
 
 ### Tablets
 
-- [ ] Criar categoria de tablets.
-- [ ] Incluir iPad mini, demais iPads, tablets Huawei (inclusive compactos), Xiaomi, Redmi e outras marcas relevantes.
-- [ ] Criar filtros por marca, tamanho, proporção, painel, sistema, chip/processador, RAM, armazenamento, caneta, teclado, conectividade, bateria e preço.
-- [ ] Exibir tags e fichas dos chips/componentes, além de disponibilidade Brasil/global e condição/vendedor da oferta.
+- [x] Criar categoria de tablets.
+- [x] Incluir iPad mini, demais iPads, tablets Huawei (inclusive compactos), Xiaomi, Redmi e outras marcas relevantes.
+- [x] Criar filtros por marca, tamanho, proporção, painel, sistema, chip/processador, RAM, armazenamento, caneta, teclado, conectividade, bateria e preço.
+- [x] Exibir tags e fichas dos chips/componentes, além de disponibilidade Brasil/global e condição/vendedor da oferta.
 
 ### E-readers
 
-- [ ] Implementar categoria completa de e-readers.
-- [ ] Incluir comparativos de tela, iluminação, tamanho, resolução, formato aberto/fechado, resistência à água, áudio, caneta, peso, bateria, armazenamento, loja/ecossistema e preço.
-- [ ] Aplicar Home, ficha técnica por ícone, tags, filtros, vendedor/condição, fontes e relação de atualização do crawler.
+- [x] Implementar categoria completa de e-readers.
+- [x] Incluir comparativos de tela, iluminação, tamanho, resolução, formato, resistência à água, áudio, caneta, peso, bateria, armazenamento, loja/ecossistema e preço.
+- [x] Aplicar Home, ficha técnica por ícone, tags, filtros, vendedor/condição, fontes e relação de atualização do crawler.
 
 ### Critérios transversais pendentes
 
 - [ ] Atualizar o manifesto `admin/fontes-atualizacao.json` ao criar cada categoria.
 - [ ] Manter URLs oficiais globais e locais separadas.
 - [ ] Preservar `n_i` para dados ausentes e separar ofertas nova/usada/recondicionada.
+- [ ] Validar schemas e plano do crawler com agente especializado antes de ampliar a atualização automática.
 
 ## v007 — 29/11/2026
 

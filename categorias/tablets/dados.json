@@ -1,0 +1,1146 @@
+{
+  "meta": {
+    "title": "Tablets compactos, gerais e premium — Brasil e global",
+    "asOf": "2026-11-29",
+    "currencyNote": "BRL para ofertas brasileiras; preços globais não convertidos quando não publicados no Brasil.",
+    "scope": "Comparativo editorial entre tablets anunciados pelas fabricantes em páginas brasileiras ou globais. Brasil e Global são mercados separados, não disponibilidade presumida.",
+    "method": "Especificações foram extraídas de páginas oficiais consultadas. Valor ausente foi marcado n/i. Não houve inferência de venda brasileira para páginas globais. Preço, estoque e atributos do vendedor só entram quando uma página de oferta mostra o dado.",
+    "sourcePolicy": "Cada oferta carrega URL, data de acesso, sellerType e condition. Páginas de especificação isoladas não são tratadas como oferta.",
+    "updatedAt": "2026-11-29T11:41:00-03:00",
+    "updatedAtTimeZone": "America/Sao_Paulo",
+    "samsungChannels": {
+      "samsungShop": {
+        "label": "Samsung Shop",
+        "url": "https://shop.samsung.com/br",
+        "access": "public",
+        "rule": "Tratar separadamente de ofertas VIP."
+      },
+      "samsungVip": {
+        "label": "Samsung VIP",
+        "url": null,
+        "access": "login-required",
+        "rule": "Não consultado sem login; URL, preço e elegibilidade não foram inventados."
+      }
+    }
+  },
+  "sources": [
+    {
+      "name": "Apple Brasil — iPad mini: especificações",
+      "url": "https://www.apple.com/br/ipad-mini/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações, dimensões, tela, bateria e acessórios"
+    },
+    {
+      "name": "Apple Brasil — comprar iPad mini",
+      "url": "https://www.apple.com/br/shop/buy-ipad/ipad-mini",
+      "accessed": "2026-11-29",
+      "role": "preço de tabela brasileiro e disponibilidade declarada"
+    },
+    {
+      "name": "Apple Brasil — iPad Air: especificações",
+      "url": "https://www.apple.com/br/ipad-air/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações, dimensões, tela, chip e acessórios"
+    },
+    {
+      "name": "Apple Brasil — comprar iPad Air",
+      "url": "https://www.apple.com/br/shop/buy-ipad/ipad-air",
+      "accessed": "2026-11-29",
+      "role": "preços de tabela brasileiros"
+    },
+    {
+      "name": "Apple Brasil — iPad Pro: especificações",
+      "url": "https://www.apple.com/br/ipad-pro/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais"
+    },
+    {
+      "name": "Huawei Brasil — MatePad Mini",
+      "url": "https://consumer.huawei.com/br/tablets/matepad-mini/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais brasileiras"
+    },
+    {
+      "name": "Huawei Brasil — MatePad 11.5",
+      "url": "https://consumer.huawei.com/br/tablets/matepad-11-5/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais brasileiras"
+    },
+    {
+      "name": "Huawei Global — MatePad Pro 12",
+      "url": "https://consumer.huawei.com/en/tablets/matepad-pro-12/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais globais"
+    },
+    {
+      "name": "Xiaomi Global — Pad 7",
+      "url": "https://www.mi.com/global/product/xiaomi-pad-7/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais"
+    },
+    {
+      "name": "Xiaomi Global — Pad 7 Pro",
+      "url": "https://www.mi.com/global/product/xiaomi-pad-7-pro/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais"
+    },
+    {
+      "name": "Xiaomi Global — Redmi Pad 2",
+      "url": "https://www.mi.com/global/product/redmi-pad-2/specs/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais"
+    },
+    {
+      "name": "Xiaomi Brasil — Redmi Pad SE",
+      "url": "https://www.mi.com/br/product/redmi-pad-se/",
+      "accessed": "2026-11-29",
+      "role": "especificações oficiais brasileiras"
+    },
+    {
+      "name": "OnePlus Global — Pad 3",
+      "url": "https://www.oneplus.com/global/oneplus-pad-3",
+      "accessed": "2026-11-29",
+      "role": "processador, tela, bateria, dimensões e acessórios"
+    },
+    {
+      "name": "Samsung Brasil — linha de tablets",
+      "url": "https://www.samsung.com/br/tablets/",
+      "accessed": "2026-11-29",
+      "role": "modelos, famílias e links oficiais"
+    },
+    {
+      "name": "Samsung Shop — tablets",
+      "url": "https://shop.samsung.com/br/tablets",
+      "accessed": "2026-11-29",
+      "role": "canal público; listagem de S10 Lite"
+    },
+    {
+      "name": "Samsung Shop — Galaxy Tab S10 Lite Wi-Fi",
+      "url": "https://shop.samsung.com/br/galaxy-tab-s10-lite-wifi/p",
+      "accessed": "2026-11-29",
+      "role": "SKU, tela, bateria, memória, conectividade e conteúdo"
+    },
+    {
+      "name": "Samsung Brasil — Galaxy Tab S12 Ultra",
+      "url": "https://www.samsung.com/br/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-gray-512gb-sm-x940nzahzto/",
+      "accessed": "2026-11-29",
+      "role": "especificações e estado comercial indisponível"
+    },
+    {
+      "name": "Samsung Brasil — Galaxy Tab S12+",
+      "url": "https://www.samsung.com/br/tablets/galaxy-tab-s/galaxy-tab-s12-plus-gray-512gb-sm-x840nzahzto/",
+      "accessed": "2026-11-29",
+      "role": "especificações e estado comercial indisponível"
+    }
+  ],
+  "tablets": [
+    {
+      "id": "apple-ipad-mini-2026",
+      "brand": "Apple",
+      "model": "iPad mini (A20 Pro)",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 8.5,
+      "sizeClass": "Compacto",
+      "aspectRatio": "3:2",
+      "panel": "OLED",
+      "refreshHz": 60,
+      "os": "iPadOS",
+      "chip": "Apple A20 Pro",
+      "chipTags": [
+        "Apple Silicon",
+        "5/6-core CPU",
+        "7-core GPU"
+      ],
+      "ram": "n/i",
+      "storageGb": [
+        128,
+        256,
+        512
+      ],
+      "expandable": "Não",
+      "stylus": "Apple Pencil Pro / USB-C",
+      "keyboard": "Bluetooth (sem Smart Connector)",
+      "cellular": "Opcional 5G",
+      "weightG": 255,
+      "batteryMah": null,
+      "batteryWh": 18.9,
+      "batteryLabel": "18,9 Wh; até 10 h web/vídeo",
+      "charging": "USB-C; rápida a até 50% em 30 min com 35 W+",
+      "flagship": true,
+      "available": false,
+      "bestPrice": 8499,
+      "priceCurrency": "BRL",
+      "priceLabel": "R$ 8.499 (128 GB Wi-Fi; a conferir)",
+      "priceDate": "2026-11-29",
+      "highlight": "OLED compacto, IP67 e A20 Pro",
+      "pros": [
+        "OLED de 8,5 pol. com P3, True Tone e 600 nits SDR",
+        "255 g; opção celular e Apple Pencil Pro",
+        "USB-C 10 Gb/s e até 10 h de uso"
+      ],
+      "cons": [
+        "Página indica disponibilidade a conferir",
+        "Não tem teclado magnético proprietário destacado",
+        "Chip varia entre versões de 128/256 GB e 512 GB"
+      ],
+      "caveat": "A página de compra registra preço de R$ 8.499 para 128 GB Wi-Fi, mas pede que a disponibilidade seja conferida em breve.",
+      "sourceUrls": [
+        "https://www.apple.com/br/ipad-mini/specs/"
+      ],
+      "offers": [
+        {
+          "name": "Apple Brasil",
+          "price": 8499,
+          "currency": "BRL",
+          "available": false,
+          "sellerType": "empresa",
+          "condition": "novo",
+          "url": "https://www.apple.com/br/shop/buy-ipad/ipad-mini",
+          "accessed": "2026-11-29",
+          "note": "128 GB, Wi-Fi, vidro convencional; disponível para consulta, data e estoque a confirmar."
+        }
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "apple-ipad-air-11-m4",
+      "brand": "Apple",
+      "model": "iPad Air 11 M4",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 10.86,
+      "sizeClass": "11 pol.",
+      "aspectRatio": "aprox. 4:3",
+      "panel": "IPS LCD",
+      "refreshHz": 60,
+      "os": "iPadOS",
+      "chip": "Apple M4",
+      "chipTags": [
+        "Apple Silicon",
+        "8-core CPU",
+        "9-core GPU",
+        "12 GB unificada"
+      ],
+      "ram": "12 GB unificada",
+      "storageGb": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "expandable": "Não",
+      "stylus": "Apple Pencil Pro / USB-C",
+      "keyboard": "Magic Keyboard para iPad Air",
+      "cellular": "Opcional 5G",
+      "weightG": 464,
+      "batteryMah": null,
+      "batteryWh": 28.93,
+      "batteryLabel": "28,93 Wh; até 10 h web/vídeo",
+      "charging": "USB-C 20 W na caixa",
+      "flagship": false,
+      "available": true,
+      "bestPrice": 8999,
+      "priceCurrency": "BRL",
+      "priceLabel": "R$ 8.999 (128 GB Wi-Fi)",
+      "priceDate": "2026-11-29",
+      "highlight": "M4 e 12 GB em tablet de 464 g",
+      "pros": [
+        "Chip M4 com 12 GB de memória unificada",
+        "Tela laminada P3 de 500 nits",
+        "Magic Keyboard e Apple Pencil Pro"
+      ],
+      "cons": [
+        "LCD de 60 Hz, sem ProMotion",
+        "Acessórios vendidos separadamente",
+        "Preço de entrada superior ao de muitos Android"
+      ],
+      "caveat": "Preço de tabela Apple Brasil para Wi-Fi, 128 GB; impostos, prazo e estoque devem ser confirmados ao finalizar a compra.",
+      "sourceUrls": [
+        "https://www.apple.com/br/ipad-air/specs/"
+      ],
+      "offers": [
+        {
+          "name": "Apple Brasil",
+          "price": 8999,
+          "currency": "BRL",
+          "available": true,
+          "sellerType": "empresa",
+          "condition": "novo",
+          "url": "https://www.apple.com/br/shop/buy-ipad/ipad-air",
+          "accessed": "2026-11-29",
+          "note": "11 polegadas, 128 GB, Wi-Fi."
+        }
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "apple-ipad-air-13-m4",
+      "brand": "Apple",
+      "model": "iPad Air 13 M4",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 12.9,
+      "sizeClass": "13 pol.",
+      "aspectRatio": "4:3",
+      "panel": "IPS LCD",
+      "refreshHz": 60,
+      "os": "iPadOS",
+      "chip": "Apple M4",
+      "chipTags": [
+        "Apple Silicon",
+        "8-core CPU",
+        "9-core GPU",
+        "12 GB unificada"
+      ],
+      "ram": "12 GB unificada",
+      "storageGb": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "expandable": "Não",
+      "stylus": "Apple Pencil Pro / USB-C",
+      "keyboard": "Magic Keyboard para iPad Air",
+      "cellular": "Opcional 5G",
+      "weightG": 616,
+      "batteryMah": null,
+      "batteryWh": 36.59,
+      "batteryLabel": "36,59 Wh; até 10 h web/vídeo",
+      "charging": "USB-C 20 W na caixa",
+      "flagship": false,
+      "available": true,
+      "bestPrice": 11499,
+      "priceCurrency": "BRL",
+      "priceLabel": "R$ 11.499 (128 GB Wi-Fi)",
+      "priceDate": "2026-11-29",
+      "highlight": "Grande tela Liquid Retina com M4",
+      "pros": [
+        "Tela de 13 pol. e 600 nits",
+        "Mesmo M4 e 12 GB do Air de 11 pol.",
+        "Boa opção de produtividade"
+      ],
+      "cons": [
+        "616 g; volume pouco portátil",
+        "LCD de 60 Hz",
+        "Acessórios e versões celulares encarecem"
+      ],
+      "caveat": "Preço de tabela Apple Brasil para Wi-Fi, 128 GB.",
+      "sourceUrls": [
+        "https://www.apple.com/br/ipad-air/specs/"
+      ],
+      "offers": [
+        {
+          "name": "Apple Brasil",
+          "price": 11499,
+          "currency": "BRL",
+          "available": true,
+          "sellerType": "empresa",
+          "condition": "novo",
+          "url": "https://www.apple.com/br/shop/buy-ipad/ipad-air",
+          "accessed": "2026-11-29",
+          "note": "13 polegadas, 128 GB, Wi-Fi."
+        }
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "apple-ipad-pro-11-m5",
+      "brand": "Apple",
+      "model": "iPad Pro 11 M5",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 11,
+      "sizeClass": "11 pol.",
+      "aspectRatio": "aprox. 4:3",
+      "panel": "Tandem OLED",
+      "refreshHz": 120,
+      "os": "iPadOS",
+      "chip": "Apple M5",
+      "chipTags": [
+        "Apple Silicon",
+        "ProMotion",
+        "Neural Engine"
+      ],
+      "ram": "n/i",
+      "storageGb": [
+        256,
+        512,
+        1024,
+        2048
+      ],
+      "expandable": "Não",
+      "stylus": "Apple Pencil Pro / USB-C",
+      "keyboard": "Magic Keyboard para iPad Pro",
+      "cellular": "Opcional 5G",
+      "weightG": 444,
+      "batteryMah": null,
+      "batteryWh": null,
+      "batteryLabel": "n/i; página declara até 10 h de uso típico",
+      "charging": "USB-C / Thunderbolt",
+      "flagship": true,
+      "available": true,
+      "bestPrice": 14999,
+      "priceCurrency": "BRL",
+      "priceLabel": "A partir de R$ 14.999",
+      "priceDate": "2026-11-29",
+      "highlight": "Tandem OLED 120 Hz e M5",
+      "pros": [
+        "Tandem OLED com ProMotion",
+        "Chip M5 e ecossistema profissional",
+        "USB-C/Thunderbolt"
+      ],
+      "cons": [
+        "Preço premium",
+        "RAM varia por configuração e não foi detalhada aqui",
+        "Magic Keyboard e Pencil separados"
+      ],
+      "caveat": "Preço inicial publicado na página de compra/compare do iPad mini. Configuração, impostos e estoque mudam a seleção.",
+      "sourceUrls": [
+        "https://www.apple.com/br/ipad-pro/specs/"
+      ],
+      "offers": [
+        {
+          "name": "Apple Brasil",
+          "price": 14999,
+          "currency": "BRL",
+          "available": true,
+          "sellerType": "empresa",
+          "condition": "novo",
+          "url": "https://www.apple.com/br/shop/buy-ipad/ipad-pro",
+          "accessed": "2026-11-29",
+          "note": "A partir de; 11 ou 13 pol. conforme configuração."
+        }
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "apple-ipad-pro-13-m5",
+      "brand": "Apple",
+      "model": "iPad Pro 13 M5",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 13,
+      "sizeClass": "13 pol.",
+      "aspectRatio": "aprox. 4:3",
+      "panel": "Tandem OLED",
+      "refreshHz": 120,
+      "os": "iPadOS",
+      "chip": "Apple M5",
+      "chipTags": [
+        "Apple Silicon",
+        "ProMotion",
+        "Neural Engine"
+      ],
+      "ram": "n/i",
+      "storageGb": [
+        256,
+        512,
+        1024,
+        2048
+      ],
+      "expandable": "Não",
+      "stylus": "Apple Pencil Pro / USB-C",
+      "keyboard": "Magic Keyboard para iPad Pro",
+      "cellular": "Opcional 5G",
+      "weightG": 579,
+      "batteryMah": null,
+      "batteryWh": null,
+      "batteryLabel": "n/i; página declara até 10 h de uso típico",
+      "charging": "USB-C / Thunderbolt",
+      "flagship": true,
+      "available": true,
+      "bestPrice": 14999,
+      "priceCurrency": "BRL",
+      "priceLabel": "A partir de R$ 14.999 (família)",
+      "priceDate": "2026-11-29",
+      "highlight": "Maior Tandem OLED de 120 Hz",
+      "pros": [
+        "Área ampla para criação e produtividade",
+        "M5, ProMotion e Thunderbolt",
+        "Pencil Pro e teclado premium"
+      ],
+      "cons": [
+        "O preço a partir de é da família e não identifica esta configuração",
+        "579 g antes dos acessórios",
+        "RAM e bateria em mAh/Wh não publicadas nesta ficha local"
+      ],
+      "caveat": "Preço inicial é anúncio da família; selecione 13 pol. no carrinho para o valor desta configuração.",
+      "sourceUrls": [
+        "https://www.apple.com/br/ipad-pro/specs/"
+      ],
+      "offers": [
+        {
+          "name": "Apple Brasil",
+          "price": 14999,
+          "currency": "BRL",
+          "available": true,
+          "sellerType": "empresa",
+          "condition": "novo",
+          "url": "https://www.apple.com/br/shop/buy-ipad/ipad-pro",
+          "accessed": "2026-11-29",
+          "note": "Preço 'a partir de' da família; confirmar seleção de 13 pol."
+        }
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "huawei-matepad-mini",
+      "brand": "Huawei",
+      "model": "MatePad Mini",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 8.8,
+      "sizeClass": "Compacto",
+      "aspectRatio": "16:10",
+      "panel": "Flexible OLED",
+      "refreshHz": 120,
+      "os": "HarmonyOS 4.3",
+      "chip": "Kirin 9010B",
+      "chipTags": [
+        "Kirin 9010B",
+        "hexa-core"
+      ],
+      "ram": "8/12 GB",
+      "storageGb": [
+        256
+      ],
+      "expandable": "n/i",
+      "stylus": "M-Pencil (compatibilidade/região a conferir)",
+      "keyboard": "n/i",
+      "cellular": "GPS; rede celular não informada",
+      "weightG": 255,
+      "batteryMah": 6400,
+      "batteryWh": null,
+      "batteryLabel": "6.400 mAh",
+      "charging": "USB-C; fonte BR não confirma potência no recorte consultado",
+      "flagship": true,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "BRL",
+      "priceLabel": "Preço n/i; oferta ativa não confirmada",
+      "priceDate": "2026-11-29",
+      "highlight": "OLED de 8,8 pol., 255 g e 343 ppi",
+      "pros": [
+        "OLED 2560×1600, P3 e pico de 1.800 nits",
+        "255 g e 5,1 mm",
+        "Câmera traseira dupla e 8/12 GB"
+      ],
+      "cons": [
+        "Preço, teclado e oferta brasileira não confirmados",
+        "Recursos Google dependem do ecossistema Huawei",
+        "Caneta/acessórios variam por região"
+      ],
+      "caveat": "Página oficial brasileira confirma hardware; o site não forneceu preço ou disponibilidade no trecho consultado.",
+      "sourceUrls": [
+        "https://consumer.huawei.com/br/tablets/matepad-mini/specs/"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "id": "huawei-matepad-11-5",
+      "brand": "Huawei",
+      "model": "MatePad 11.5",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 11.5,
+      "sizeClass": "11–12 pol.",
+      "aspectRatio": "aprox. 3:2",
+      "panel": "IPS LCD",
+      "refreshHz": 120,
+      "os": "HarmonyOS 4.2",
+      "chip": "n/i",
+      "chipTags": [
+        "chip não publicado na ficha consultada"
+      ],
+      "ram": "6/8 GB",
+      "storageGb": [
+        128,
+        256
+      ],
+      "expandable": "n/i",
+      "stylus": "HUAWEI M-Pencil (opcional)",
+      "keyboard": "Teclado Inteligente HUAWEI (opcional)",
+      "cellular": "Não",
+      "weightG": 499,
+      "batteryMah": 7700,
+      "batteryWh": null,
+      "batteryLabel": "7.700 mAh",
+      "charging": "22,5 W máximo",
+      "flagship": false,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "BRL",
+      "priceLabel": "Preço n/i; oferta ativa não confirmada",
+      "priceDate": "2026-11-29",
+      "highlight": "120 Hz e quatro alto-falantes",
+      "pros": [
+        "Painel IPS de 120 Hz e 2200×1440",
+        "Teclado e caneta opcionais",
+        "Bateria de 7.700 mAh"
+      ],
+      "cons": [
+        "Chip não informado na ficha consultada",
+        "Sem rede celular confirmada",
+        "Sem preço/estoque publicados"
+      ],
+      "caveat": "O processador não aparece no recorte oficial consultado e permanece n/i, sem inferência.",
+      "sourceUrls": [
+        "https://consumer.huawei.com/br/tablets/matepad-11-5/specs/"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "id": "huawei-matepad-pro-12",
+      "brand": "Huawei",
+      "model": "MatePad Pro 12 (2026)",
+      "market": "Global",
+      "marketScope": "Global; venda no Brasil não confirmada",
+      "sizeIn": 12,
+      "sizeClass": "11–12 pol.",
+      "aspectRatio": "aprox. 3:2",
+      "panel": "Flexible OLED PaperMatte",
+      "refreshHz": 120,
+      "os": "HarmonyOS 4.3",
+      "chip": "n/i",
+      "chipTags": [
+        "processador não publicado na ficha"
+      ],
+      "ram": "12 GB",
+      "storageGb": [
+        256,
+        512
+      ],
+      "expandable": "n/i",
+      "stylus": "M-Pencil (varia por pacote/região)",
+      "keyboard": "HUAWEI Glide Keyboard (opcional)",
+      "cellular": "GPS; celular n/i",
+      "weightG": 454,
+      "batteryMah": 10400,
+      "batteryWh": null,
+      "batteryLabel": "9.760 mAh UE / 10.400 mAh fora da UE",
+      "charging": "SuperCharge até 66 W; fonte fora UE cita 100 W na caixa",
+      "flagship": true,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "n_i",
+      "priceLabel": "Preço global n/i; não convertido",
+      "priceDate": "2026-11-29",
+      "highlight": "OLED PaperMatte de 12 pol. e 454 g",
+      "pros": [
+        "Tela OLED flexível PaperMatte, 3.036×1.952",
+        "12 GB, bateria de até 10.400 mAh",
+        "USB-C 3.1 com DP 1.2"
+      ],
+      "cons": [
+        "Mercado brasileiro não confirmado",
+        "Preço e processador n/i",
+        "Conteúdo da caixa difere entre UE e outros mercados"
+      ],
+      "caveat": "Separado como Global. O processador não foi publicado na ficha consultada.",
+      "sourceUrls": [
+        "https://consumer.huawei.com/en/tablets/matepad-pro-12/specs/"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "id": "xiaomi-pad-7",
+      "brand": "Xiaomi",
+      "model": "Pad 7",
+      "market": "Global",
+      "marketScope": "Global; venda no Brasil não confirmada",
+      "sizeIn": 11.2,
+      "sizeClass": "11–12 pol.",
+      "aspectRatio": "3:2",
+      "panel": "IPS LCD",
+      "refreshHz": 144,
+      "os": "Xiaomi HyperOS 2",
+      "chip": "Snapdragon 7+ Gen 3",
+      "chipTags": [
+        "Snapdragon 7+ Gen 3",
+        "4 nm",
+        "Adreno",
+        "8-core"
+      ],
+      "ram": "8/12 GB LPDDR5X",
+      "storageGb": [
+        128,
+        256
+      ],
+      "expandable": "Não",
+      "stylus": "Compatible pen; 240 Hz com caneta",
+      "keyboard": "Xiaomi Focus Keyboard (separado/regional)",
+      "cellular": "Não informado; ficha cobre Wi-Fi",
+      "weightG": 500,
+      "batteryMah": 8850,
+      "batteryWh": null,
+      "batteryLabel": "8.850 mAh",
+      "charging": "Turbo 45 W; carregador de 45 W separado",
+      "flagship": false,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "n_i",
+      "priceLabel": "Preço global n/i; não convertido",
+      "priceDate": "2026-11-29",
+      "highlight": "3.2K 144 Hz e 500 g",
+      "pros": [
+        "3.2K 144 Hz, Dolby Vision e 800 nits",
+        "LPDDR5X + UFS 4.0 (UFS 3.1 na versão 128 GB)",
+        "USB 3.2 Gen 1 e Wi-Fi 6E"
+      ],
+      "cons": [
+        "Sem preço ou oferta confirmada",
+        "Carregador e cabo USB 3.2 precisam de atenção",
+        "Venda e variantes brasileiras não confirmadas"
+      ],
+      "caveat": "Mercado Global. Configurações, Wi-Fi e pacote variam por região.",
+      "sourceUrls": [
+        "https://www.mi.com/global/product/xiaomi-pad-7/specs/"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "id": "xiaomi-pad-7-pro",
+      "brand": "Xiaomi",
+      "model": "Pad 7 Pro",
+      "market": "Global",
+      "marketScope": "Global; venda no Brasil não confirmada",
+      "sizeIn": 11.2,
+      "sizeClass": "11–12 pol.",
+      "aspectRatio": "3:2",
+      "panel": "IPS LCD",
+      "refreshHz": 144,
+      "os": "Xiaomi HyperOS 2",
+      "chip": "Snapdragon 8s Gen 3",
+      "chipTags": [
+        "Snapdragon 8s Gen 3",
+        "4 nm",
+        "Adreno",
+        "Qualcomm AI"
+      ],
+      "ram": "8/12 GB LPDDR5X",
+      "storageGb": [
+        128,
+        256,
+        512
+      ],
+      "expandable": "Não",
+      "stylus": "Compatible pen; 240 Hz com caneta",
+      "keyboard": "Xiaomi Focus Keyboard (separado/regional)",
+      "cellular": "Não informado; ficha cobre Wi-Fi",
+      "weightG": 500,
+      "batteryMah": 8850,
+      "batteryWh": null,
+      "batteryLabel": "8.850 mAh",
+      "charging": "HyperCharge 67 W",
+      "flagship": true,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "n_i",
+      "priceLabel": "Preço global n/i; não convertido",
+      "priceDate": "2026-11-29",
+      "highlight": "Snapdragon 8s Gen 3 e carga de 67 W",
+      "pros": [
+        "Snapdragon 8s Gen 3 e Wi-Fi 7",
+        "Tela 3.2K a 144 Hz",
+        "67 W e USB 3.2"
+      ],
+      "cons": [
+        "Sem oferta global capturada",
+        "Carregador pode ser vendido separado",
+        "Venda brasileira não confirmada"
+      ],
+      "caveat": "Mercado Global; a disponibilidade, adaptador e recursos Wi-Fi variam por região.",
+      "sourceUrls": [
+        "https://www.mi.com/global/product/xiaomi-pad-7-pro/specs/"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "id": "redmi-pad-2",
+      "brand": "Redmi",
+      "model": "Pad 2",
+      "market": "Global",
+      "marketScope": "Global; venda no Brasil não confirmada",
+      "sizeIn": 11,
+      "sizeClass": "11 pol.",
+      "aspectRatio": "16:10",
+      "panel": "IPS LCD",
+      "refreshHz": 90,
+      "os": "Xiaomi HyperOS 2",
+      "chip": "MediaTek Helio G100-Ultra",
+      "chipTags": [
+        "MediaTek",
+        "Helio G100-Ultra",
+        "6 nm",
+        "Mali-G57"
+      ],
+      "ram": "4/6/8 GB",
+      "storageGb": [
+        128,
+        256
+      ],
+      "expandable": "Até 2 TB",
+      "stylus": "Caneta com 240 Hz de amostragem (acessório)",
+      "keyboard": "n/i",
+      "cellular": "Não informado; ficha cobre Wi-Fi",
+      "weightG": 510,
+      "batteryMah": 9000,
+      "batteryWh": null,
+      "batteryLabel": "9.000 mAh",
+      "charging": "18 W; adaptador de 15 W na caixa segundo ficha",
+      "flagship": false,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "n_i",
+      "priceLabel": "Preço global n/i; não convertido",
+      "priceDate": "2026-11-29",
+      "highlight": "9.000 mAh e microSD até 2 TB",
+      "pros": [
+        "9.000 mAh e expansão até 2 TB",
+        "Tela 2560×1600 a 90 Hz",
+        "Configurações até 8/256 GB"
+      ],
+      "cons": [
+        "Carga de 18 W",
+        "Câmeras de 8 MP e 5 MP",
+        "Mercado Brasil não confirmado"
+      ],
+      "caveat": "Mercado Global. O pacote pode variar por região; cartão microSD é vendido separadamente.",
+      "sourceUrls": [
+        "https://www.mi.com/global/product/redmi-pad-2/specs/"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "id": "redmi-pad-se",
+      "brand": "Redmi",
+      "model": "Pad SE",
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeIn": 11,
+      "sizeClass": "11 pol.",
+      "aspectRatio": "5:3",
+      "panel": "LCD",
+      "refreshHz": 90,
+      "os": "MIUI Pad 14 baseado em Android 13",
+      "chip": "Snapdragon 680",
+      "chipTags": [
+        "Snapdragon 680",
+        "6 nm",
+        "8-core"
+      ],
+      "ram": "4/6/8 GB",
+      "storageGb": [
+        128
+      ],
+      "expandable": "Até 1 TB",
+      "stylus": "n/i",
+      "keyboard": "n/i",
+      "cellular": "Não",
+      "weightG": 478,
+      "batteryMah": 8000,
+      "batteryWh": null,
+      "batteryLabel": "8.000 mAh",
+      "charging": "10 W",
+      "flagship": false,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "BRL",
+      "priceLabel": "Preço n/i; oferta ativa não confirmada",
+      "priceDate": "2026-11-29",
+      "highlight": "Entrada com 90 Hz e quatro alto-falantes",
+      "pros": [
+        "Tela FHD+ de 90 Hz",
+        "478 g e quatro alto-falantes",
+        "Expansão até 1 TB"
+      ],
+      "cons": [
+        "Snapdragon 680 de entrada",
+        "Carga de 10 W e LCD de 400 nits",
+        "Página de produto sem preço/estoque"
+      ],
+      "caveat": "Página oficial brasileira confirma o produto, mas não forneceu preço ou condição comercial consultável.",
+      "sourceUrls": [
+        "https://www.mi.com/br/product/redmi-pad-se/",
+        "https://www.mi.com/global/product/redmi-pad-se/specs/"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "id": "oneplus-pad-3",
+      "brand": "OnePlus",
+      "model": "Pad 3",
+      "market": "Global",
+      "marketScope": "Global; venda oficial no Brasil não confirmada",
+      "sizeIn": 13.2,
+      "sizeClass": "13 pol.",
+      "aspectRatio": "aprox. 7:5",
+      "panel": "LCD 3.4K 12-bit",
+      "refreshHz": 144,
+      "os": "OxygenOS (Android)",
+      "chip": "Snapdragon 8 Elite",
+      "chipTags": [
+        "Snapdragon 8 Elite",
+        "flagship",
+        "Android"
+      ],
+      "ram": "n/i",
+      "storageGb": null,
+      "expandable": "n/i",
+      "stylus": "OnePlus Stylo 2 (opcional)",
+      "keyboard": "OnePlus Smart Keyboard (opcional)",
+      "cellular": "n/i",
+      "weightG": null,
+      "batteryMah": 12140,
+      "batteryWh": null,
+      "batteryLabel": "12.140 mAh",
+      "charging": "n/i",
+      "flagship": true,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "n_i",
+      "priceLabel": "Preço global n/i; não convertido",
+      "priceDate": "2026-11-29",
+      "highlight": "13,2 pol., 3.4K, 144 Hz e Snapdragon 8 Elite",
+      "pros": [
+        "Snapdragon 8 Elite e tela 3.4K 144 Hz",
+        "Bateria de 12.140 mAh",
+        "Smart Keyboard e Stylo 2"
+      ],
+      "cons": [
+        "Venda oficial brasileira não confirmada",
+        "RAM, armazenamento, peso e carga n/i",
+        "Sem oferta corrente registrada"
+      ],
+      "caveat": "A OnePlus anunciou retirada gradual do site comercial dos EUA em 2026; a ficha permanece referência de produto global, não oferta.",
+      "sourceUrls": [
+        "https://www.oneplus.com/global/oneplus-pad-3"
+      ],
+      "offers": [],
+      "confidence": "alta"
+    },
+    {
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeClass": "11–12 pol.",
+      "aspectRatio": "n/i",
+      "panel": "n/i",
+      "refreshHz": null,
+      "os": "Android / One UI",
+      "chip": "n/i",
+      "chipTags": [
+        "chip não publicado no recorte consultado"
+      ],
+      "ram": "6 GB",
+      "storageGb": [
+        128
+      ],
+      "expandable": "n/i",
+      "stylus": "S Pen incluída",
+      "keyboard": "Capa Smartbook Cover incluída; teclado dedicado n/i",
+      "cellular": "Versão Wi-Fi consultada; variante 5G exibida",
+      "weightG": null,
+      "batteryMah": 8000,
+      "batteryWh": null,
+      "batteryLabel": "8.000 mAh",
+      "charging": "n/i",
+      "flagship": false,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "BRL",
+      "priceLabel": "Preço n/i; oferta ativa não confirmada",
+      "priceDate": "2026-11-29",
+      "offers": [],
+      "confidence": "alta",
+      "id": "samsung-galaxy-tab-s10-lite",
+      "brand": "Samsung",
+      "model": "Galaxy Tab S10 Lite Wi-Fi",
+      "sizeIn": 10.9,
+      "highlight": "Tela 10,9 pol.; 6/128 GB, S Pen e capa",
+      "pros": [
+        "Tela de 10,9 pol. declarada pela Samsung Shop",
+        "Bateria de 8.000 mAh",
+        "S Pen e Smartbook Cover incluídas"
+      ],
+      "cons": [
+        "Preço dinâmico não estava legível no recorte público",
+        "Chip, painel e taxa de atualização não publicados no recorte",
+        "Condicionais de cupom/parcela não confirmados"
+      ],
+      "caveat": "Canal Samsung Shop público separado. O recorte da listagem mostrava -31%, mas não exibiu o preço final, portanto nenhum preço ou oferta foi inventada. Samsung VIP não foi consultada sem login.",
+      "sourceUrls": [
+        "https://shop.samsung.com/br/tablets",
+        "https://shop.samsung.com/br/galaxy-tab-s10-lite-wifi/p"
+      ],
+      "salesChannels": [
+        {
+          "id": "samsung-shop",
+          "label": "Samsung Shop",
+          "access": "public",
+          "available": false,
+          "pricePublished": false,
+          "note": "Produto e SKU publicados; preço final não foi confirmado no HTML consultado."
+        },
+        {
+          "id": "samsung-vip",
+          "label": "Samsung VIP",
+          "access": "login-required",
+          "available": null,
+          "pricePublished": false,
+          "note": "Não consultado: exige login; sem estimativa ou reutilização de preço do canal público."
+        }
+      ]
+    },
+    {
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeClass": "13 pol.",
+      "aspectRatio": "n/i",
+      "panel": "n/i",
+      "refreshHz": null,
+      "os": "Android / One UI",
+      "chip": "MediaTek Dimensity 9500",
+      "chipTags": [
+        "MediaTek Dimensity 9500"
+      ],
+      "ram": "n/i",
+      "storageGb": [
+        512
+      ],
+      "expandable": "n/i",
+      "stylus": "S Pen incluída",
+      "keyboard": "Book Cover Keyboard (opcional, kit não confirmado)",
+      "cellular": "Wi-Fi consultado",
+      "weightG": 553,
+      "batteryMah": null,
+      "batteryWh": null,
+      "batteryLabel": "Até 21 horas; capacidade mAh n/i",
+      "charging": "n/i",
+      "flagship": true,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "BRL",
+      "priceLabel": "Preço n/i; oferta ativa não confirmada",
+      "priceDate": "2026-11-29",
+      "offers": [],
+      "confidence": "alta",
+      "id": "samsung-galaxy-tab-s12-plus",
+      "brand": "Samsung",
+      "model": "Galaxy Tab S12+",
+      "sizeIn": 12.6,
+      "highlight": "12,6 pol., 5,3 mm, 553 g e S Pen",
+      "pros": [
+        "Tela de 12,6 pol. e 553 g",
+        "S Pen inclusa; classificação IP68 declarada",
+        "Até 21 horas de bateria"
+      ],
+      "cons": [
+        "Página oficial marcou o SKU como indisponível",
+        "Preço, painel e taxa de atualização n/i",
+        "Bateria em mAh e RAM n/i"
+      ],
+      "caveat": "SKU SM-X840NZAHZTO, 512 GB Wi-Fi, marcado indisponível. Preço Samsung VIP não foi consultado sem login.",
+      "sourceUrls": [
+        "https://www.samsung.com/br/tablets/galaxy-tab-s/galaxy-tab-s12-plus-gray-512gb-sm-x840nzahzto/"
+      ],
+      "salesChannels": [
+        {
+          "id": "samsung-shop",
+          "label": "Samsung Shop",
+          "access": "public",
+          "available": false,
+          "pricePublished": false,
+          "note": "Produto público consta como indisponível; preço não publicado."
+        },
+        {
+          "id": "samsung-vip",
+          "label": "Samsung VIP",
+          "access": "login-required",
+          "available": null,
+          "pricePublished": false,
+          "note": "Não consultado sem login."
+        }
+      ]
+    },
+    {
+      "market": "Brasil",
+      "marketScope": "Brasil",
+      "sizeClass": "14 pol.+",
+      "aspectRatio": "n/i",
+      "panel": "n/i",
+      "refreshHz": null,
+      "os": "Android / One UI",
+      "chip": "MediaTek Dimensity 9500",
+      "chipTags": [
+        "MediaTek Dimensity 9500"
+      ],
+      "ram": "n/i",
+      "storageGb": [
+        512
+      ],
+      "expandable": "n/i",
+      "stylus": "S Pen incluída",
+      "keyboard": "Book Cover Keyboard (kit pode ser incluído por SKU; confirmar)",
+      "cellular": "Wi-Fi consultado",
+      "weightG": 692,
+      "batteryMah": 11600,
+      "batteryWh": null,
+      "batteryLabel": "11.600 mAh; até 23 horas",
+      "charging": "n/i",
+      "flagship": true,
+      "available": false,
+      "bestPrice": null,
+      "priceCurrency": "BRL",
+      "priceLabel": "Preço n/i; oferta ativa não confirmada",
+      "priceDate": "2026-11-29",
+      "offers": [],
+      "confidence": "alta",
+      "id": "samsung-galaxy-tab-s12-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy Tab S12 Ultra",
+      "sizeIn": 14.6,
+      "highlight": "14,6 pol., 11.600 mAh e S Pen inclusa",
+      "pros": [
+        "Maior tela Galaxy Tab: 14,6 pol.",
+        "Bateria de 11.600 mAh e até 23 horas",
+        "692 g, 5,1 mm, IP68 e S Pen inclusa"
+      ],
+      "cons": [
+        "Página oficial marcou o SKU como indisponível",
+        "Preço, RAM, painel e Hz n/i",
+        "Samsung VIP exige login e não foi lida"
+      ],
+      "caveat": "SKU SM-X940NZAHZTO, 512 GB Wi-Fi, marcado indisponível. O canal Samsung VIP não foi acessado; sem inferência de preço ou elegibilidade.",
+      "sourceUrls": [
+        "https://www.samsung.com/br/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-gray-512gb-sm-x940nzahzto/"
+      ],
+      "salesChannels": [
+        {
+          "id": "samsung-shop",
+          "label": "Samsung Shop",
+          "access": "public",
+          "available": false,
+          "pricePublished": false,
+          "note": "Produto público consta como indisponível; preço não publicado."
+        },
+        {
+          "id": "samsung-vip",
+          "label": "Samsung VIP",
+          "access": "login-required",
+          "available": null,
+          "pricePublished": false,
+          "note": "Não consultado sem login."
+        }
+      ]
+    }
+  ]
+}

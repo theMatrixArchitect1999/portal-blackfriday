@@ -8,19 +8,27 @@ administrativo.
 
 - `fontes-atualizacao.json`: manifesto versionado com 166 produtos, ofertas, URLs, datas,
   finalidade da coleta e estratégia planejada.
+- `fontes-atualizacao-v2.json`: contrato v2 normalizado com providers, canais, fontes,
+  produtos, ofertas, reviews, assets e execuções; preparado para validação recorrente.
+- `canais-samsung.json`: Samsung Shop e Samsung VIP separados, incluindo login,
+  estado da sessão e evidências do que funciona público ou autenticado.
 - `sincronizar-dados.mjs`: sincroniza cada `dados.json` com o JSON embutido da página,
   preservando o funcionamento offline.
 
 ## Fluxo atual por prompt
 
 1. Informar a categoria ou os modelos desejados.
-2. Ler o manifesto e restringir a coleta às fontes habilitadas ou indicadas.
+2. Ler o manifesto v2 e restringir a coleta às fontes habilitadas ou indicadas.
 3. Validar página, login/captcha e região Brasil.
 4. Coletar apenas ficha, preço e disponibilidade visíveis.
 5. Classificar `sellerType` e `condition`; usar `n_i` quando não houver confirmação.
 6. Atualizar `dados.json` e o JSON embutido em `index.html`.
 7. Executar `node admin/sincronizar-dados.mjs`.
 8. Validar dados, JavaScript, filtros, modal e layout móvel antes de publicar.
+
+O v2 permanece desabilitado como crawler. Nenhum adapter, selector ou execução automática
+deve ser habilitado antes de validar o lote completo, seus fixtures, login/captcha e direitos
+de imagem.
 
 ## Preparação para o portal admin
 

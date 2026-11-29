@@ -7727,6 +7727,407 @@
           "n_i"
         ]
       }
+    },
+    {
+      "slug": "celulares",
+      "path": "categorias/celulares/",
+      "dataPath": "categorias/celulares/dados.json",
+      "pagePath": "categorias/celulares/index.html",
+      "asOf": "2026-11-29",
+      "catalogSources": [
+        {
+          "name": "Apple — iPhone 18 Pro Max",
+          "url": "https://www.apple.com/br/iphone-18-pro/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Apple — iPhone Duo",
+          "url": "https://www.apple.com/br/iphone-duo/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Apple — iPhone Air",
+          "url": "https://www.apple.com/br/iphone-air/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Samsung — Galaxy S26 Ultra",
+          "url": "https://www.samsung.com/br/smartphones/galaxy-s26-ultra/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Samsung — Galaxy Z Fold8",
+          "url": "https://www.samsung.com/br/smartphones/galaxy-z-fold8/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Samsung — Galaxy Z Fold8 Ultra",
+          "url": "https://www.samsung.com/br/smartphones/galaxy-z-fold8-ultra/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Samsung — Galaxy Z Flip8",
+          "url": "https://www.samsung.com/br/smartphones/galaxy-z-flip8/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Huawei — Mate X7",
+          "url": "https://consumer.huawei.com/en/phones/mate-x7/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Huawei — nova 16s Pro",
+          "url": "https://consumer.huawei.com/en/phones/nova16s-pro/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Oppo — Find N6",
+          "url": "https://www.oppo.com/en/smartphones/series-find-n/find-n6/specs/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Honor — Magic V5",
+          "url": "https://www.honor.com/global/phones/honor-magic-v5/",
+          "accessed": "2026-11-29",
+          "role": "especificações oficiais / evidência de mercado"
+        },
+        {
+          "name": "Samsung VIP — canal autenticado",
+          "url": null,
+          "accessed": "2026-11-29",
+          "role": "canal separado; preço e elegibilidade não coletados sem sessão autenticada"
+        }
+      ],
+      "models": [
+        {
+          "id": "iphone-18-pro",
+          "brand": "Apple",
+          "model": "iPhone 18 Pro",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-1-1",
+              "url": "https://www.apple.com/br/shop/buy-iphone/iphone-18-pro",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "price",
+                "availability"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        },
+        {
+          "id": "iphone-18-pro-max",
+          "brand": "Apple",
+          "model": "iPhone 18 Pro Max",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-2-1",
+              "url": "https://www.apple.com/br/shop/buy-iphone/iphone-18-pro",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "price",
+                "availability"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        },
+        {
+          "id": "iphone-duo",
+          "brand": "Apple",
+          "model": "iPhone Duo",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-3-1",
+              "url": "https://www.apple.com/br/shop/buy-iphone/iphone-duo",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "price",
+                "availability"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        },
+        {
+          "id": "iphone-air",
+          "brand": "Apple",
+          "model": "iPhone Air",
+          "flagship": false,
+          "sources": [
+            {
+              "id": "source-4-1",
+              "url": "https://www.apple.com/br/iphone-air/",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "market"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        },
+        {
+          "id": "galaxy-s26-ultra",
+          "brand": "Samsung",
+          "model": "Galaxy S26 Ultra",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-5-1",
+              "url": "https://shop.samsung.com/br/galaxy-s26-ultra/p",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "price",
+                "availability"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar.",
+              "channel": "Samsung Shop"
+            }
+          ]
+        },
+        {
+          "id": "galaxy-z-fold8",
+          "brand": "Samsung",
+          "model": "Galaxy Z Fold8",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-6-1",
+              "url": "https://shop.samsung.com/br/galaxy-z-fold8/p",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "price",
+                "availability"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar.",
+              "channel": "Samsung Shop"
+            }
+          ]
+        },
+        {
+          "id": "galaxy-z-fold8-ultra",
+          "brand": "Samsung",
+          "model": "Galaxy Z Fold8 Ultra",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-7-1",
+              "url": "https://shop.samsung.com/br/galaxy-z-fold8-ultra/p",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "price",
+                "availability"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar.",
+              "channel": "Samsung Shop"
+            }
+          ]
+        },
+        {
+          "id": "galaxy-z-flip8",
+          "brand": "Samsung",
+          "model": "Galaxy Z Flip8",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-8-1",
+              "url": "https://shop.samsung.com/br/galaxy-z-flip8/p",
+              "type": "store_or_manufacturer",
+              "purpose": [
+                "specification",
+                "price",
+                "availability"
+              ],
+              "sellerType": "empresa",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar.",
+              "channel": "Samsung Shop"
+            }
+          ]
+        },
+        {
+          "id": "huawei-mate-x7",
+          "brand": "Huawei",
+          "model": "Mate X7",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-9-1",
+              "url": "https://consumer.huawei.com/en/phones/mate-x7/specs/",
+              "type": "manufacturer",
+              "purpose": [
+                "specification",
+                "market"
+              ],
+              "sellerType": "fabricante",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        },
+        {
+          "id": "huawei-nova-16s-pro",
+          "brand": "Huawei",
+          "model": "nova 16s Pro",
+          "flagship": false,
+          "sources": [
+            {
+              "id": "source-10-1",
+              "url": "https://consumer.huawei.com/en/phones/nova16s-pro/specs/",
+              "type": "manufacturer",
+              "purpose": [
+                "specification",
+                "market"
+              ],
+              "sellerType": "fabricante",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        },
+        {
+          "id": "oppo-find-n6",
+          "brand": "Oppo",
+          "model": "Find N6",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-11-1",
+              "url": "https://www.oppo.com/en/smartphones/series-find-n/find-n6/specs/",
+              "type": "manufacturer",
+              "purpose": [
+                "specification",
+                "market"
+              ],
+              "sellerType": "fabricante",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        },
+        {
+          "id": "honor-magic-v5",
+          "brand": "Honor",
+          "model": "Magic V5",
+          "flagship": true,
+          "sources": [
+            {
+              "id": "source-12-1",
+              "url": "https://www.honor.com/global/phones/honor-magic-v5/",
+              "type": "manufacturer",
+              "purpose": [
+                "specification",
+                "market"
+              ],
+              "sellerType": "fabricante",
+              "condition": "novo",
+              "accessed": "2026-11-29",
+              "strategy": "manual-browser-then-parser",
+              "enabled": false,
+              "selectors": null,
+              "runtimeNotes": "Atualização por prompt. Confirmar país/SKU, vendedor, condição, preço, GMS, importação e garantia local antes de publicar."
+            }
+          ]
+        }
+      ],
+      "updatedAt": "2026-11-29T11:41:00-03:00",
+      "updatedAtLabel": "29/11/2026 às 11:41 (Brasília)",
+      "timeZone": "America/Sao_Paulo",
+      "channels": [
+        {
+          "id": "samsung-shop",
+          "label": "Samsung Shop",
+          "access": "public",
+          "priceStatus": "pesquisado quando há oferta",
+          "url": "https://shop.samsung.com/br"
+        },
+        {
+          "id": "samsung-vip",
+          "label": "Samsung VIP",
+          "access": "login-required",
+          "priceStatus": "não consultado; preços e elegibilidade n/i sem sessão autenticada",
+          "url": null
+        }
+      ]
     }
   ]
 }
