@@ -87,6 +87,23 @@
         "evidence": "Screenshot compartilhado pelo usuário da área autenticada Assinaturas > Ativas; status do plano exibido como Ativa e os benefícios marcados como disponíveis.",
         "nextAction": "Abrir a oferta/SKU autenticada ou compartilhar a URL da página de detalhes para validar preço, elegibilidade e cupom no carrinho."
       }
+    },
+    {
+      "observedAt": "2026-11-29T14:19:00-03:00",
+      "context": "Samsung VIP — Monitores",
+      "withoutLogin": {
+        "catalog": "not-available",
+        "prices": "not-available"
+      },
+      "withLoginEvidenceSharedByUser": {
+        "result": "catalog-confirmed",
+        "sourceUrl": "https://vip.samsung.com.br/monitores?initialMap=c&initialQuery=monitores&map=category-1,category-2,category-2&page=4&query=/monitores/monitor-4k/odyssey&sc=77&searchState",
+        "unitProductsImported": 4,
+        "bundlesImported": 4,
+        "couponApplied": false,
+        "couponRequiresCart": true,
+        "notes": "Text content supplied from authenticated page. Prices and installments recorded; SKU, stock, freight and coupon eligibility remain pending."
+      }
     }
   ]
 }

@@ -29,6 +29,8 @@
 - Stub de acesso registra catálogo, preço, cupom, login, sessão, bloqueio e diferença antes/depois do login.
 - Sincronizador valida o lote inteiro antes de gravar e escapa JSON incorporado.
 - Contrato de fontes v2 criado com providers, canais, fontes, produtos, ofertas, reviews, assets e execuções.
+- Samsung VIP monitor: 4 produtos de 32" e 4 combos catalogados; cupom depende de validação por SKU no carrinho.
+- Preços unitários e combos permanecem separados para não distorcer o comparativo.
 
 ## Backlog de próximas versões
 
