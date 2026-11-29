@@ -138,12 +138,12 @@
       "osGroup": "Titan OS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_274116?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/65PUG8100_78",
+        "label": "Foto oficial Philips (philips.com.br) — 65PUG8100",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -252,12 +252,12 @@
       "osGroup": "Titan OS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_472556?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/65PQG7811_78",
+        "label": "Foto oficial Philips (philips.com.br) — 65PQG7811",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -366,12 +366,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/157388/65p8k.jpg?v=639245665029800000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p8k-wifi-bluetooth-google-tv-144hz-hdr10--dolby-atmos-vision-65p8k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65P8K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -480,12 +480,12 @@
       "osGroup": "VIDAA",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://hisense.com.br/wp-content/uploads/2026/03/destaqueq6q.png",
+        "source": "https://www.hisense.com.br/tvs/qled-q6q/",
+        "label": "Imagem oficial Hisense da série QLED Q6Q — página oficial (hisense.com.br) comprova a versão 65″ da série; modelo 65Q6QV",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -594,12 +594,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/156966/33369-1.jpg?v=639214635697530000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10--65t6c-33369/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65T6C",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -711,12 +711,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un65u8000hgxzd/gallery/br-uhd-u8000h-595915-un65u8000hgxzd-554195843?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-65-inch-crystal-uhd-4k-smart-tv-un65u8000hgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — U8000H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -825,12 +825,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157004/33308_antigo1.jpg?v=639219854055600000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-65p7l-33308/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65P7L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -939,12 +939,12 @@
       "osGroup": "n/i",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/1-16.png",
+        "source": "https://www.hisense.com.br/tv/tvs-uhd-a6n/",
+        "label": "Imagem oficial Hisense da série UHD A6N — página oficial (hisense.com.br) comprova a versão 65″ da série; modelo 65A6NV",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1053,12 +1053,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/nano-4k-uhd/nu85/gp1/gallery/galeria-nu850/1-2010-tv-nu850.png",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nu850bpsa/",
+        "label": "Foto oficial LG (lg.com/br) — 65NU850BPSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1167,12 +1167,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned80/gp1/gallery/75-qned80/gallery/imagens-galeria-v2/1-2010-tv-qned70.png",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70bsa/",
+        "label": "Foto oficial LG (lg.com/br) — 65QNED70BSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1284,12 +1284,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un65m75hagxzd/gallery/br-mini-led-m70h-un65m75hagxzd-554171883?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/mini-led-tv/m75h-65-inch-4k-smart-tv-un65m75hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — M75H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1398,12 +1398,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned80/gp1/gallery/75-qned80/gallery/imagens-galeria-v2/gsb-450.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned80bsg/",
+        "label": "Foto oficial LG (lg.com/br) — 65QNED80BSG",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1512,12 +1512,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/08/QD68SG_1-1024x768.png",
+        "source": "https://www.hisense.com.br/tv/qd68sg/",
+        "label": "Imagem oficial Hisense da série QD68SG — página oficial (hisense.com.br) comprova a versão 65″ da série; modelo 65QD68SG",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1626,12 +1626,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/tv/qned73/65qned73asa/450-basic-65QNED73ASA.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned73asa/",
+        "label": "Foto oficial LG (lg.com/br) — 65QNED73ASA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1740,12 +1740,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157136/32047_antigo1.jpg?v=639220703484800000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p7k-wifi-bluetooth-google-tv-hdr10-dolby-atmos-dolby-vision-65p7k-32047/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65P7K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1854,12 +1854,12 @@
       "osGroup": "VIDAA",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/1-22.png",
+        "source": "https://www.hisense.com.br/tv/tvs-mini-led-u6q/",
+        "label": "Imagem oficial Hisense da série Mini-LED U6Q — página oficial (hisense.com.br) comprova a versão 65″ da série; modelo 65U6QV",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -1969,12 +1969,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157031/33282_antigo1.jpg?v=639220640269700000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-mini-led-4k-a400m-wifi-bluetooth-google-tv-hdr10--144-hz-vrr-65a400m-33282/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65A400M",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2083,12 +2083,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157099/32055_antigo1.jpg?v=639220698635500000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-mini-led-4k-c6k-wifi-bluetooth-google-tv-4-hdmi-144hz-hdr10-65c6k-32055/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65C6K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2197,12 +2197,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/157452/33765-1.jpg?v=639270190896700000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p8ls-wifi-bluetooth-google-tv-hdr10--120-hz-dlg-vrr-65p8ls/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65P8LS",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2311,12 +2311,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/157040/32141_antigo1.jpg?v=639220641339500000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-mini-led-4k-c7k-wifi-bluetooth-google-tv-4-hdmi-144hz-hdr10-65c7k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65C7K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2425,12 +2425,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_273882?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/65PUG8808_78",
+        "label": "Foto oficial Philips (philips.com.br) — 65PUG8808",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2539,12 +2539,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_280457?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/65PML9118_78",
+        "label": "Foto oficial Philips (philips.com.br) — 65PML9118",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2653,12 +2653,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/156930/33490-1.jpg?v=639220500815370000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10--144-hz-65q7dpro-33490/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65Q7D",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2767,12 +2767,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/mini-rgb-evo/mrgb85/gp1/gallery/galeria-v2/450-baisc-mrgb85bsc.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/65mrgb85bsc/",
+        "label": "Foto oficial LG (lg.com/br) — 65MRGB85BSC",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2881,12 +2881,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/156910/33477-1.jpg?v=639221542510600000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-sqd-mini-led-4k-c7l-wifi-bluetooth-google-tv-hdr10--ultra-slim-65c7l/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65C7L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -2998,12 +2998,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn65qn70hagxzd/gallery/br-qled-tv-qn65qn70hagxzd-----neo-qled-qn--h--k-samsung-vision-ai-smart-tv--------black-554600354?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/qn70h-65-inch-neo-qled-4k-mini-led-smart-tv-qn65qn70hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN70H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3112,12 +3112,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/tv/update/OLED65B6ESA-450.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/oled/oled65b6esa/",
+        "label": "Foto oficial LG (lg.com/br) — OLED65B6ESA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3226,12 +3226,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/oled/b6/gp1/gallery/65-b6/galeria-v2/450-basic-oledb6psa.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/oled/oled65b6psa/",
+        "label": "Foto oficial LG (lg.com/br) — OLED65B6PSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3343,12 +3343,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn65s85haexzd/gallery/br-oled-tv-qn65s85haexzd-smart-tv-samsung-vision-ai-----oled--k-s--h--------graphite-554492555?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/oled-tv/s85h-65-inch-4k-smart-tv-qn65s85haexzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — S85H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3457,12 +3457,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/promocoes/2026/tv-av/oledc6/oled83c6/imagens-galeria-v2/1-baisc-450-oledc6psa.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65c6psa/",
+        "label": "Foto oficial LG (lg.com/br) — OLED65C6PSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3571,12 +3571,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/2025_ms_lg-com/tv/oled-evo/c5/gp1/gallery/c5/77-c5-a/gallery-new/BASIC.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65c5psa/",
+        "label": "Foto oficial LG (lg.com/br) — OLED65C5PSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3688,12 +3688,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/mrn65r85hagxzd/gallery/br-microrgb-r85h-mrn65r85hagxzd-554503766?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/micro-rgb/r85h-65-inch-4k-smart-tv-mrn65r85hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — R85H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3802,12 +3802,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/oled-evo/g6/gp1/gallery/65-g6/galeria-v2/450.jpg.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g6psa/",
+        "label": "Foto oficial LG (lg.com/br) — OLED65G6PSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -3916,12 +3916,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157185/33451-1.jpg?v=639221422409400000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-sqd-mini-led-4k-x11l-wifi-bluetooth-google-tv-hdr10--ultra-slim-85x11l-33451/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85X11L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4030,12 +4030,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157195/33452-1.jpg?v=639221436503400000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-98-polegadas-sqd-mini-led-4k-x11l-wifi-bluetooth-google-tv-hdr10--ultra-slim-98x11l-33452/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 98X11L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4147,12 +4147,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn65s95hagxzd/gallery/br-oled-s95h-qn65s95hagxzd-554283834?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/oled-tv/s95h-65-inch-4k-smart-tv-qn65s95hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN65S95HAGXZD",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4264,12 +4264,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn65s90fagxzd/gallery/br-oled-s90f-qn65s90fagxzd-548099568?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/oled-tv/s90f-65-inch-oled-4k-smart-tv-qn65s90fagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN65S90FAGXZD",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4378,12 +4378,12 @@
       "osGroup": "Google TV",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/155423/Smart-TV-TCL-65-Polegadas-QLED-Mini-LED-4K-C755-WiFi-Bluetooth-Google-TV-144Hz-VRR-HDR10--65C755.jpg?v=638977777319530000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-mini-led-4k-c755-wifi-bluetooth-google-tv-144hz-vrr-hdr10-65c755/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65C755",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4492,12 +4492,12 @@
       "osGroup": "Google TV",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/155948/C655_65-frente-bx-copiar.jpg?v=638985723448870000",
+        "source": "https://www.lojatcl.com.br/smart-tv-qled-65-google-tv-ultra-hd-4k-tcl-c655-comando-de-voz-hdr10-120hz-dlg-hdmi-2-1-bluetooth/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 65C655",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4606,12 +4606,12 @@
       "osGroup": "Google TV",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/destaqueu7q.png",
+        "source": "https://www.hisense.com.br/tvs/mini-led-u7q/",
+        "label": "Foto oficial Hisense (hisense.com.br) — 65U7Q",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4720,12 +4720,12 @@
       "osGroup": "VIDAA",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://hisense.com.br/wp-content/uploads/2026/03/destaqueq6q.png",
+        "source": "https://www.hisense.com.br/tvs/qled-q6q/",
+        "label": "Imagem oficial Hisense da série QLED Q6Q — página oficial (hisense.com.br) comprova a versão 75″ da série; modelo 75Q6QV",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4834,12 +4834,12 @@
       "osGroup": "VIDAA",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://hisense.com.br/wp-content/uploads/2026/03/destaqueq6q.png",
+        "source": "https://www.hisense.com.br/tvs/qled-q6q/",
+        "label": "Imagem oficial Hisense da série QLED Q6Q — página oficial (hisense.com.br) comprova a versão 75″ da série; modelo 75Q6QVV",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -4948,12 +4948,12 @@
       "osGroup": "VIDAA",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://hisense.com.br/wp-content/uploads/2026/03/destaqueq6q.png",
+        "source": "https://www.hisense.com.br/tvs/qled-q6q/",
+        "label": "Imagem oficial Hisense da série QLED Q6Q — página oficial (hisense.com.br) comprova a versão 85″ da série; modelo 85Q6QVV",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5062,12 +5062,12 @@
       "osGroup": "n/i",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/1-16.png",
+        "source": "https://www.hisense.com.br/tv/tvs-uhd-a6n/",
+        "label": "Imagem oficial Hisense da série UHD A6N — página oficial (hisense.com.br) comprova a versão 75″ da série; modelo 75A6NV",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5176,12 +5176,12 @@
       "osGroup": "n/i",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/09/U7ESG_7-1-1024x683.png",
+        "source": "https://www.hisense.com.br/tv/u7esg/",
+        "label": "Imagem oficial Hisense da série Mini-LED U7 (U7ESG) — página oficial (hisense.com.br) comprova a versão 75″ da série; modelo 75U7ESG",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5290,12 +5290,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/1-18.png",
+        "source": "https://www.hisense.com.br/tvs/qled-q7q/",
+        "label": "Imagem oficial Hisense da série QLED Q7Q — página oficial (hisense.com.br) comprova a versão 85″ da série; modelo 85Q7QG",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5404,12 +5404,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/destaqueu7pro.png",
+        "source": "https://www.hisense.com.br/tvs/mini-led-u7-pro/",
+        "label": "Imagem oficial Hisense da série Mini-LED U7 Pro — página oficial (hisense.com.br) comprova a versão 75″ da série; modelo 75U7 Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5518,12 +5518,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/destaqueu7pro.png",
+        "source": "https://www.hisense.com.br/tvs/mini-led-u7-pro/",
+        "label": "Imagem oficial Hisense da série Mini-LED U7 Pro — página oficial (hisense.com.br) comprova a versão 85″ da série; modelo 85U7 Pro",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5632,12 +5632,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/product-image-2.png",
+        "source": "https://www.hisense.com.br/tvs/mini-led-u8n/",
+        "label": "Imagem oficial Hisense da série Mini-LED U8N — página oficial (hisense.com.br) comprova a versão 75″ da série; modelo 75U8N",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5746,12 +5746,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/03/product-image-2.png",
+        "source": "https://www.hisense.com.br/tvs/mini-led-u8n/",
+        "label": "Imagem oficial Hisense da série Mini-LED U8N — página oficial (hisense.com.br) comprova a versão 85″ da série; modelo 85U8N",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5860,12 +5860,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.hisense.com.br/wp-content/uploads/2026/06/image-2-1.jpg",
+        "source": "https://www.hisense.com.br/tv/tv-hisense-rgb-miniled-4k-ur9sg/",
+        "label": "Imagem oficial Hisense da série RGB MiniLED UR9 — página oficial (hisense.com.br) comprova a versão 85″ da série; modelo 85UR9SG",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -5978,12 +5978,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned80/gp1/gallery/75-qned80/gallery/imagens-galeria-v2/qned70-450.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned70bsa/",
+        "label": "Foto oficial LG (lg.com/br) — 75QNED70BSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -6096,12 +6096,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned80/gp1/gallery/75-qned80/gallery/imagens-galeria-v2/1-2010-tv-qned70.png",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/85qned70bsa/",
+        "label": "Foto oficial LG (lg.com/br) — 85QNED70BSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -6210,12 +6210,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/qned-evo/qned80/gp1/gallery/75-qned80/basic/450-basic-75QNED80BSG-v1.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned80bsg/",
+        "label": "Foto oficial LG (lg.com/br) — 75QNED80BSG",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -6328,12 +6328,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/nano-4k-uhd/nu85/gp1/gallery/galeria-nu855-v2/1-2010-tv-nu855.png",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/nanocell/75nu855bpsa/",
+        "label": "Foto oficial LG (lg.com/br) — 75NU855BPSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -6442,12 +6442,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/nano-4k-uhd/nu85/gp1/gallery/galeria-nu855-v2/1-2010-tv-nu855.png",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/nanocell/85nu855bpsa/",
+        "label": "Foto oficial LG (lg.com/br) — 85NU855BPSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -6564,8 +6564,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não listado no site oficial LG Brasil (sitemap lg.com/br verificado em 2026-11-29)"
       }
     },
     {
@@ -6678,12 +6679,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/mini-rgb-evo/mrgb85/gp1/gallery/galeria-v2/basic-v3-450-75mrgb85bsc.png",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/75mrgb85bsc/",
+        "label": "Foto oficial LG (lg.com/br) — 75MRGB85BSC",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -6792,12 +6793,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/br/ms/lgcom/2026/tv-audio-video/tv/mini-rgb-evo/mrgb85/gp1/gallery/galeria-v2/1-mrgb85bsc-2010x1334.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/86mrgb85bsc/",
+        "label": "Foto oficial LG (lg.com/br) — 86MRGB85BSC",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -6910,12 +6911,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/promocoes/2026/tv-av/oledc6/oled83c6/imagens-galeria-v2/1-baisc-450-oledc6psa.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled77c6psa/",
+        "label": "Foto oficial LG (lg.com/br) — OLED77C6PSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -7024,12 +7025,12 @@
       "osGroup": "webOS",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/promocoes/2026/tv-av/oledc6/oled83c6/imagens-galeria-v2/1-baisc-450-oledc6psa.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled83c6psa/",
+        "label": "Foto oficial LG (lg.com/br) — OLED83C6PSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -7138,12 +7139,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/2025_ms_lg-com/tv/qned/qned82/gp1/gallery/86-qned82-a/gallery-new/basic.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned82asg/",
+        "label": "Foto oficial LG (lg.com/br) — 86QNED82ASG",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -7252,12 +7253,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/tv/qned73/86qned73asa/450-basic-86QNED73ASA.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned73asa/",
+        "label": "Foto oficial LG (lg.com/br) — 86QNED73ASA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -7366,12 +7367,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/tv/ua8550psa/86inch/450.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/86ua8550psa/",
+        "label": "Foto oficial LG (lg.com/br) — 86UA8550PSA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -7484,12 +7485,12 @@
       "osGroup": "webOS",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://www.lg.com/content/dam/channel/wcms/br/images/tv/ua8550psa/75inch/450.jpg",
+        "source": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/75ua8550psa/",
+        "label": "Foto oficial LG (lg.com/br) — 75UA85",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -7603,8 +7604,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "haier.com/br/tvs renderizado via JS, sem página estática do modelo; haier.com.br inacessível"
       }
     },
     {
@@ -7718,8 +7720,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "haier.com/br/tvs renderizado via JS, sem página estática do modelo; haier.com.br inacessível"
       }
     },
     {
@@ -7833,8 +7836,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "haier.com/br/tvs renderizado via JS, sem página estática do modelo; haier.com.br inacessível"
       }
     },
     {
@@ -7948,8 +7952,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Site oficial HQ não localizado/acessível; sem domínio oficial do fabricante"
       }
     },
     {
@@ -8063,8 +8068,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Site oficial HQ não localizado/acessível; sem domínio oficial do fabricante"
       }
     },
     {
@@ -8178,8 +8184,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Site oficial aiwa.com.br retorna 403 (bloqueio anti-bot); sem CDN oficial alternativa localizada"
       }
     },
     {
@@ -8293,8 +8300,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Site oficial aiwa.com.br retorna 403 (bloqueio anti-bot); sem CDN oficial alternativa localizada"
       }
     },
     {
@@ -8408,8 +8416,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Site oficial Tesla TV sem página BR do modelo localizada"
       }
     },
     {
@@ -8523,8 +8532,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não encontrado no catálogo oficial multilaser.com.br"
       }
     },
     {
@@ -8638,8 +8648,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo indeterminado (n/i); impossível buscar página oficial"
       }
     },
     {
@@ -8753,8 +8764,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Site oficial Vizzion (vizzion.com.br) inacessível; sem domínio oficial do fabricante localizado"
       }
     },
     {
@@ -8868,8 +8880,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo indeterminado (n/i); impossível buscar página oficial"
       }
     },
     {
@@ -8983,8 +8996,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não encontrado no catálogo oficial philco.com.br"
       }
     },
     {
@@ -9098,8 +9112,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Página oficial mi.com (br/global) não localizada para o modelo (404)"
       }
     },
     {
@@ -9213,8 +9228,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Página oficial mi.com (br/global) não localizada para o modelo (404)"
       }
     },
     {
@@ -9323,12 +9339,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_273882?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/75PUG8808_78",
+        "label": "Foto oficial Philips (philips.com.br) — 75PUG8808",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -9437,12 +9453,12 @@
       "osGroup": "n/i",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_263277?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/70PUG7406_78",
+        "label": "Foto oficial Philips (philips.com.br) — 70PUG7406",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -9551,12 +9567,12 @@
       "osGroup": "n/i",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_256651?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/70PUG7019_78",
+        "label": "Foto oficial Philips (philips.com.br) — 70PUG7019",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -9665,12 +9681,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_256651?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/75PUG7019_78",
+        "label": "Foto oficial Philips (philips.com.br) — 75PUG7019",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -9779,12 +9795,12 @@
       "osGroup": "n/i",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_483317?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/75PUG7231_78",
+        "label": "Foto oficial Philips (philips.com.br) — 75PUG7231",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -9893,12 +9909,12 @@
       "osGroup": "Titan OS",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_280883?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/75PUG8100_78",
+        "label": "Foto oficial Philips (philips.com.br) — 75PUG8100",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10007,12 +10023,12 @@
       "osGroup": "Titan OS",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_273896?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/75PUG8929_78",
+        "label": "Foto oficial Philips (philips.com.br) — 75PUG8929",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10121,12 +10137,12 @@
       "osGroup": "Google TV",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_280457?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/75PML9118_78",
+        "label": "Foto oficial Philips (philips.com.br) — 75PML9118",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10235,12 +10251,12 @@
       "osGroup": "Titan OS",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_472556?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/75PQG7811_78",
+        "label": "Foto oficial Philips (philips.com.br) — 75PQG7811",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10349,12 +10365,12 @@
       "osGroup": "Titan OS",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_472556?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/70PQG7811_78",
+        "label": "Foto oficial Philips (philips.com.br) — 70PQG7811",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10463,12 +10479,12 @@
       "osGroup": "n/i",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.philips.com/is/image/philipsconsumer/tpv_6292011?$png$&wid=1200&hei=630",
+        "source": "https://www.philips.com.br/c-p/70PUG7625_78",
+        "label": "Foto oficial Philips (philips.com.br) — 70PUG7625",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10584,12 +10600,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un70u8000hgxzd/gallery/br-uhd-u8000h-un70u8000hgxzd-553482146?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-70-inch-crystal-uhd-4k-smart-tv-un70u8000hgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN70U8000H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10705,12 +10721,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un75u8000hgxzd/gallery/br-uhd-u8000h-595915-un75u8000hgxzd-554195863?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-75-inch-crystal-uhd-4k-smart-tv-un75u8000hgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN75U8000H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10826,12 +10842,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un85u8000hgxzd/gallery/br-uhd-u8000h-595915-un85u8000hgxzd-554195883?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-85-inch-crystal-uhd-4k-smart-tv-un85u8000hgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN85U8000H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -10947,12 +10963,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un75m75hagxzd/gallery/br-mini-led-m70h-un75m75hagxzd-554171903?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/mini-led-tv/m75h-75-inch-4k-smart-tv-un75m75hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN75M75H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11064,12 +11080,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un85m75hagxzd/gallery/br-mini-led-m70h-un85m75hagxzd-554171923?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/mini-led-tv/m75h-85-inch-4k-smart-tv-un85m75hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN85M75H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11185,12 +11201,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn75qn70hagxzd/gallery/br-qled-tv-qn75qn70hagxzd-----neo-qled-qn--h--k-samsung-vision-ai-smart-tv--------black-554600411?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/qn70h-75-inch-neo-qled-4k-mini-led-smart-tv-qn75qn70hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN75QN70H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11302,12 +11318,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn85qn70hagxzd/gallery/br-qled-tv-qn85qn70hagxzd-----neo-qled-qn--h--k-samsung-vision-ai-smart-tv--------black-554600389?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/qn70h-85-inch-neo-qled-4k-mini-led-smart-tv-qn85qn70hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN85QN70H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11419,12 +11435,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/mrn75r85hagxzd/gallery/br-microrgb-r85h-mrn75r85hagxzd-554504096?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/micro-rgb/r85h-75-inch-4k-smart-tv-mrn75r85hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — MRN75R85H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11536,12 +11552,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/mrn85r95hagxzd/gallery/br-microrgb-r95h-mrn85r95hagxzd-554482524?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/micro-rgb/r95h-85-inch-4k-smart-tv-mrn85r95hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — MRN85R95H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11653,12 +11669,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn77s90hagxzd/gallery/br-oled-s90h-qn77s90hagxzd-554562118?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/oled-tv/s90h-77-inch-4k-smart-tv-qn77s90hagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN77S90H",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11771,12 +11787,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un75u8600fgxzd/gallery/br-uhd-u8500f-un75u8600fgxzd-546202871?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8600f-75-inch-crystal-uhd-4k-smart-tv-un75u8600fgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN75U8600F",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -11888,12 +11904,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un85u8600fgxzd/gallery/br-uhd-4k-tv-un85u8600fgxzd-front-black-546310042?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8500f-85-inch-crystal-uhd-4k-smart-tv-un85u8600fgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN85U8600F",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12005,12 +12021,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un70u8500fgxzd/gallery/br-uhd-u8500f-558565-un70u8500fgxzd-547920502?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8500f-70-inch-crystal-uhd-4k-smart-tv-un70u8500fgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN70U8500F",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12126,12 +12142,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un75u8100fgxzd/gallery/br-uhd-u8000f-un75u8100fgxzd-546074558?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000f-75-inch-crystal-uhd-4k-smart-tv-un75u8100fgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN75U8100F",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12243,12 +12259,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/un85u8100fgxzd/gallery/br-uhd-u8000f-544755-un85u8100fgxzd-547211782?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000f-85-inch-crystal-uhd-4k-smart-tv-un85u8100fgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — UN85U8100F",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12365,12 +12381,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn75q7faagxzd/gallery/br-qled-q7f-qn75q7faagxzd-546412975?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/q7f-75-inch-qled-4k-smart-tv-qn75q7faagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN75Q7FA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12483,12 +12499,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn85q7faagxzd/gallery/br-qled-q7f-qn85q7faagxzd-546413005?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/q7f-85-inch-qled-4k-smart-tv-qn85q7faagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN85Q7FA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12600,12 +12616,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn75qn70fagxzd/gallery/br-qled-qn70f-qn75qn70fagxzd-547892602?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/qn70f-75-inch-neo-qled-4k-mini-led-smart-tv-qn75qn70fagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN75QN70FA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12714,12 +12730,12 @@
       "osGroup": "Tizen",
       "status": "sem-preco",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn85qn70fagxzd/gallery/br-qled-qn70f-qn85qn70fagxzd-547892622?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/qn70f-85-inch-neo-qled-4k-mini-led-smart-tv-qn85qn70fagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN85QN70FA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12831,12 +12847,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn77s90fagxzd/gallery/br-oled-s90f-qn77s90fagxzd-548099588?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/oled-tv/s90f-77-inch-oled-4k-smart-tv-qn77s90fagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN77S90FA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -12948,12 +12964,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn75qn85fagxzd/gallery/br-qled-tv-qn75qn85fagxzd-front-black-548286132?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/q85f-75-inch-neo-qled-4k-mini-led-smart-tv-qn75qn85fagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN75QN85FA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13065,12 +13081,12 @@
       "osGroup": "Tizen",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn85qn85fagxzd/gallery/br-qled-tv-qn85qn85fagxzd-front-black-548286208?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/tvs/qled-tv/q85f-85-inch-neo-qled-4k-mini-led-smart-tv-qn85qn85fagxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN85QN85FA",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13180,12 +13196,12 @@
       "osGroup": "Tizen",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/qn75ls03hwgxzd/gallery/br-the-frame-ls03hw-qn75ls03hwgxzd-554221330?$1164_776_PNG$",
+        "source": "https://www.samsung.com/br/lifestyle-tvs/the-frame/ls03hw-75-inch-qn75ls03hwgxzd/",
+        "label": "Foto oficial Samsung (samsung.com/br) — QN75LS03HW",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13295,12 +13311,12 @@
       "osGroup": "Roku TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/157331/33496-1.jpg?v=639228428950470000",
+        "source": "https://www.lojatcl.com.br/smart-tv-semp-65-polegadas-led-4k-s62r-roku-tv-wi-fi-hdr10-dolby-audio-brilho-ate-280-nits-65s62r/p",
+        "label": "Foto oficial Semp — Loja oficial TCL/SEMP (lojatcl.com.br) — 65S62R",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13410,12 +13426,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vteximg.com.br/arquivos/ids/156228/PT_65S62_Main-Pic.jpg?v=639035575665800000",
+        "source": "https://www.lojatcl.com.br/smart-tv-semp-65-polegadas-led-hva-4k-s62-wifi-bluetooth-google-tv-3-hdmi-hdr10-dolby-audio-65s62/p",
+        "label": "Foto oficial Semp — Loja oficial TCL/SEMP (lojatcl.com.br) — 65S62",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13524,12 +13540,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157089/33448_antiga1.jpg?v=639220697692570000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-4k-p8l-wifi-bluetooth-google-tv-hdr10--144-hz-vrr-75p8l/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75P8L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13638,12 +13654,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157051/33449_antiga1.jpg?v=639220643034370000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-4k-p8l-wifi-bluetooth-google-tv-hdr10--144-hz-vrr-85p8l/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85P8L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13752,12 +13768,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157256/32053_antigo1.jpg?v=639221578453070000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-4k-p7k-wifi-bluetooth-google-tv-hdr10-dolby-atmos-dolby-vision-75p7k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75P7K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13866,12 +13882,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157128/32423_original.jpg?v=639220702575970000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-4k-p7k-wifi-bluetooth-google-tv-hdr10-dolby-atmos-dolby-vision-85p7k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85P7K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -13980,12 +13996,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157061/33309_antigo1.jpg?v=639220644441270000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-75p7l/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75P7L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14094,12 +14110,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157309/33310_antigo1.jpg?v=639221584099870000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-85p7l/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85P7L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14208,12 +14224,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/156975/33370-1.jpg?v=639214653280070000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10--75t6c/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75T6C",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14322,12 +14338,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157072/33283_antigo1.jpg?v=639220646876330000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-mini-led-4k-a400m-wifi-bluetooth-google-tv-hdr10--144-hz-vrr-75a400m/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75A400M",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14436,12 +14452,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157292/33284_antigo1.jpg?v=639221582710830000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-mini-led-4k-a400m-wifi-bluetooth-google-tv-hdr10--144-hz-vrr-85a400m/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85A400M",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14550,12 +14566,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/156939/33491-1.jpg?v=639220500722800000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10--144-hz-75q7dpro/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75Q7DPRO",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14664,12 +14680,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/156948/33492-1.jpg?v=639220500652400000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10--144-hz-85q7dpro/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85Q7DPRO",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14778,12 +14794,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/156920/33478-1.jpg?v=639221554826200000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-sqd-mini-led-4k-c7l-wifi-bluetooth-google-tv-hdr10--ultra-slim-75c7l/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75C7L",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -14892,12 +14908,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157236/32056_antigo1.jpg?v=639221575588570000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-mini-led-4k-c6k-wifi-bluetooth-google-tv-4-hdmi-144hz-hdr10-75c6k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75C6K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -15006,12 +15022,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157246/32143_antigo1.jpg?v=639221576369170000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-mini-led-matte-4k-c6k-wifi-bluetooth-google-tv-144hz-vrr-hdr10-85c6k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85C6K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -15120,12 +15136,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157204/32142_antigo1.jpg?v=639221573026570000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-mini-led-4k-c7k-wifi-bluetooth-google-tv-4-hdmi-144hz-hdr10plus-75c7k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75C7K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -15234,12 +15250,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/156125/PT_85C8K_Main_Pic.jpg?v=639034994430030000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-mini-led-4k-c8k-wifi-bluetooth-google-tv-288hz-vrr-hdr10-85c8k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 85C8K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -15348,12 +15364,12 @@
       "osGroup": "Google TV",
       "status": "sem-estoque",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/157327/PT_75P6K_Main-Pic.jpg?v=639250953237130000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-uhd-4k-p6k-wifi-bluetooth-google-tv-3-hdmi-hdr10plus-dolby-audio-75p6k/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75P6K",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -15462,12 +15478,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://tclsemp.vtexassets.com/arquivos/ids/155427/Smart-TV-TCL-75-Polegadas-QLED-Mini-LED-4K-C755-WiFi-Bluetooth-Google-TV-144Hz-VRR-HDR10--75C755.jpg?v=638977777379670000",
+        "source": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-qled-mini-led-4k-c755-wifi-bluetooth-google-tv-144hz-vrr-hdr10-75c755/p",
+        "label": "Foto oficial TCL — Loja oficial TCL/SEMP (lojatcl.com.br) — 75C755",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     },
     {
@@ -15581,8 +15597,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não encontrado na loja oficial Multi (multilaser.com.br, licenciada Toshiba BR); toshiba-tv.com sem página BR estática do modelo"
       }
     },
     {
@@ -15696,8 +15713,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não encontrado na loja oficial Multi (multilaser.com.br, licenciada Toshiba BR); toshiba-tv.com sem página BR estática do modelo"
       }
     },
     {
@@ -15811,8 +15829,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não encontrado na loja oficial Multi (multilaser.com.br, licenciada Toshiba BR); toshiba-tv.com sem página BR estática do modelo"
       }
     },
     {
@@ -15926,8 +15945,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não encontrado na loja oficial Multi (multilaser.com.br, licenciada Toshiba BR); toshiba-tv.com sem página BR estática do modelo"
       }
     },
     {
@@ -16041,8 +16061,9 @@
         "source": null,
         "label": "Foto oficial n/i",
         "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": "Foto oficial n/i",
+        "fieldnote": "Modelo não encontrado na loja oficial Multi (multilaser.com.br, licenciada Toshiba BR); toshiba-tv.com sem página BR estática do modelo"
       }
     },
     {
@@ -16152,12 +16173,12 @@
       "osGroup": "Google TV",
       "status": "ok",
       "image": {
-        "url": null,
-        "source": null,
-        "label": "Foto oficial n/i",
-        "rightsStatus": "pending",
-        "accessed": "2026-11-29",
-        "fallback": "Foto oficial n/i"
+        "url": "https://lojamultilaser.vteximg.com.br/arquivos/ids/1543721/tb019m-1200-IS.jpg?v=638981206464130000",
+        "source": "https://www.multilaser.com.br/smart-tv-mini-led-65-4k-toshiba-65z870ms-google-tv-4hdmi-2usb-wi-fi-tb019md/p",
+        "label": "Foto oficial Toshiba — Loja oficial Multi, licenciada Toshiba no Brasil (multilaser.com.br) — 65Z870MS",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-11-29T16:18:37-03:00",
+        "fallback": null
       }
     }
   ],

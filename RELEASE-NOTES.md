@@ -1,5 +1,35 @@
 # Release notes
 
+## v010 — 29/11/2026
+
+### Fotos oficiais das TVs
+
+- 119 de 140 TVs com imagem oficial do fabricante confirmada (todos os flagships): TCL 32, Samsung 30, LG 23, Hisense 16, Philips 15, Semp 2, Toshiba 1.
+- 21 pendentes com motivo registrado (marcas sem site oficial acessível: Haier, Aiwa, Xiaomi BR, Tesla, Vizzion etc.).
+- Total do portal: 158 de 211 produtos com foto oficial.
+
+### Notas compactas nas colunas
+
+- Textos entre parênteses (ex.: "nativo não confirmado", "típico, ficha Fast Shop") viraram ícone ⓘ clicável nas colunas Hz, Nits, Som, Nota Amazon, RTINGS, Outra nota e Tecnologia das TVs — 222 notas convertidas.
+- Clique abre o modal com a nota completa; hover mostra tooltip.
+- Colunas reduzidas: tabela de TVs de 3078 para 2292 px de largura total.
+
+### Navegação padronizada
+
+- Botão "← Portal" com ícone de seta à direita do cabeçalho nas 7 categorias.
+- Identidade da categoria (ícone + nome + subtítulo) à esquerda, no padrão da página de TVs.
+
+### Flagships com 3 modos
+
+- Seletor ▦ Cards · ▤ Tabela · ▧ Fotos também na aba Flagships das 7 categorias.
+- TVs: matriz marca×atributo preservada como modo Tabela; Cards/Fotos derivados dos 9 flagships.
+- Persistência separada por categoria; mesma contagem nos 3 modos.
+
+### Alinhamento das abas
+
+- Abas compartilham o container/max-width do conteúdo em todas as larguras (antes: até 230 px de desalinhamento em telas de 1920 px).
+- Estilo pill unificado com a identidade do portal; validado em 390/768/1365/1920 px, 28 combinações com delta 0 px.
+
 ## v009 — 29/11/2026
 
 ### Três modos de visualização
