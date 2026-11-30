@@ -1128,7 +1128,7 @@ function initGuideCols(){
 var VIEW={guide:'tabela',pc:'cards',dest:'cards'};
 (function(){ try{ var o=JSON.parse(localStorage.getItem('tv65.views')||'{}'); if(o.guide) VIEW.guide=o.guide; if(o.pc) VIEW.pc=o.pc; if(o.dest) VIEW.dest=o.dest; }catch(e){} })();
 function saveViews(){ try{ localStorage.setItem('tv65.views',JSON.stringify(VIEW)); }catch(e){} }
-function triMode(id,mode){ return '<div class="view-control aux-views" role="group" aria-label="Visualização">'+[{v:'tabela',l:'▤ Tabela'},{v:'cards',l:'▦ Cards'},{v:'fotos',l:'▧ Fotos'}].map(function(x){ return '<button class="btn view-choice'+(mode===x.v?' active':'')+'" type="button" data-vtri="'+id+'" data-vmode="'+x.v+'" aria-pressed="'+(mode===x.v)+'">'+x.l+'</button>'; }).join('')+'</div>'; }
+function triMode(id,mode){ return '<div class="view-control aux-views" role="group" aria-label="Visualização">'+[{v:'tabela',l:'▤ Tabela'},{v:'cards',l:'▦ Cards'},{v:'fotos',l:'▧ Fotos'}].map(function(x){ return '<button class="btn view-choice aux-view-choice'+(mode===x.v?' active':'')+'" type="button" data-vtri="'+id+'" data-vmode="'+x.v+'" aria-pressed="'+(mode===x.v)+'">'+x.l+'</button>'; }).join('')+'</div>'; }
 function renderProsCons(){
   renderProsConsCards();
   var g=document.getElementById('pc-grid'); g.classList.toggle('pc-table',VIEW.pc==='tabela'); g.classList.toggle('photo-grid',VIEW.pc==='fotos');
