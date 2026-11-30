@@ -24,8 +24,22 @@
     });
   }
 
+  function layoutViewsBeforeFilters() {
+    Array.prototype.forEach.call(document.querySelectorAll('.panel'), function (panel) {
+      var filter = panel.querySelector('details.filters');
+      if (!filter || !filter.parentNode) return;
+      Array.prototype.forEach.call(panel.querySelectorAll('.view-control'), function (control) {
+        if (control.closest('details.filters')) return;
+        var isBefore = !!(control.compareDocumentPosition(filter) & Node.DOCUMENT_POSITION_FOLLOWING);
+        if (!isBefore) filter.parentNode.insertBefore(control, filter);
+        control.classList.add('portal-view-before-filters');
+      });
+    });
+  }
+
   function enhance() {
     Array.prototype.forEach.call(document.querySelectorAll('[role="tablist"]'), sync);
+    layoutViewsBeforeFilters();
   }
 
   function select(tab, focus) {

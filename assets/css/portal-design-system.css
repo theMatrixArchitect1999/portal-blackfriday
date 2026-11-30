@@ -364,3 +364,12 @@ body{font-family:"Nunito",ui-rounded,"Segoe UI",sans-serif;background:var(--port
 :root[data-theme="dark"] .product-media img{background:#e8ecef}
 :root[data-theme="dark"] a{color:#6ed8ac}
 .appbar-actions,.top-actions{display:flex;align-items:center;gap:10px}
+
+/* Ordem padrão: Visualização > Filtros > Colunas/Linhas, um bloco por linha */
+.toolrow{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;align-items:stretch!important}
+.toolrow>.filters,.toolrow>details.filters,.panel>details.filters,#flag-controls>details.filters,.portal-view-before-filters{grid-column:1/-1;width:100%;max-width:100%}
+.portal-view-before-filters{justify-self:start;justify-content:flex-start;margin:10px 0 12px!important}
+.section-head .portal-view-before-filters{width:auto;margin:0 0 0 auto!important}
+.panel>.view-control,.panel>.viewbar{margin-top:10px;margin-bottom:12px}
+.filters+.colsbox,.filters+details.filters,.colsbox+.colsbox{margin-top:12px}
+@media(max-width:560px){.portal-view-before-filters,.view-control{width:100%;max-width:100%}.section-head .portal-view-before-filters{margin:8px 0 0!important}}

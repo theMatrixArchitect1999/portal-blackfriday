@@ -2,6 +2,8 @@
 
 ## v014 — 29/11/2026
 
+- Ordem de controles padronizada: Visualização, Filtros em largura total e Colunas/Linhas em acordeões separados, um por linha.
+
 ### Identidade visual Bibliotecas SP
 
 - Protótipo visual do administrador aplicado como direção de identidade: verde `#0B7F58`, verde-claro `#E2F4EC`, superfícies `#F6F7F9/#FFFFFF`, contornos suaves, cartões e Nunito.
