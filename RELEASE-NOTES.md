@@ -1,5 +1,15 @@
 # Release notes
 
+## v014 — 29/11/2026
+
+### Identidade visual Bibliotecas SP
+
+- Protótipo visual do administrador aplicado como direção de identidade: verde `#0B7F58`, verde-claro `#E2F4EC`, superfícies `#F6F7F9/#FFFFFF`, contornos suaves, cartões e Nunito.
+- Header simplificado, ações compactas e botões/abas ativos seguem o padrão verde profundo.
+- Seletor persistente de tema nas 8 páginas: Verde claro, Azul claro, Violeta claro e Escuro.
+- Temas não alteram dados, filtros, visualizações ou preferências de produto.
+- Validado em 390 e 1365 px em Home + 7 categorias, sem erro ou overflow.
+
 ## v013 — 29/11/2026
 
 - Histórico Zoom agora oferece 1 mês, 2 meses, 6 meses e 1 ano; abre por padrão em 1 mês.

@@ -336,3 +336,31 @@ dialog::backdrop {
 
 /* Produto em duas linhas: título; tags e ações alinhados */
 .product-actions .model-tags{margin-left:0}.product-actions .amb,.product-actions .st-out,.product-actions .st-none{margin-left:0}.product-actions .specbtn{width:38px;min-width:38px;margin-left:0}.product-actions .price-history-button,.product-actions .product-photo-button{margin-left:0}.product-actions{margin-top:6px}
+
+/* Direção visual Bibliotecas SP: Verde Claro / Gestão */
+:root,
+:root[data-portal-palette="verde"]{
+  --portal-primary:#0b7f58;--portal-primary-dark:#086b4b;--portal-primary-soft:#e2f4ec;
+  --portal-primary-ink:#fff;--portal-bg:#f6f7f9;--portal-surface:#fff;--portal-ink:#172033;--portal-muted:#5f6878;--portal-line:#d8dde6;--portal-focus:#0b7f58;
+  --primary:var(--portal-primary);--primary-hover:var(--portal-primary-dark);--primary-soft:var(--portal-primary-soft);--primary-ink:var(--portal-primary-ink);
+  --blue:var(--portal-primary);--blue2:var(--portal-primary-dark);--soft:var(--portal-primary-soft);
+  --bg:var(--portal-bg);--card:var(--portal-surface);--surface:var(--portal-surface);--surface-2:#edf1f5;--ink:var(--portal-ink);--ink-2:#344054;--muted:var(--portal-muted);--line:var(--portal-line);--line-strong:#c8d0dc;
+}
+:root[data-portal-palette="azul"]{--portal-primary:#1351b4;--portal-primary-dark:#0c326f;--portal-primary-soft:#e8f0ff;--portal-focus:#1351b4}
+:root[data-portal-palette="violeta"]{--portal-primary:#6941c6;--portal-primary-dark:#53389e;--portal-primary-soft:#eee7ff;--portal-focus:#6941c6}
+:root[data-theme="dark"]{
+  --portal-bg:#101820;--portal-surface:#18232d;--portal-ink:#eef5f4;--portal-muted:#aebbc5;--portal-line:#33424f;--portal-focus:#54c998;
+  --portal-primary:#34a979;--portal-primary-dark:#278b64;--portal-primary-soft:#163c30;--portal-primary-ink:#fff;
+  --bg:var(--portal-bg);--card:var(--portal-surface);--surface:var(--portal-surface);--surface-2:#23313c;--ink:var(--portal-ink);--ink-2:#d6e0e4;--muted:var(--portal-muted);--line:var(--portal-line);--line-strong:#465762;--primary:var(--portal-primary);--primary-hover:var(--portal-primary-dark);--primary-soft:var(--portal-primary-soft);--blue:var(--portal-primary);--blue2:var(--portal-primary-dark);--soft:var(--portal-primary-soft);
+}
+body{font-family:"Nunito",ui-rounded,"Segoe UI",sans-serif;background:var(--portal-bg);color:var(--portal-ink)}
+.hero,.appbar,.topbar,.bar{background:color-mix(in srgb,var(--portal-surface) 96%,transparent)!important;border-bottom-color:var(--portal-line)!important}
+.hero .brand-mark,.appbar .logo,.topbar .iconmark,.bar .iconmark{background:var(--portal-primary)!important;color:var(--portal-primary-ink)!important}
+.portal-theme{position:relative;flex:none}.portal-theme-button{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid var(--portal-line);border-radius:12px;background:var(--portal-surface);color:var(--portal-ink);cursor:pointer}.portal-theme-button svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.portal-theme-menu{position:absolute;top:calc(100% + 8px);right:0;z-index:80;width:190px;padding:8px;border:1px solid var(--portal-line);border-radius:14px;background:var(--portal-surface);box-shadow:0 16px 42px rgb(23 32 51 / .18)}.portal-theme-menu button{display:flex;align-items:center;gap:9px;width:100%;min-height:40px;padding:8px 10px;border:0;border-radius:10px;background:transparent;color:var(--portal-ink);font:inherit;font-weight:700;text-align:left;cursor:pointer}.portal-theme-menu button:hover,.portal-theme-menu button[aria-checked="true"]{background:var(--portal-primary-soft);color:var(--portal-primary)}.portal-theme-dot{width:16px;height:16px;flex:none;border-radius:50%;border:1px solid rgb(0 0 0 / .12)}.portal-theme-dot.green{background:#0b7f58}.portal-theme-dot.blue{background:#1351b4}.portal-theme-dot.violet{background:#6941c6}.portal-theme-dot.dark{background:#101820}
+.btn,.button,.details-btn,.primary{font-family:inherit}.btn.primary,.details-btn,.primary{background:var(--portal-primary)!important;color:var(--portal-primary-ink)!important;border-color:var(--portal-primary)!important}
+.view-control .view-choice.active,.view-control .view-choice[aria-pressed="true"],.tabs button[aria-selected="true"],.tab[aria-selected="true"]{background:var(--portal-primary-soft)!important;color:var(--portal-primary)!important}
+.filters,.card,.box,.highlight-card,.kpi,.spec-card,.note,.modal-card,dialog{border-color:var(--portal-line)!important;box-shadow:0 8px 24px rgb(15 35 55 / .08)}
+:root[data-theme="dark"] .product-media,:root[data-theme="dark"] .photo-placeholder{background:linear-gradient(145deg,#1f2c36,#141e27);color:var(--portal-muted)}
+:root[data-theme="dark"] .product-media img{background:#e8ecef}
+:root[data-theme="dark"] a{color:#6ed8ac}
+.appbar-actions,.top-actions{display:flex;align-items:center;gap:10px}
