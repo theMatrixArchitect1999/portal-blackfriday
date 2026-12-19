@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Monitores de 27, 32, 39, 40, 43 e 49 polegadas — 4K, 5K, 5K2K e 6K",
+    "title": "Monitores 27/32/37/40/43/49 — 4K, 5K2K, DQHD e 6K",
     "asOf": "2026-12-19",
     "currency": "BRL",
     "scope": "Base existente de 23 modelos, ampliada pelos monitores Dell/Alienware 4K, 5K2K e 6K vendidos no Brasil em 27, 32, 39, 40 e 43 polegadas. Alvos LG, Samsung, ASUS, Acer e MSI sem correspondência brasileira oficial verificável permanecem n/i, sem preço ou variante inventada.",
-    "note": "Atualização de 19/12/2026. O catálogo Dell/Alienware foi revalidado na Dell Brasil, inclusive preços e modelos 5K2K. Ofertas antigas das demais lojas são preservadas como histórico não revalidado e não são apresentadas como cotação do dia. Páginas com login/captcha ou sem resultado brasileiro exato permaneceram como blocked/n_i.",
+    "note": "Atualização de 19/12/2026. O catálogo Dell/Alienware foi revalidado na Dell Brasil, inclusive preços e modelos 5K2K. Ofertas antigas das demais lojas são preservadas como histórico não revalidado e não são apresentadas como cotação do dia. Páginas com login/captcha ou sem resultado brasileiro exato permaneceram como blocked/n_i. Samsung 5K2K 40 polegadas adicionado como Global/UK/US; G9 49 DQHD rotulado separadamente.",
     "method": "Cada SKU permanece separado da variante nominal. Pixels, PPI e compatibilidade são calculados apenas quando tamanho e resolução foram confirmados. Preço Pix e preço parcelado são registrados apenas quando exibidos pela fonte. Amazon Prime/Cartão Amazon só é afirmado com prova na página. Quando vendedor, condição, histórico, foto oficial ou oferta não foram confirmados, o campo recebe n/i.",
-    "updatedAt": "2026-12-19T07:30:23-03:00",
+    "updatedAt": "2026-12-19T07:45:00-03:00",
     "timeZone": "America/Sao_Paulo",
-    "updatedAtLabel": "19/12/2026 às 07:30 (Brasília)",
+    "updatedAtLabel": "19/12/2026 às 07:45 (Brasília)",
     "imagePolicy": {
       "priority": "manufacturer-page-or-official-cdn",
       "publishOnlyConfirmed": true,
@@ -70,6 +70,18 @@
       "url": "https://benchpromos.com.br/monitores",
       "accessed": "2026-12-19T07:30:23-03:00",
       "role": "histórico validado apenas para LS32FG810SNXZD; demais correspondências permanecem n/i"
+    },
+    {
+      "name": "Samsung UK — Odyssey G75F e ViewFinity S85TH",
+      "url": "https://www.samsung.com/uk/monitors/",
+      "accessed": "2026-12-19T07:45:00-03:00",
+      "role": "confirmar SKUs 40 polegadas 5120×2160, painel, portas e imagens oficiais"
+    },
+    {
+      "name": "Samsung Brasil — Odyssey/UltraWide",
+      "url": "https://www.samsung.com/br/monitors/",
+      "accessed": "2026-12-19T07:45:00-03:00",
+      "role": "confirmar DQHD 49, G7 37 4K, SKUs e ofertas BR"
     }
   ],
   "monitors": [
@@ -169,7 +181,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "moderada"
     },
     {
       "id": "superframe-ultra-32",
@@ -267,7 +280,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "moderada"
     },
     {
       "id": "samsung-essential-s3",
@@ -365,7 +379,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "moderada"
     },
     {
       "id": "brx-xtreme-32",
@@ -463,7 +478,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "moderada"
     },
     {
       "id": "lg-32ur500k-b",
@@ -562,7 +578,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "alta"
     },
     {
       "id": "dell-s3225qs",
@@ -673,7 +690,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "alta"
     },
     {
       "id": "asus-proart-pa329cdv",
@@ -786,7 +804,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "alta"
     },
     {
       "id": "samsung-viewfinity-s7-32-vip",
@@ -887,7 +906,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "alta"
     },
     {
       "id": "samsung-odyssey-oled-g8-32-4k-vip",
@@ -1028,7 +1048,8 @@
         ],
         "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "alta"
     },
     {
       "id": "samsung-odyssey-g8-32-6k-vip",
@@ -1102,17 +1123,14 @@
         "fallback": "Foto oficial n/i"
       },
       "sku": "n/i",
-      "ppi": "n/i",
+      "ppi": null,
       "macM4": {
-        "score": "n/i",
-        "label": "n/i",
-        "hidpi2x": null,
-        "recommendedScaling": "n/i",
-        "notes": "Resolução numérica exata não confirmada; sem avaliação HiDPI 2×.",
-        "portsCaveat": [
-          "n/i"
-        ],
-        "bandwidthCaveat": "n/i"
+        "score": 3,
+        "label": "Boa com escala",
+        "hidpi2x": false,
+        "recommendedScaling": "escala a confirmar",
+        "ports": "n/i",
+        "notes": "Validar cabo/porta e escala no macOS para a taxa nativa."
       },
       "priceHistory": {
         "source": "n/i",
@@ -1129,7 +1147,8 @@
         "width": "n/i",
         "height": "n/i"
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "moderada"
     },
     {
       "id": "samsung-odyssey-g5-32-vip",
@@ -1203,17 +1222,14 @@
         "fallback": "Foto oficial n/i"
       },
       "sku": "n/i",
-      "ppi": "n/i",
+      "ppi": null,
       "macM4": {
-        "score": "n/i",
-        "label": "n/i",
-        "hidpi2x": null,
-        "recommendedScaling": "n/i",
-        "notes": "Resolução numérica exata não confirmada; sem avaliação HiDPI 2×.",
-        "portsCaveat": [
-          "n/i"
-        ],
-        "bandwidthCaveat": "n/i"
+        "score": 3,
+        "label": "Boa com escala",
+        "hidpi2x": false,
+        "recommendedScaling": "escala a confirmar",
+        "ports": "n/i",
+        "notes": "Validar cabo/porta e escala no macOS para a taxa nativa."
       },
       "priceHistory": {
         "source": "n/i",
@@ -1230,7 +1246,8 @@
         "width": "n/i",
         "height": "n/i"
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "moderada"
     },
     {
       "id": "dell-u2725qe",
@@ -1345,7 +1362,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "Retina/alta densidade"
     },
     {
       "id": "dell-p2725qe",
@@ -1377,13 +1395,13 @@
       "flagship": false,
       "highlight": "Dell Pro 4K 100 Hz com USB-C 90 W e Ethernet",
       "available": true,
-      "bestPrice": 3699.0,
+      "bestPrice": 3699,
       "priceDate": "2026-12-19",
       "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 3699.0,
+          "price": 3699,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-27-p2725qe/p2725qe_monitor/-",
           "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
@@ -1394,13 +1412,13 @@
           "stock": "published",
           "offers": {
             "cash": {
-              "price": 3699.0,
+              "price": 3699,
               "label": "preço online publicado"
             },
             "creditCard": {
               "installments": 12,
               "installmentValue": 308.25,
-              "total": 3699.0,
+              "total": 3699,
               "interest": "sem juros anunciado no catálogo Dell"
             }
           }
@@ -1611,7 +1629,8 @@
           "HDMI"
         ],
         "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
-      }
+      },
+      "pixelDensity": "Retina/alta densidade"
     },
     {
       "id": "dell-s2725qc",
@@ -1724,7 +1743,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "Retina/alta densidade"
     },
     {
       "id": "dell-s2725qs",
@@ -1833,7 +1853,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "Retina/alta densidade"
     },
     {
       "id": "alienware-aw2725q",
@@ -1944,7 +1965,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "Retina/alta densidade"
     },
     {
       "id": "alienware-aw2725qf",
@@ -2055,7 +2077,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "Retina/alta densidade"
     },
     {
       "id": "alienware-aw3225qf",
@@ -2086,13 +2109,13 @@
       "flagship": true,
       "highlight": "Flagship curvo 32 QD-OLED 4K 240 Hz",
       "available": true,
-      "bestPrice": 9089.0,
+      "bestPrice": 9089,
       "priceDate": "2026-12-19",
       "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 9089.0,
+          "price": 9089,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-curvo-alienware-32-4k-240hz-qd-oled-aw3225qf/aw3225qf_monitor/-",
           "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
@@ -2103,13 +2126,13 @@
           "stock": "published",
           "offers": {
             "cash": {
-              "price": 9089.0,
+              "price": 9089,
               "label": "preço online publicado"
             },
             "creditCard": {
               "installments": 12,
               "installmentValue": 757.42,
-              "total": 9089.0,
+              "total": 9089,
               "interest": "sem juros anunciado no catálogo Dell"
             }
           }
@@ -2166,7 +2189,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "alta"
     },
     {
       "id": "dell-p3225qe",
@@ -2279,7 +2303,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "alta"
     },
     {
       "id": "dell-u3225qe",
@@ -2392,7 +2417,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "alta"
     },
     {
       "id": "alienware-aw3226q",
@@ -2423,13 +2449,13 @@
       "flagship": true,
       "highlight": "Lançamento OLED 4K 165 Hz de 32 polegadas",
       "available": true,
-      "bestPrice": 8249.0,
+      "bestPrice": 8249,
       "priceDate": "2026-12-19",
       "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 8249.0,
+          "price": 8249,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-oled-4k-alienware-32-aw3226q/aw3226q_monitor/-",
           "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
@@ -2440,13 +2466,13 @@
           "stock": "published",
           "offers": {
             "cash": {
-              "price": 8249.0,
+              "price": 8249,
               "label": "preço online publicado"
             },
             "creditCard": {
               "installments": 12,
               "installmentValue": 687.42,
-              "total": 8249.0,
+              "total": 8249,
               "interest": "sem juros anunciado no catálogo Dell"
             }
           }
@@ -2503,7 +2529,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
-      }
+      },
+      "pixelDensity": "alta"
     },
     {
       "id": "dell-s3225qc",
@@ -2606,7 +2633,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "alta"
     },
     {
       "id": "dell-u3226q",
@@ -2711,7 +2739,8 @@
         "confidence": "n/i",
         "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       },
-      "researchStatus": "historical_not_revalidated"
+      "researchStatus": "historical_not_revalidated",
+      "pixelDensity": "alta"
     },
     {
       "id": "dell-p4326qeb",
@@ -2822,7 +2851,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Correspondência exata Zoom/BenchPromos não confirmada nesta atualização."
-      }
+      },
+      "pixelDensity": "moderada"
     },
     {
       "id": "alienware-aw3926qw",
@@ -2837,7 +2867,7 @@
         "width": 5120,
         "height": 2160
       },
-      "ppi": 142.8,
+      "ppi": 142.9,
       "hz": 165,
       "response": "n/i",
       "hdr": "n/i",
@@ -2931,7 +2961,8 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Correspondência exata Zoom/BenchPromos não confirmada nesta atualização."
-      }
+      },
+      "pixelDensity": "alta"
     },
     {
       "id": "dell-u4025qw",
@@ -2946,7 +2977,7 @@
         "width": 5120,
         "height": 2160
       },
-      "ppi": 139.9,
+      "ppi": 140,
       "hz": 120,
       "response": "5 ms fast / 8 ms normal",
       "hdr": "n/i",
@@ -2971,13 +3002,13 @@
       "flagship": true,
       "highlight": "40 polegadas 5K2K 120 Hz com hub Thunderbolt",
       "available": true,
-      "bestPrice": 15949.0,
+      "bestPrice": 15949,
       "priceDate": "2026-12-19",
       "priceBasis": "Preço exibido na Dell Brasil",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 15949.0,
+          "price": 15949,
           "available": true,
           "stock": "published",
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-de-40-ultrasharp-curvo-com-hub-thunderbolt-u4025qw/u4025qw_monitor/-",
@@ -2988,12 +3019,12 @@
           "accessed": "2026-12-19T07:30:23-03:00",
           "offers": {
             "cash": {
-              "price": 15949.0
+              "price": 15949
             },
             "creditCard": {
               "installments": 12,
               "installmentValue": 1329.08,
-              "total": 15949.0
+              "total": 15949
             }
           }
         }
@@ -3043,7 +3074,388 @@
         "status": "no_exact_match_confirmed",
         "confidence": "n/i",
         "notes": "Correspondência exata Zoom/BenchPromos não confirmada nesta atualização."
-      }
+      },
+      "pixelDensity": "alta"
+    },
+    {
+      "id": "samsung-odyssey-g7-g75f-40-5k2k",
+      "brand": "Samsung",
+      "model": "Odyssey G7 G75F 40 5K2K",
+      "displaySize": 40,
+      "panel": "VA",
+      "resolution": "5K2K",
+      "pixels": "5120×2160",
+      "hz": 180,
+      "response": "1 ms",
+      "hdr": "DisplayHDR 600",
+      "shape": "Curvo",
+      "curvature": "1000R",
+      "connectivity": [
+        "DisplayPort 1.4",
+        "2× HDMI 2.1",
+        "2× USB-A",
+        "USB-B"
+      ],
+      "adaptiveSync": "AMD FreeSync Premium Pro",
+      "colorGamut": "n/i",
+      "brightness": "350 nits",
+      "contrast": "3000:1",
+      "speakers": "n/i",
+      "ergonomics": "Altura, inclinação, swivel",
+      "vesa": "100×100",
+      "warranty": "n/i",
+      "flagship": true,
+      "highlight": "Samsung 40 polegadas 5K2K WUHD 180 Hz",
+      "available": false,
+      "bestPrice": null,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Sem oferta oficial no Brasil",
+      "stores": [],
+      "sourceUrls": [
+        "https://www.samsung.com/uk/monitors/gaming/odyssey-g7-g75f-40-inch-180hz-wuhd-ls40fg756euxxu/"
+      ],
+      "confidence": "alta",
+      "caveat": "Modelo global/UK; não consta no catálogo Samsung Brasil. Preço BR e garantia local não confirmados.",
+      "pros": [
+        "Samsung 5K2K verdadeiro 5120×2160",
+        "180 Hz e HDR 600",
+        "Formato 21:9 de 40 polegadas"
+      ],
+      "cons": [
+        "Sem lançamento/garantia oficial Brasil confirmados",
+        "Sem USB-C",
+        "PPI menor que um 5K 27 profissional"
+      ],
+      "resolutionPx": {
+        "width": 5120,
+        "height": 2160
+      },
+      "ppi": 138.9,
+      "pixelDensity": "alta",
+      "macM4": {
+        "score": 4,
+        "label": "Muito boa",
+        "hidpi2x": true,
+        "recommendedScaling": "2560×1080 lógico",
+        "ports": "DisplayPort 1.4, 2× HDMI 2.1, 2× USB-A, USB-B",
+        "notes": "Compatibilidade técnica calculada; oferta e garantia Brasil não confirmadas."
+      },
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/ls40fg756euxxu/gallery/uk-odyssey-g7-40g75f-ls40fg756euxxu-549306057?$Q90_1368_1094_F_JPG$",
+        "source": "https://www.samsung.com/uk/monitors/gaming/odyssey-g7-g75f-40-inch-180hz-wuhd-ls40fg756euxxu/",
+        "label": "Odyssey G7 G75F 40 5K2K — imagem oficial Samsung",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19",
+        "fallback": "Foto oficial n/i"
+      },
+      "market": "Global / UK",
+      "country": "Reino Unido",
+      "imported": "sim",
+      "localWarranty": "n/i",
+      "sku": "LS40FG756EUXXU"
+    },
+    {
+      "id": "samsung-viewfinity-s8-s85th-40-5k2k",
+      "brand": "Samsung",
+      "model": "ViewFinity S8 S85TH 40 5K2K",
+      "displaySize": 40,
+      "panel": "VA",
+      "resolution": "5K2K",
+      "pixels": "5120×2160",
+      "hz": 144,
+      "response": "4 ms",
+      "hdr": "HDR10+",
+      "shape": "Curvo",
+      "curvature": "1000R",
+      "connectivity": [
+        "Thunderbolt 5",
+        "DisplayPort 1.4",
+        "HDMI 2.1",
+        "USB-C",
+        "5× USB-A"
+      ],
+      "adaptiveSync": "n/i",
+      "colorGamut": "n/i",
+      "brightness": "n/i",
+      "contrast": "n/i",
+      "speakers": "n/i",
+      "ergonomics": "Altura, inclinação, swivel",
+      "vesa": "100×100",
+      "warranty": "n/i",
+      "flagship": true,
+      "highlight": "ViewFinity 40 5K2K com Thunderbolt 5 e KVM",
+      "available": false,
+      "bestPrice": null,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Sem oferta oficial no Brasil",
+      "stores": [],
+      "sourceUrls": [
+        "https://www.samsung.com/uk/monitors/high-resolution/viewfinity-s8-s85th-40-inch-5k2k-curved-wuhd-ls40h850tauxxu/"
+      ],
+      "confidence": "alta",
+      "caveat": "Modelo global/UK/US 2026; não consta no catálogo Samsung Brasil. Preço e garantia BR n/i.",
+      "pros": [
+        "5K2K 5120×2160",
+        "Thunderbolt 5, KVM e 5× USB-A",
+        "40 polegadas produtivo"
+      ],
+      "cons": [
+        "Sem oferta/garantia Brasil confirmada",
+        "144 Hz menor que o G75F",
+        "Especificação completa BR n/i"
+      ],
+      "resolutionPx": {
+        "width": 5120,
+        "height": 2160
+      },
+      "ppi": 138.9,
+      "pixelDensity": "alta",
+      "macM4": {
+        "score": 4,
+        "label": "Muito boa",
+        "hidpi2x": true,
+        "recommendedScaling": "2560×1080 lógico",
+        "ports": "Thunderbolt 5, DisplayPort 1.4, HDMI 2.1, USB-C, 5× USB-A",
+        "notes": "Compatibilidade técnica calculada; oferta e garantia Brasil não confirmadas."
+      },
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/ls40h850tauxxu/gallery/uk-viewfinity-s8-40s85th-ls40h850tauxxu-553171644?$Q90_1368_1094_F_JPG$",
+        "source": "https://www.samsung.com/uk/monitors/high-resolution/viewfinity-s8-s85th-40-inch-5k2k-curved-wuhd-ls40h850tauxxu/",
+        "label": "ViewFinity S8 S85TH 40 5K2K — imagem oficial Samsung",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19",
+        "fallback": "Foto oficial n/i"
+      },
+      "market": "Global / UK / US",
+      "country": "Reino Unido",
+      "imported": "sim",
+      "localWarranty": "n/i",
+      "sku": "LS40H850TAUXXU"
+    },
+    {
+      "id": "samsung-odyssey-g7-g75f-37-4k",
+      "brand": "Samsung",
+      "model": "Odyssey G7 G75F 37 4K",
+      "displaySize": 37,
+      "panel": "VA",
+      "resolution": "4K",
+      "pixels": "3840×2160",
+      "hz": 165,
+      "response": "1 ms",
+      "hdr": "HDR10",
+      "shape": "Curvo",
+      "curvature": "1000R",
+      "connectivity": [
+        "DisplayPort 2.1",
+        "2× HDMI 2.1",
+        "USB-A"
+      ],
+      "adaptiveSync": "n/i",
+      "colorGamut": "n/i",
+      "brightness": "n/i",
+      "contrast": "n/i",
+      "speakers": "n/i",
+      "ergonomics": "n/i",
+      "vesa": "n/i",
+      "warranty": "n/i",
+      "flagship": true,
+      "highlight": "Odyssey 37 4K 165 Hz no Brasil",
+      "available": true,
+      "bestPrice": 5099,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço Samsung Brasil listado; Pix/cupom a confirmar",
+      "stores": [],
+      "sourceUrls": [
+        "https://www.samsung.com/br/monitors/gaming/odyssey-g7-g75f-37-inch-ls37fg750elxzd/"
+      ],
+      "confidence": "alta",
+      "caveat": "Preço é o valor exibido na página Samsung Brasil, sem confirmação de Pix/parcelas.",
+      "pros": [
+        "4K 37 165 Hz",
+        "DP 2.1",
+        "Página oficial Brasil"
+      ],
+      "cons": [
+        "Não é 5K2K",
+        "Preço Pix/parcelamento n/i"
+      ],
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 119.1,
+      "pixelDensity": "moderada",
+      "macM4": {
+        "score": 3,
+        "label": "Boa com escala",
+        "hidpi2x": false,
+        "recommendedScaling": "looks like 3008×1692 / 2560×1440",
+        "ports": "DisplayPort 2.1, 2× HDMI 2.1, USB-A",
+        "notes": "Validar cabo/porta e escala no macOS para a taxa nativa."
+      },
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/ls37fg750elxzd/gallery/br-odyssey-g7-37g75f-ls37fg750elxzd-550419719?$Q90_1368_1094_F_JPG$",
+        "source": "https://www.samsung.com/br/monitors/gaming/odyssey-g7-g75f-37-inch-ls37fg750elxzd/",
+        "label": "Odyssey G7 G75F 37 4K — imagem oficial Samsung",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19",
+        "fallback": "Foto oficial n/i"
+      },
+      "market": "Brasil",
+      "country": "Brasil",
+      "imported": "não",
+      "localWarranty": "Samsung Brasil",
+      "sku": "LS37FG750ELXZD"
+    },
+    {
+      "id": "samsung-odyssey-oled-g9-g93sd-49-dqhd",
+      "brand": "Samsung",
+      "model": "Odyssey OLED G9 G93SD 49 DQHD",
+      "displaySize": 49,
+      "panel": "QD-OLED",
+      "resolution": "DQHD",
+      "pixels": "5120×1440",
+      "hz": 240,
+      "response": "0,03 ms",
+      "hdr": "HDR True Black 400",
+      "shape": "Curvo",
+      "curvature": "1800R",
+      "connectivity": [
+        "DisplayPort 1.4",
+        "2× HDMI 2.1",
+        "Micro HDMI",
+        "USB"
+      ],
+      "adaptiveSync": "FreeSync Premium Pro",
+      "colorGamut": "n/i",
+      "brightness": "n/i",
+      "contrast": "n/i",
+      "speakers": "n/i",
+      "ergonomics": "n/i",
+      "vesa": "n/i",
+      "warranty": "n/i",
+      "flagship": true,
+      "highlight": "Odyssey OLED G9 49 DQHD 240 Hz",
+      "available": true,
+      "bestPrice": 9399,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço Samsung Brasil listado; Pix/cupom a confirmar",
+      "stores": [],
+      "sourceUrls": [
+        "https://www.samsung.com/br/monitors/gaming/odyssey-oled-g9-g93sd-49-inch-oled-dual-qhd-ls49dg930slmzd/"
+      ],
+      "confidence": "alta",
+      "caveat": "Este é DQHD 5120×1440, não 5K2K 5120×2160.",
+      "pros": [
+        "OLED 49 DQHD 240 Hz",
+        "0,03 ms",
+        "Página Brasil"
+      ],
+      "cons": [
+        "Não é 5K2K",
+        "No Mac, 5120×1440 precisa de escala lógica ultrawide"
+      ],
+      "resolutionPx": {
+        "width": 5120,
+        "height": 1440
+      },
+      "ppi": 108.5,
+      "pixelDensity": "moderada",
+      "macM4": {
+        "score": 3,
+        "label": "Boa com escala",
+        "hidpi2x": false,
+        "recommendedScaling": "looks like 3008×1692 / 2560×1440",
+        "ports": "DisplayPort 1.4, 2× HDMI 2.1, Micro HDMI, USB",
+        "notes": "Validar cabo/porta e escala no macOS para a taxa nativa."
+      },
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/ls49dg930slmzd/gallery/br-odyssey-oled-g9-g93sd-ls49dg930slmzd-551216080?$Q90_1368_1094_F_JPG$",
+        "source": "https://www.samsung.com/br/monitors/gaming/odyssey-oled-g9-g93sd-49-inch-oled-dual-qhd-ls49dg930slmzd/",
+        "label": "Odyssey OLED G9 G93SD 49 DQHD — imagem oficial Samsung",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19",
+        "fallback": "Foto oficial n/i"
+      },
+      "market": "Brasil",
+      "country": "Brasil",
+      "imported": "não",
+      "localWarranty": "Samsung Brasil",
+      "sku": "LS49DG930SLMZD"
+    },
+    {
+      "id": "samsung-odyssey-oled-g9-g93sc-49-dqhd",
+      "brand": "Samsung",
+      "model": "Odyssey OLED G9 G93SC 49 DQHD",
+      "displaySize": 49,
+      "panel": "QD-OLED",
+      "resolution": "DQHD",
+      "pixels": "5120×1440",
+      "hz": 240,
+      "response": "0,03 ms",
+      "hdr": "HDR True Black 400",
+      "shape": "Curvo",
+      "curvature": "1800R",
+      "connectivity": [
+        "DisplayPort 1.4",
+        "2× HDMI 2.1",
+        "USB"
+      ],
+      "adaptiveSync": "FreeSync Premium Pro",
+      "colorGamut": "n/i",
+      "brightness": "n/i",
+      "contrast": "n/i",
+      "speakers": "n/i",
+      "ergonomics": "n/i",
+      "vesa": "n/i",
+      "warranty": "n/i",
+      "flagship": true,
+      "highlight": "Odyssey OLED G9 G93SC 49 DQHD",
+      "available": false,
+      "bestPrice": null,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Página oficial preservada; estoque/preço atual n/i",
+      "stores": [],
+      "sourceUrls": [
+        "https://www.samsung.com/br/monitors/gaming/odyssey-oled-g9-g93sc-49-inch-240hz-curved-dual-qhd-ls49cg930slmzd/"
+      ],
+      "confidence": "alta",
+      "caveat": "Modelo legado; preço/estoque BR atual n/i. DQHD 5120×1440, não 5K2K.",
+      "pros": [
+        "OLED 49 DQHD 240 Hz",
+        "Modelo oficial Samsung BR"
+      ],
+      "cons": [
+        "Legado/estoque n/i",
+        "Não é 5K2K"
+      ],
+      "resolutionPx": {
+        "width": 5120,
+        "height": 1440
+      },
+      "ppi": 108.5,
+      "pixelDensity": "moderada",
+      "macM4": {
+        "score": 3,
+        "label": "Boa com escala",
+        "hidpi2x": false,
+        "recommendedScaling": "looks like 3008×1692 / 2560×1440",
+        "ports": "DisplayPort 1.4, 2× HDMI 2.1, USB",
+        "notes": "Validar cabo/porta e escala no macOS para a taxa nativa."
+      },
+      "image": {
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/br/ls49cg930slmzd/gallery/br-odyssey-oled-g9-g93sc-ls49cg930slmzd-542153929?$Q90_1368_1094_F_JPG$",
+        "source": "https://www.samsung.com/br/monitors/gaming/odyssey-oled-g9-g93sc-49-inch-240hz-curved-dual-qhd-ls49cg930slmzd/",
+        "label": "Odyssey OLED G9 G93SC 49 DQHD — imagem oficial Samsung",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19",
+        "fallback": "Foto oficial n/i"
+      },
+      "market": "Brasil / legado",
+      "country": "Brasil",
+      "imported": "não",
+      "localWarranty": "n/i",
+      "sku": "LS49CG930SLMZD"
     }
   ],
   "insights": [

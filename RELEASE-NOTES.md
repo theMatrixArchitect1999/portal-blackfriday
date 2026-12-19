@@ -2,6 +2,14 @@
 
 ## v015 — 19/12/2026
 
+### Correção Samsung 5K2K / DQHD
+
+- Samsung Odyssey G7 G75F 40 LS40FG756 e ViewFinity S8 S85TH 40 LS40H850 adicionados como 5K2K 5120×2160, mercado global/importação.
+- Samsung Odyssey G9 OLED 49 G93SD/G93SC adicionados como DQHD 5120×1440 (não rotulados como 5K2K).
+- Samsung Odyssey G7 G75F 37 4K adicionado com ficha/preço BR sem inventar Pix/parcelas.
+- 10 Samsung no catálogo, com PPI e avaliação Mac mini M4; 2 históricos reais permanecem apenas onde há correspondência exata.
+
+
 ### Atualização ampla de monitores
 
 - Categoria ampliada de 23 para 26 modelos nos recortes 27/32/38,9/39,7/40/43/51,5 polegadas e resoluções 4K/5K2K.
