@@ -1,5 +1,18 @@
 # Release notes
 
+## v015 — 19/12/2026
+
+### Atualização ampla de monitores
+
+- Categoria ampliada de 23 para 26 modelos nos recortes 27/32/38,9/39,7/40/43/51,5 polegadas e resoluções 4K/5K2K.
+- Adicionados Dell Pro P4326QEB (43\" 4K), Alienware AW3926QW (38,9\" 5K2K) e Dell UltraSharp U4025QW (39,7\" 5K2K).
+- 15 ofertas ativas revalidadas; 14 Dell/Alienware + ASUS ProArt PA329CDV.
+- Preço, Pix, parcela, loja, vendedor, condição, estoque, data e limitações de login registrados sem inferência.
+- PPI, resolução em pixels e aderência ao Mac mini M4 incorporados em cards, tabela, filtros e fichas.
+- 17 fotos oficiais confirmadas; 2 históricos reais (Dell P2725QE/Zoom e Samsung LS32FG810SNXZD/BenchPromos).
+- Modelos LG/Samsung/ASUS/Acer/MSI sem variante exata continuam em n/i ou bloqueados, sem falsa associação.
+- Nenhum parcelamento Amazon Prime/Cartão Amazon 21x foi afirmado sem prova na página.
+
 ## v014 — 29/11/2026
 
 - Ordem de controles padronizada: Visualização, Filtros em largura total e Colunas/Linhas em acordeões separados, um por linha.

@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Monitores de 27 e 32 polegadas — 4K e superior",
-    "asOf": "2026-11-29",
+    "title": "Monitores de 27, 32, 39, 40, 43 e 49 polegadas — 4K, 5K, 5K2K e 6K",
+    "asOf": "2026-12-19",
     "currency": "BRL",
-    "scope": "Monitores Dell e Alienware de 27 e 32 polegadas, 4K ou superior vendidos no Brasil, além dos modelos comparados anteriormente. Os monitores Dell 6K U5226KW são de 51,5 polegadas e ficam fora deste recorte.",
-    "note": "Preços são instantâneos, pesquisados em 29/11/2026. Os valores publicados não incluem necessariamente frete, CEP, cupom, comissão de pagamento ou variações de fornecedor. Produtos indisponíveis ou com preço n/i não são ofertas ativas. Preços Samsung VIP são evidência autenticada compartilhada pelo usuário; combos ficam separados e o cupom ainda não foi aplicado no carrinho. Dell/Alienware 27 e 32 polegadas adicionados em 29/11/2026; ofertas e fotos oficiais extraídas do catálogo e das páginas de produto Dell.",
-    "method": "Somente valores publicados em lojas brasileiras ou páginas oficiais brasileiras foram registrados. Um dado ausente foi marcado como n/i. sellerType e condition são informados apenas quando a fonte ou o vendedor permite confirmá-los; caso contrário são n_i.",
-    "updatedAt": "2026-11-29T17:35:00-03:00",
+    "scope": "Base existente de 23 modelos, ampliada pelos monitores Dell/Alienware 4K, 5K2K e 6K vendidos no Brasil em 27, 32, 39, 40 e 43 polegadas. Alvos LG, Samsung, ASUS, Acer e MSI sem correspondência brasileira oficial verificável permanecem n/i, sem preço ou variante inventada.",
+    "note": "Atualização de 19/12/2026. O catálogo Dell/Alienware foi revalidado na Dell Brasil, inclusive preços e modelos 5K2K. Ofertas antigas das demais lojas são preservadas como histórico não revalidado e não são apresentadas como cotação do dia. Páginas com login/captcha ou sem resultado brasileiro exato permaneceram como blocked/n_i.",
+    "method": "Cada SKU permanece separado da variante nominal. Pixels, PPI e compatibilidade são calculados apenas quando tamanho e resolução foram confirmados. Preço Pix e preço parcelado são registrados apenas quando exibidos pela fonte. Amazon Prime/Cartão Amazon só é afirmado com prova na página. Quando vendedor, condição, histórico, foto oficial ou oferta não foram confirmados, o campo recebe n/i.",
+    "updatedAt": "2026-12-19T07:30:23-03:00",
     "timeZone": "America/Sao_Paulo",
-    "updatedAtLabel": "29/11/2026 às 17:35 (Brasília)",
+    "updatedAtLabel": "19/12/2026 às 07:30 (Brasília)",
     "imagePolicy": {
       "priority": "manufacturer-page-or-official-cdn",
       "publishOnlyConfirmed": true,
@@ -17,47 +17,59 @@
       "accessed": "2026-11-29"
     },
     "imageSummary": {
-      "confirmed": 1,
-      "pending": 11,
-      "total": 12
+      "confirmed": 17,
+      "pending": 9,
+      "total": 26
     }
   },
   "sources": [
     {
+      "name": "Dell Brasil — monitores 4K UHD",
+      "url": "https://www.dell.com/pt-br/shop/computer-monitors/ar/all-monitors/appref=4k-uhd-3840-x-2160-screen-resolution",
+      "accessed": "2026-12-19T07:30:23-03:00",
+      "role": "preços, SKUs, disponibilidade, resoluções e imagens oficiais dos Dell/Alienware 27/32/43 polegadas"
+    },
+    {
+      "name": "Dell Brasil — monitores 5K WUHD",
+      "url": "https://www.dell.com/pt-br/shop/computer-monitors/ar/all-monitors/appref=wuhd-5120-x-2160-screen-resolution",
+      "accessed": "2026-12-19T07:30:23-03:00",
+      "role": "AW3926QW e U4025QW, 5120×2160, 165/120 Hz e preços"
+    },
+    {
       "name": "TerabyteShop — busca e páginas de produto",
-      "url": "https://www.terabyteshop.com.br/busca?str=monitor%2032%204k",
+      "url": "https://www.terabyteshop.com.br/monitores",
       "accessed": "2026-11-29",
-      "role": "preços Pix, disponibilidade e ficha da loja para modelos nacionais/retalhistas"
+      "role": "ofertas históricas ainda não revalidadas; apenas como evidência anterior"
     },
     {
-      "name": "LG Brasil — 32UR500K-B",
-      "url": "https://www.lg.com/br/monitores/monitores-uhd-4k/32ur500k-b/",
-      "accessed": "2026-11-29",
-      "role": "especificações técnicas oficiais"
+      "name": "LG Brasil",
+      "url": "https://www.lg.com/br/monitores/",
+      "accessed": "2026-12-19T07:30:23-03:00",
+      "role": "busca brasileira não retornou 39GX950A/B, 45GX950A/B ou 37G7 4K; sem adição inventada"
     },
     {
-      "name": "Dell Brasil — S3225QS",
-      "url": "https://www.dell.com/pt-br/shop/monitors/apd/dell-32-plus-4k-monitor-s3225qs/s3225qs_monitor/-",
-      "accessed": "2026-11-29",
-      "role": "preço, disponibilidade comercial e especificações principais"
+      "name": "Samsung Brasil",
+      "url": "https://www.samsung.com/br/monitors/",
+      "accessed": "2026-12-19T07:30:23-03:00",
+      "role": "alvos adicionais sem URL pública brasileira exata permanecem n/i ou base histórica"
     },
     {
-      "name": "Amazon Brasil — busca de monitores 4K de 32 polegadas",
-      "url": "https://www.amazon.com.br/monitor-4k-32-polegadas/s?k=monitor+4k+32+polegadas",
-      "accessed": "2026-11-29",
-      "role": "evidência de comercialização brasileira do Dell U3225QE; preço não foi confirmado"
+      "name": "ASUS Brasil",
+      "url": "https://www.asus.com/br/displays-desktops/monitors/",
+      "accessed": "2026-12-19T07:30:23-03:00",
+      "role": "catálogo oficial; PA329CDV preservado, PG32UCDM/PA32UCDM sem página brasileira confirmada"
     },
     {
-      "name": "Samsung VIP — catálogo de monitores autenticado",
-      "url": "https://vip.samsung.com.br/monitores?initialMap=c&initialQuery=monitores&map=category-1,category-2,category-2&page=4&query=/monitores/monitor-4k/odyssey&sc=77&searchState",
-      "accessed": "2026-11-29T14:19:00-03:00",
-      "role": "preços VIP unitários e combos; cupom não aplicado sem validação no carrinho"
+      "name": "Zoom",
+      "url": "https://www.zoom.com.br/monitor",
+      "accessed": "2026-12-19T07:30:23-03:00",
+      "role": "buscas exatas; somente correspondências existentes do mapa são consideradas válidas"
     },
     {
-      "name": "Dell Brasil — monitores 27 e 32 4K+",
-      "url": "https://www.dell.com/pt-br/shop/computer-monitors/ar/all-monitors/appref=27-inch-screen-size,4k-uhd-3840-x-2160-screen-resolution",
-      "accessed": "2026-11-29T17:35:00-03:00",
-      "role": "modelos, preços, especificações e imagens oficiais; recorte 27/32 4K+"
+      "name": "BenchPromos",
+      "url": "https://benchpromos.com.br/monitores",
+      "accessed": "2026-12-19T07:30:23-03:00",
+      "role": "histórico validado apenas para LS32FG810SNXZD; demais correspondências permanecem n/i"
     }
   ],
   "monitors": [
@@ -88,7 +100,7 @@
       "warranty": "n/i",
       "flagship": false,
       "highlight": "Mais barato 32\" com IPS confirmado",
-      "available": true,
+      "available": false,
       "bestPrice": 899.99,
       "priceDate": "2026-11-29",
       "priceBasis": "Pix à vista; 12x de R$ 88,24",
@@ -96,13 +108,15 @@
         {
           "name": "TerabyteShop",
           "price": 899.99,
-          "available": true,
+          "available": false,
           "url": "https://www.terabyteshop.com.br/produto/40985/monitor-rise-mode-essential-32-pol-full-hd-ips-100hz-99-srgb-hdmivga-freesync-rm-mog-32f100fh-b",
           "note": "Página da busca exibida em 29/11/2026; preço Pix.",
           "sellerType": "empresa",
           "condition": "novo",
           "accessed": "2026-11-29",
-          "sourceUrl": "https://www.terabyteshop.com.br/produto/40985/monitor-rise-mode-essential-32-pol-full-hd-ips-100hz-99-srgb-hdmivga-freesync-rm-mog-32f100fh-b"
+          "sourceUrl": "https://www.terabyteshop.com.br/produto/40985/monitor-rise-mode-essential-32-pol-full-hd-ips-100hz-99-srgb-hdmivga-freesync-rm-mog-32f100fh-b",
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -125,7 +139,37 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "RM-MOG-32F100FH-B",
+      "resolutionPx": {
+        "width": 1920,
+        "height": 1080
+      },
+      "ppi": 68.8,
+      "macM4": {
+        "score": 1,
+        "label": "fraco para Retina/HiDPI",
+        "hidpi2x": false,
+        "recommendedScaling": "1920×1080 nativa; 960×540 2× desperdiça muita área útil",
+        "notes": "FHD não fornece área de trabalho HiDPI 2× confortável no tamanho informado.",
+        "portsCaveat": [
+          "HDMI",
+          "VGA"
+        ],
+        "bandwidthCaveat": "Compatibilidade nominal de FHD; taxa exata depende de HDMI/DP e cabo."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Essential%20RM-MOG-32F100FH-B",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "superframe-ultra-32",
@@ -154,7 +198,7 @@
       "warranty": "n/i",
       "flagship": false,
       "highlight": "240 Hz para jogos competitivos",
-      "available": true,
+      "available": false,
       "bestPrice": 999.99,
       "priceDate": "2026-11-29",
       "priceBasis": "Pix à vista; 12x de R$ 98,04",
@@ -162,13 +206,15 @@
         {
           "name": "TerabyteShop",
           "price": 999.99,
-          "available": true,
+          "available": false,
           "url": "https://www.terabyteshop.com.br/produto/42411/monitor-gamer-superframe-ultra-32-pol-curvo-full-hd-1ms-240hz-va-hdr-freesyncg-sync-hdmidp-sf-mn-ult32fsvce1b",
           "note": "Página da busca exibida em 29/11/2026; preço Pix.",
           "sellerType": "empresa",
           "condition": "novo",
           "accessed": "2026-11-29",
-          "sourceUrl": "https://www.terabyteshop.com.br/produto/42411/monitor-gamer-superframe-ultra-32-pol-curvo-full-hd-1ms-240hz-va-hdr-freesyncg-sync-hdmidp-sf-mn-ult32fsvce1b"
+          "sourceUrl": "https://www.terabyteshop.com.br/produto/42411/monitor-gamer-superframe-ultra-32-pol-curvo-full-hd-1ms-240hz-va-hdr-freesyncg-sync-hdmidp-sf-mn-ult32fsvce1b",
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -191,7 +237,37 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "SF-MN-ULT32FSVCE1B",
+      "resolutionPx": {
+        "width": 1920,
+        "height": 1080
+      },
+      "ppi": 68.8,
+      "macM4": {
+        "score": 1,
+        "label": "fraco para Retina/HiDPI",
+        "hidpi2x": false,
+        "recommendedScaling": "1920×1080 nativa; 960×540 2× desperdiça muita área útil",
+        "notes": "FHD não fornece área de trabalho HiDPI 2× confortável no tamanho informado.",
+        "portsCaveat": [
+          "HDMI",
+          "DisplayPort"
+        ],
+        "bandwidthCaveat": "Compatibilidade nominal de FHD; taxa exata depende de HDMI/DP e cabo."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Ultra%20SF-MN-ULT32FSVCE1B",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "samsung-essential-s3",
@@ -220,7 +296,7 @@
       "warranty": "n/i",
       "flagship": false,
       "highlight": "Marca consolidada e menor entrada de preço",
-      "available": true,
+      "available": false,
       "bestPrice": 879.99,
       "priceDate": "2026-11-29",
       "priceBasis": "Pix à vista; 12x de R$ 86,28",
@@ -228,13 +304,15 @@
         {
           "name": "TerabyteShop",
           "price": 879.99,
-          "available": true,
+          "available": false,
           "url": "https://www.terabyteshop.com.br/produto/36215/monitor-gamer-samsung-essential-s3-32-pol-full-hd-va-75hz-freesync-hdmidp-ls32b300nwnmzd",
           "note": "Página da busca exibida em 29/11/2026; preço Pix.",
           "sellerType": "empresa",
           "condition": "novo",
           "accessed": "2026-11-29",
-          "sourceUrl": "https://www.terabyteshop.com.br/produto/36215/monitor-gamer-samsung-essential-s3-32-pol-full-hd-va-75hz-freesync-hdmidp-ls32b300nwnmzd"
+          "sourceUrl": "https://www.terabyteshop.com.br/produto/36215/monitor-gamer-samsung-essential-s3-32-pol-full-hd-va-75hz-freesync-hdmidp-ls32b300nwnmzd",
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -257,7 +335,37 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "LS32B300NWNMZD",
+      "resolutionPx": {
+        "width": 1920,
+        "height": 1080
+      },
+      "ppi": 68.8,
+      "macM4": {
+        "score": 1,
+        "label": "fraco para Retina/HiDPI",
+        "hidpi2x": false,
+        "recommendedScaling": "1920×1080 nativa; 960×540 2× desperdiça muita área útil",
+        "notes": "FHD não fornece área de trabalho HiDPI 2× confortável no tamanho informado.",
+        "portsCaveat": [
+          "HDMI",
+          "DisplayPort"
+        ],
+        "bandwidthCaveat": "Compatibilidade nominal de FHD; taxa exata depende de HDMI/DP e cabo."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Essential%20S3%20LS32B300NWNMZD",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "brx-xtreme-32",
@@ -286,7 +394,7 @@
       "warranty": "n/i",
       "flagship": false,
       "highlight": "240 Hz curvo com 98% sRGB",
-      "available": true,
+      "available": false,
       "bestPrice": 1099.99,
       "priceDate": "2026-11-29",
       "priceBasis": "Pix à vista; 12x de R$ 107,85",
@@ -294,13 +402,15 @@
         {
           "name": "TerabyteShop",
           "price": 1099.99,
-          "available": true,
+          "available": false,
           "url": "https://www.terabyteshop.com.br/produto/42808/monitor-gamer-brx-xtreme-32-pol-curvo-full-hd-240hz-2ms-va-98-srgb-hdmidp-preto-mcbrxx32b24h",
           "note": "Página da busca exibida em 29/11/2026; preço Pix.",
           "sellerType": "empresa",
           "condition": "novo",
           "accessed": "2026-11-29",
-          "sourceUrl": "https://www.terabyteshop.com.br/produto/42808/monitor-gamer-brx-xtreme-32-pol-curvo-full-hd-240hz-2ms-va-98-srgb-hdmidp-preto-mcbrxx32b24h"
+          "sourceUrl": "https://www.terabyteshop.com.br/produto/42808/monitor-gamer-brx-xtreme-32-pol-curvo-full-hd-240hz-2ms-va-98-srgb-hdmidp-preto-mcbrxx32b24h",
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -323,7 +433,37 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "MCBRXX32B24H",
+      "resolutionPx": {
+        "width": 1920,
+        "height": 1080
+      },
+      "ppi": 68.8,
+      "macM4": {
+        "score": 1,
+        "label": "fraco para Retina/HiDPI",
+        "hidpi2x": false,
+        "recommendedScaling": "1920×1080 nativa; 960×540 2× desperdiça muita área útil",
+        "notes": "FHD não fornece área de trabalho HiDPI 2× confortável no tamanho informado.",
+        "portsCaveat": [
+          "HDMI",
+          "DisplayPort"
+        ],
+        "bandwidthCaveat": "Compatibilidade nominal de FHD; taxa exata depende de HDMI/DP e cabo."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Xtreme%20MCBRXX32B24H",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "lg-32ur500k-b",
@@ -366,7 +506,9 @@
           "sellerType": "empresa",
           "condition": "novo",
           "accessed": "2026-11-29",
-          "sourceUrl": "https://www.terabyteshop.com.br/produto/38623/monitor-lg-ultrafine-display-32-pol-uhd-4k-va-hdr10-60hz-4ms-32ur500k-bawzm"
+          "sourceUrl": "https://www.terabyteshop.com.br/produto/38623/monitor-lg-ultrafine-display-32-pol-uhd-4k-va-hdr10-60hz-4ms-32ur500k-bawzm",
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -390,7 +532,37 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "32UR500K-B",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "2× HDMI",
+          "DisplayPort"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=UltraFine%2032UR500K-B",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "dell-s3225qs",
@@ -421,20 +593,33 @@
       "flagship": false,
       "highlight": "Dell S 31,5 4K 120 Hz com VA e alto-falantes",
       "available": true,
-      "bestPrice": 3739,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 4859.02,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 3739,
+          "price": 4859.02,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-32-s3225qs/s3225qs_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-32-s3225qs/s3225qs_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-32-s3225qs/s3225qs_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 4859.02,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 404.92,
+              "total": 4859.02,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -458,6 +643,36 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "S3225QS",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "HDMI",
+          "DisplayPort",
+          "áudio"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=S3225QS",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -491,20 +706,32 @@
       "flagship": true,
       "highlight": "Flagship: QD-OLED, precisão de cor e KVM",
       "available": true,
-      "bestPrice": 5999.99,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Pix à vista; 12x de R$ 588,23",
+      "bestPrice": 5899.99,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Pix publicado na TerabyteShop em 19/12/2026; 12× de R$ 578,43",
       "stores": [
         {
           "name": "TerabyteShop",
-          "price": 5999.99,
+          "price": 5899.99,
           "available": true,
           "url": "https://www.terabyteshop.com.br/produto/43853/monitor-profissional-asus-proart-display-oled-pa329cdv-315-pol-4k-uhd-120hz-99-dci-p3-hdr10-usb-c-preto",
-          "note": "Pronta entrega e 21 unidades indicadas pela loja em 29/11/2026.",
+          "note": "Busca/página Terabyte exibiu Pix e 12 parcelas sem juros em 19/12/2026.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29",
-          "sourceUrl": "https://www.terabyteshop.com.br/produto/43853/monitor-profissional-asus-proart-display-oled-pa329cdv-315-pol-4k-uhd-120hz-99-dci-p3-hdr10-usb-c-preto"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.terabyteshop.com.br/produto/43853/monitor-profissional-asus-proart-display-oled-pa329cdv-315-pol-4k-uhd-120hz-99-dci-p3-hdr10-usb-c-preto",
+          "verifiedForUpdate": true,
+          "stock": "published",
+          "offers": {
+            "pix": {
+              "price": 5899.99
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 578.43,
+              "total": 6941.16
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -527,6 +754,38 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "PA329CDV",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 139.9,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "HDMI 2.1",
+          "2× DisplayPort 1.4 DSC",
+          "USB-C DP Alt Mode 96 W",
+          "Hub USB",
+          "Áudio P2"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=ProArt%20Display%20OLED%20PA329CDV",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -556,7 +815,7 @@
       "ergonomics": "n/i",
       "vesa": "n/i",
       "warranty": "n/i",
-      "available": true,
+      "available": false,
       "bestPrice": 1699.01,
       "priceDate": "2026-11-29",
       "priceBasis": "À vista; 18x de R$ 99,35 sem juros",
@@ -564,7 +823,7 @@
         {
           "name": "Samsung VIP",
           "price": 1699.01,
-          "available": true,
+          "available": false,
           "url": "https://vip.samsung.com.br/monitores?initialMap=c&initialQuery=monitores&map=category-1,category-2,category-2&page=4&query=/monitores/monitor-4k/odyssey&sc=77&searchState",
           "note": "Preço VIP observado pelo usuário na página autenticada. SKU, CEP, frete, estoque e elegibilidade do cupom ainda não foram confirmados no carrinho.",
           "sellerType": "empresa",
@@ -575,7 +834,9 @@
           "channelLabel": "Samsung VIP",
           "authRequired": true,
           "productTitle": "ViewFinity S7 32\"",
-          "couponTested": null
+          "couponTested": null,
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -597,7 +858,36 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "n/i",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "n/i"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=ViewFinity%20S7%2032%22",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "samsung-odyssey-oled-g8-32-4k-vip",
@@ -626,7 +916,7 @@
       "ergonomics": "n/i",
       "vesa": "n/i",
       "warranty": "n/i",
-      "available": true,
+      "available": false,
       "bestPrice": 7699.01,
       "priceDate": "2026-11-29",
       "priceBasis": "À vista; 18x de R$ 450,23 sem juros",
@@ -634,7 +924,7 @@
         {
           "name": "Samsung VIP",
           "price": 7699.01,
-          "available": true,
+          "available": false,
           "url": "https://vip.samsung.com.br/monitores?initialMap=c&initialQuery=monitores&map=category-1,category-2,category-2&page=4&query=/monitores/monitor-4k/odyssey&sc=77&searchState",
           "note": "Preço VIP observado pelo usuário na página autenticada. SKU, CEP, frete, estoque e elegibilidade do cupom ainda não foram confirmados no carrinho.",
           "sellerType": "empresa",
@@ -645,7 +935,9 @@
           "channelLabel": "Samsung VIP",
           "authRequired": true,
           "productTitle": "Odyssey OLED G8 32\" 4K",
-          "couponTested": null
+          "couponTested": null,
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -719,7 +1011,24 @@
         "max": 7266.46,
         "current": 7266.46,
         "currentDate": "2026-11-29"
-      }
+      },
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "n/i"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "samsung-odyssey-g8-32-6k-vip",
@@ -748,7 +1057,7 @@
       "ergonomics": "n/i",
       "vesa": "n/i",
       "warranty": "n/i",
-      "available": true,
+      "available": false,
       "bestPrice": 9599.01,
       "priceDate": "2026-11-29",
       "priceBasis": "À vista; 18x de R$ 561,34 sem juros",
@@ -756,7 +1065,7 @@
         {
           "name": "Samsung VIP",
           "price": 9599.01,
-          "available": true,
+          "available": false,
           "url": "https://vip.samsung.com.br/monitores?initialMap=c&initialQuery=monitores&map=category-1,category-2,category-2&page=4&query=/monitores/monitor-4k/odyssey&sc=77&searchState",
           "note": "Preço VIP observado pelo usuário na página autenticada. SKU, CEP, frete, estoque e elegibilidade do cupom ainda não foram confirmados no carrinho.",
           "sellerType": "empresa",
@@ -767,7 +1076,9 @@
           "channelLabel": "Samsung VIP",
           "authRequired": true,
           "productTitle": "Odyssey G8 6K 32\"",
-          "couponTested": null
+          "couponTested": null,
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -789,7 +1100,36 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "n/i",
+      "ppi": "n/i",
+      "macM4": {
+        "score": "n/i",
+        "label": "n/i",
+        "hidpi2x": null,
+        "recommendedScaling": "n/i",
+        "notes": "Resolução numérica exata não confirmada; sem avaliação HiDPI 2×.",
+        "portsCaveat": [
+          "n/i"
+        ],
+        "bandwidthCaveat": "n/i"
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Odyssey%20G8%206K%2032%22",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "resolutionPx": {
+        "width": "n/i",
+        "height": "n/i"
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "samsung-odyssey-g5-32-vip",
@@ -818,7 +1158,7 @@
       "ergonomics": "n/i",
       "vesa": "n/i",
       "warranty": "n/i",
-      "available": true,
+      "available": false,
       "bestPrice": 1159,
       "priceDate": "2026-11-29",
       "priceBasis": "À vista; 18x de R$ 67,77 sem juros",
@@ -826,7 +1166,7 @@
         {
           "name": "Samsung VIP",
           "price": 1159,
-          "available": true,
+          "available": false,
           "url": "https://vip.samsung.com.br/monitores?initialMap=c&initialQuery=monitores&map=category-1,category-2,category-2&page=4&query=/monitores/monitor-4k/odyssey&sc=77&searchState",
           "note": "Preço VIP observado pelo usuário na página autenticada. SKU, CEP, frete, estoque e elegibilidade do cupom ainda não foram confirmados no carrinho.",
           "sellerType": "empresa",
@@ -837,7 +1177,9 @@
           "channelLabel": "Samsung VIP",
           "authRequired": true,
           "productTitle": "Odyssey G5 32\"",
-          "couponTested": null
+          "couponTested": null,
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -859,7 +1201,36 @@
         "rightsStatus": "pending",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "n/i",
+      "ppi": "n/i",
+      "macM4": {
+        "score": "n/i",
+        "label": "n/i",
+        "hidpi2x": null,
+        "recommendedScaling": "n/i",
+        "notes": "Resolução numérica exata não confirmada; sem avaliação HiDPI 2×.",
+        "portsCaveat": [
+          "n/i"
+        ],
+        "bandwidthCaveat": "n/i"
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Odyssey%20G5%2032%22",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "resolutionPx": {
+        "width": "n/i",
+        "height": "n/i"
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "dell-u2725qe",
@@ -892,20 +1263,33 @@
       "flagship": true,
       "highlight": "UltraSharp 27 IPS Black 120 Hz com hub Thunderbolt",
       "available": true,
-      "bestPrice": 6149,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 6299.01,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 6149,
+          "price": 6299.01,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-27-u2725qe/u2725qe_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-27-u2725qe/u2725qe_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-27-u2725qe/u2725qe_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 6299.01,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 524.92,
+              "total": 6299.01,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -929,6 +1313,38 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "U2725QE",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 163.2,
+      "macM4": {
+        "score": 5,
+        "label": "excelente para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "Thunderbolt 4",
+          "USB-C",
+          "DisplayPort",
+          "HDMI",
+          "Ethernet"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=UltraSharp%20U2725QE",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -961,20 +1377,33 @@
       "flagship": false,
       "highlight": "Dell Pro 4K 100 Hz com USB-C 90 W e Ethernet",
       "available": true,
-      "bestPrice": 2735.1,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 3699.0,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 2735.1,
+          "price": 3699.0,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-27-p2725qe/p2725qe_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-27-p2725qe/p2725qe_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-27-p2725qe/p2725qe_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 3699.0,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 308.25,
+              "total": 3699.0,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1162,6 +1591,26 @@
         "max": 3839,
         "current": 2735.1,
         "currentDate": "2026-11-29"
+      },
+      "sku": "P2725QE",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 163.2,
+      "macM4": {
+        "score": 5,
+        "label": "excelente para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "USB-C 90 W",
+          "RJ45",
+          "DisplayPort",
+          "HDMI"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
       }
     },
     {
@@ -1194,20 +1643,33 @@
       "flagship": false,
       "highlight": "Dell S 27 4K 120 Hz com USB-C e alto-falantes",
       "available": true,
-      "bestPrice": 3369,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 4539.02,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 3369,
+          "price": 4539.02,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-usb-c-s2725qc/s2725qc_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-usb-c-s2725qc/s2725qc_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-usb-c-s2725qc/s2725qc_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 4539.02,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 378.25,
+              "total": 4539.02,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1231,6 +1693,37 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "S2725QC",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 163.2,
+      "macM4": {
+        "score": 5,
+        "label": "excelente para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "USB-C",
+          "HDMI",
+          "DisplayPort",
+          "Hub USB"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=S2725QC%20USB-C",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1261,20 +1754,33 @@
       "flagship": false,
       "highlight": "Dell S 27 4K 120 Hz com foco em custo-benefício",
       "available": true,
-      "bestPrice": 3259,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 4219.02,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 3259,
+          "price": 4219.02,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-s2725qs/s2725qs_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-s2725qs/s2725qs_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-dell-s-27-s2725qs/s2725qs_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 4219.02,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 351.59,
+              "total": 4219.02,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1298,6 +1804,35 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "S2725QS",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 163.2,
+      "macM4": {
+        "score": 5,
+        "label": "excelente para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "HDMI",
+          "DisplayPort"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=S2725QS",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1329,20 +1864,33 @@
       "flagship": true,
       "highlight": "Flagship 27 QD-OLED 4K 240 Hz",
       "available": true,
-      "bestPrice": 7709,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 9499.01,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 7709,
+          "price": 9499.01,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-27-4k-qd-oled-aw2725q/aw2725q_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-27-4k-qd-oled-aw2725q/aw2725q_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-27-4k-qd-oled-aw2725q/aw2725q_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 9499.01,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 791.58,
+              "total": 9499.01,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1366,6 +1914,36 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "AW2725Q",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 163.2,
+      "macM4": {
+        "score": 5,
+        "label": "excelente para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "DisplayPort",
+          "HDMI",
+          "USB"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=AW2725Q",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1397,20 +1975,33 @@
       "flagship": true,
       "highlight": "Resolução dupla: 4K 180 Hz ou FHD 360 Hz",
       "available": true,
-      "bestPrice": 5649,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 7559.02,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 5649,
+          "price": 7559.02,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-alienware-de-27-4k-com-resolução-dupla-nativa-aw2725qf/aw2725qf_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-alienware-de-27-4k-com-resolução-dupla-nativa-aw2725qf/aw2725qf_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-alienware-de-27-4k-com-resolução-dupla-nativa-aw2725qf/aw2725qf_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 7559.02,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 629.92,
+              "total": 7559.02,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1434,6 +2025,36 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "AW2725QF",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 163.2,
+      "macM4": {
+        "score": 5,
+        "label": "excelente para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "DisplayPort",
+          "HDMI",
+          "USB"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=AW2725QF",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1465,20 +2086,33 @@
       "flagship": true,
       "highlight": "Flagship curvo 32 QD-OLED 4K 240 Hz",
       "available": true,
-      "bestPrice": 7225,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 9089.0,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 7225,
+          "price": 9089.0,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-curvo-alienware-32-4k-240hz-qd-oled-aw3225qf/aw3225qf_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-curvo-alienware-32-4k-240hz-qd-oled-aw3225qf/aw3225qf_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-curvo-alienware-32-4k-240hz-qd-oled-aw3225qf/aw3225qf_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 9089.0,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 757.42,
+              "total": 9089.0,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1502,6 +2136,36 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "AW3225QF",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "DisplayPort",
+          "HDMI",
+          "USB"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=AW3225QF",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1534,20 +2198,33 @@
       "flagship": false,
       "highlight": "Dell Pro 32 4K 100 Hz com USB-C 90 W e Ethernet",
       "available": true,
-      "bestPrice": 4399,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 5489.01,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 4399,
+          "price": 5489.01,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-32-p3225qe/p3225qe/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-32-p3225qe/p3225qe/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-com-hub-usb-c-dell-pro-p-32-p3225qe/p3225qe/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 5489.01,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 457.42,
+              "total": 5489.01,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1571,6 +2248,37 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "P3225QE",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "USB-C 90 W",
+          "RJ45",
+          "DisplayPort",
+          "HDMI"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Pro%20P3225QE",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1603,20 +2311,33 @@
       "flagship": true,
       "highlight": "UltraSharp 32 IPS Black 120 Hz com Thunderbolt 4",
       "available": true,
-      "bestPrice": 7229,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 7389.02,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 7229,
+          "price": 7389.02,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-32-u3225qe/u3225qe_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-32-u3225qe/u3225qe_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-com-hub-thunderbolt-4k-dell-ultrasharp-32-u3225qe/u3225qe_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 7389.02,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 615.75,
+              "total": 7389.02,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1640,6 +2361,37 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "U3225QE",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "Thunderbolt 4",
+          "USB-C 140 W",
+          "DisplayPort",
+          "HDMI"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=UltraSharp%20U3225QE",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1671,20 +2423,33 @@
       "flagship": true,
       "highlight": "Lançamento OLED 4K 165 Hz de 32 polegadas",
       "available": true,
-      "bestPrice": 7499,
-      "priceDate": "2026-11-29",
-      "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
+      "bestPrice": 8249.0,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; pagar/parcelar deve ser reconfirmado no checkout",
       "stores": [
         {
           "name": "Dell Brasil",
-          "price": 7499,
+          "price": 8249.0,
           "available": true,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-oled-4k-alienware-32-aw3226q/aw3226q_monitor/-",
-          "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
+          "note": "Preço e botão Adicionar ao carrinho publicados na página Dell Brasil; frete final depende do checkout.",
           "sellerType": "empresa",
           "condition": "novo",
-          "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-oled-4k-alienware-32-aw3226q/aw3226q_monitor/-"
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-oled-4k-alienware-32-aw3226q/aw3226q_monitor/-",
+          "stock": "published",
+          "offers": {
+            "cash": {
+              "price": 8249.0,
+              "label": "preço online publicado"
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 687.42,
+              "total": 8249.0,
+              "interest": "sem juros anunciado no catálogo Dell"
+            }
+          }
         }
       ],
       "sourceUrls": [
@@ -1708,6 +2473,36 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "AW3226Q",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "DisplayPort",
+          "HDMI",
+          "USB"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=AW3226Q",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
       }
     },
     {
@@ -1739,7 +2534,7 @@
       "warranty": "3 anos (Dell)",
       "flagship": true,
       "highlight": "Dell S QD-OLED 4K 120 Hz com USB-C",
-      "available": true,
+      "available": false,
       "bestPrice": 7959,
       "priceDate": "2026-11-29",
       "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
@@ -1747,13 +2542,15 @@
         {
           "name": "Dell Brasil",
           "price": 7959,
-          "available": true,
+          "available": false,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-usb-c-dell-s-32-s3225qc/s3225qc_monitor/-",
           "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
           "sellerType": "empresa",
           "condition": "novo",
           "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-usb-c-dell-s-32-s3225qc/s3225qc_monitor/-"
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-4k-usb-c-dell-s-32-s3225qc/s3225qc_monitor/-",
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -1777,7 +2574,39 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
-      }
+      },
+      "sku": "S3225QC",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "USB-C",
+          "HDMI",
+          "DisplayPort",
+          "Hub USB"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=S3225QC%20USB-C",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
     },
     {
       "id": "dell-u3226q",
@@ -1809,7 +2638,7 @@
       "warranty": "3 anos (Dell)",
       "flagship": true,
       "highlight": "UltraSharp QD-OLED 4K com colorímetro integrado",
-      "available": true,
+      "available": false,
       "bestPrice": 18699,
       "priceDate": "2026-11-29",
       "priceBasis": "Dell Brasil · oferta Black Friday; preço à vista",
@@ -1817,13 +2646,15 @@
         {
           "name": "Dell Brasil",
           "price": 18699,
-          "available": true,
+          "available": false,
           "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-ultrasharp-32-4k-qd-oled-u3226q/u3226q/-",
           "note": "Oferta online Dell consultada em 29/11/2026; preços podem mudar no carrinho.",
           "sellerType": "empresa",
           "condition": "novo",
           "accessed": "2026-11-29T17:35:00-03:00",
-          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-ultrasharp-32-4k-qd-oled-u3226q/u3226q/-"
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-ultrasharp-32-4k-qd-oled-u3226q/u3226q/-",
+          "verifiedForUpdate": false,
+          "stock": "not_revalidated"
         }
       ],
       "sourceUrls": [
@@ -1847,6 +2678,371 @@
         "rightsStatus": "confirmed",
         "accessed": "2026-11-29",
         "fallback": "Foto oficial n/i"
+      },
+      "sku": "U3226Q",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 137.7,
+      "macM4": {
+        "score": 4,
+        "label": "bom para HiDPI",
+        "hidpi2x": true,
+        "recommendedScaling": "1920×1080 HiDPI (2×) em 27/32 polegadas; usar “Mais espaço” conforme a tarefa",
+        "notes": "Resolução 4K calculada a partir do painel confirmado. A taxa máxima depende da porta, cabo e modo negociado.",
+        "portsCaveat": [
+          "Thunderbolt",
+          "USB-C 140 W",
+          "DisplayPort",
+          "HDMI",
+          "RJ45"
+        ],
+        "bandwidthCaveat": "4K 120/240 Hz exige HDMI 2.1 ou USB-C/DisplayPort com DSC quando disponibilizado."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=UltraSharp%20U3226Q",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Mapa exato Zoom/BenchPromos não localizado nesta execução; nenhuma série histórica foi inventada."
+      },
+      "researchStatus": "historical_not_revalidated"
+    },
+    {
+      "id": "dell-p4326qeb",
+      "brand": "Dell",
+      "model": "Pro P4326QEB",
+      "sku": "P4326QEB",
+      "displaySize": 43,
+      "panel": "IPS",
+      "resolution": "4K",
+      "pixels": "3840×2160",
+      "resolutionPx": {
+        "width": 3840,
+        "height": 2160
+      },
+      "ppi": 102.5,
+      "hz": 60,
+      "response": "n/i",
+      "hdr": "n/i",
+      "shape": "Plano",
+      "curvature": "n/a",
+      "connectivity": [
+        "HDMI",
+        "DisplayPort",
+        "USB-C",
+        "Hub USB",
+        "RJ45"
+      ],
+      "adaptiveSync": "n/i",
+      "colorGamut": "1,07 bilhão de cores",
+      "brightness": "n/i",
+      "contrast": "n/i",
+      "speakers": "n/i",
+      "ergonomics": "n/i",
+      "vesa": "n/i",
+      "warranty": "3 anos",
+      "flagship": false,
+      "highlight": "Dell Pro 43 4K para colaboração e salas",
+      "available": true,
+      "bestPrice": 9899.01,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil",
+      "stores": [
+        {
+          "name": "Dell Brasil",
+          "price": 9899.01,
+          "available": true,
+          "stock": "published",
+          "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-para-conferencias-em-espacos-de-reuniao-dell-pro-p-43-4k-p4326qeb/p4326qeb/-",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-para-conferencias-em-espacos-de-reuniao-dell-pro-p-43-4k-p4326qeb/p4326qeb/-",
+          "note": "Preço público e botão Adicionar ao carrinho na Dell Brasil.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "offers": {
+            "cash": {
+              "price": 9899.01
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 824.92,
+              "total": 9899.01
+            }
+          }
+        }
+      ],
+      "sourceUrls": [
+        "https://www.dell.com/pt-br/shop/computer-monitors/ar/all-monitors/appref=4k-uhd-3840-x-2160-screen-resolution",
+        "https://www.dell.com/pt-br/shop/monitors/apd/monitor-para-conferencias-em-espacos-de-reuniao-dell-pro-p-43-4k-p4326qeb/p4326qeb/-"
+      ],
+      "confidence": "alta",
+      "caveat": "Ficha comercial nacional confirma tamanho, 4K, 60 Hz e preço; portas detalhadas, HDR e brilho permanecem n/i quando não exibidos no resumo.",
+      "pros": [
+        "43 polegadas 4K",
+        "Venda direta Dell Brasil"
+      ],
+      "cons": [
+        "Densidade baixa para uso de perto",
+        "Dados de HDR/brilho n/i"
+      ],
+      "image": {
+        "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/p-series/p4326qeb/mg/monitor-p4326qeb-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=930&qlt=100,0&resMode=sharp2",
+        "source": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-para-conferencias-em-espacos-de-reuniao-dell-pro-p-43-4k-p4326qeb/p4326qeb/-",
+        "label": "Dell Pro P4326QEB — imagem oficial Dell",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19T07:30:23-03:00",
+        "fallback": "Foto oficial n/i"
+      },
+      "macM4": {
+        "score": 2,
+        "label": "adequado apenas a distância",
+        "hidpi2x": false,
+        "recommendedScaling": "2560×1440 ou 3840×2160 com escala macOS; evitar 1920×1080 2× como expectativa de Retina",
+        "notes": "43 polegadas 4K tem densidade baixa; a compatibilidade elétrica é ampla em 4K 60 Hz, mas conexões exatas precisam ser confirmadas na ficha completa.",
+        "portsCaveat": [
+          "HDMI",
+          "DisplayPort",
+          "USB-C (confirmação detalhada n/i)"
+        ],
+        "bandwidthCaveat": "4K 60 Hz é suportado pelo HDMI da M4."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=Pro%20P4326QEB",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Correspondência exata Zoom/BenchPromos não confirmada nesta atualização."
+      }
+    },
+    {
+      "id": "alienware-aw3926qw",
+      "brand": "Alienware",
+      "model": "AW3926QW",
+      "sku": "AW3926QW",
+      "displaySize": 38.9,
+      "panel": "OLED",
+      "resolution": "5K2K",
+      "pixels": "5120×2160",
+      "resolutionPx": {
+        "width": 5120,
+        "height": 2160
+      },
+      "ppi": 142.8,
+      "hz": 165,
+      "response": "n/i",
+      "hdr": "n/i",
+      "shape": "Curvo",
+      "curvature": "n/i",
+      "connectivity": [
+        "HDMI 2.1",
+        "DisplayPort 1.4 DSC",
+        "USB-C",
+        "Hub USB"
+      ],
+      "adaptiveSync": "n/i",
+      "colorGamut": "1,07 bilhão de cores",
+      "brightness": "n/i",
+      "contrast": "n/i",
+      "speakers": "n/i",
+      "ergonomics": "Altura, inclinação e giro",
+      "vesa": "n/i",
+      "warranty": "3 anos",
+      "flagship": true,
+      "highlight": "39 polegadas OLED 5K2K 165 Hz com modo 2560×1080 a 330 Hz",
+      "available": true,
+      "bestPrice": 10999.02,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil; modos 5K2K e dual-resolution confirmados",
+      "stores": [
+        {
+          "name": "Dell Brasil",
+          "price": 10999.02,
+          "available": true,
+          "stock": "published",
+          "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-39-oled-5k-aw3926qw/aw3926qw/-",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-39-oled-5k-aw3926qw/aw3926qw/-",
+          "note": "Página Dell e catálogo público exibem preço e botão de compra.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "offers": {
+            "cash": {
+              "price": 10999.02
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 916.59,
+              "total": 10999.02
+            }
+          }
+        }
+      ],
+      "sourceUrls": [
+        "https://www.dell.com/pt-br/shop/computer-monitors/ar/all-monitors/appref=wuhd-5120-x-2160-screen-resolution",
+        "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-39-oled-5k-aw3926qw/aw3926qw/-"
+      ],
+      "confidence": "alta",
+      "caveat": "Modo nativo 5120×2160 a 165 Hz e modo 2560×1080 a 330 Hz são publicados na Dell Brasil; propriedades de HDR, portas e versão exata do cabo não foram inferidas além da ficha.",
+      "pros": [
+        "OLED 5K2K de 38,9 polegadas",
+        "165 Hz em resolução nativa; 330 Hz em modo dual"
+      ],
+      "cons": [
+        "GPU e cabo determinam o modo máximo",
+        "Preço premium"
+      ],
+      "image": {
+        "url": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/alienware/aw3926qw/media-gallery/monitor-aw3926qw-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1128&qlt=100,0&resMode=sharp2",
+        "source": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-gamer-alienware-39-oled-5k-aw3926qw/aw3926qw/-",
+        "label": "Alienware AW3926QW — imagem oficial Dell",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19T07:30:23-03:00",
+        "fallback": "Foto oficial n/i"
+      },
+      "macM4": {
+        "score": 4,
+        "label": "bom, com ressalva de banda",
+        "hidpi2x": true,
+        "recommendedScaling": "2560×1080 HiDPI como opção; 5K2K nativa fracionada via ajustes do macOS",
+        "notes": "A interface 5K2K pode não oferecer todos os modos no HDMI; USB-C/DisplayPort e DSC reduzem a limitação, mas a taxa máxima no Mac deve ser testada.",
+        "portsCaveat": [
+          "HDMI 2.1",
+          "DisplayPort 1.4 DSC"
+        ],
+        "bandwidthCaveat": "5K2K 165 Hz exige interface/cabo compatível e DSC."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=AW3926QW",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Correspondência exata Zoom/BenchPromos não confirmada nesta atualização."
+      }
+    },
+    {
+      "id": "dell-u4025qw",
+      "brand": "Dell",
+      "model": "UltraSharp U4025QW",
+      "sku": "U4025QW",
+      "displaySize": 39.7,
+      "panel": "IPS",
+      "resolution": "5K2K",
+      "pixels": "5120×2160",
+      "resolutionPx": {
+        "width": 5120,
+        "height": 2160
+      },
+      "ppi": 139.9,
+      "hz": 120,
+      "response": "5 ms fast / 8 ms normal",
+      "hdr": "n/i",
+      "shape": "Curvo",
+      "curvature": "n/i",
+      "connectivity": [
+        "Thunderbolt 4",
+        "HDMI 2.1",
+        "DisplayPort 1.4",
+        "USB-C",
+        "Hub USB",
+        "RJ45"
+      ],
+      "adaptiveSync": "n/i",
+      "colorGamut": "1,07 bilhão de cores",
+      "brightness": "n/i",
+      "contrast": "n/i",
+      "speakers": "n/i",
+      "ergonomics": "Altura, inclinação e giro",
+      "vesa": "n/i",
+      "warranty": "3 anos",
+      "flagship": true,
+      "highlight": "40 polegadas 5K2K 120 Hz com hub Thunderbolt",
+      "available": true,
+      "bestPrice": 15949.0,
+      "priceDate": "2026-12-19",
+      "priceBasis": "Preço exibido na Dell Brasil",
+      "stores": [
+        {
+          "name": "Dell Brasil",
+          "price": 15949.0,
+          "available": true,
+          "stock": "published",
+          "url": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-de-40-ultrasharp-curvo-com-hub-thunderbolt-u4025qw/u4025qw_monitor/-",
+          "sourceUrl": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-de-40-ultrasharp-curvo-com-hub-thunderbolt-u4025qw/u4025qw_monitor/-",
+          "note": "Página Dell e catálogo público exibem preço e botão de compra.",
+          "sellerType": "empresa",
+          "condition": "novo",
+          "accessed": "2026-12-19T07:30:23-03:00",
+          "offers": {
+            "cash": {
+              "price": 15949.0
+            },
+            "creditCard": {
+              "installments": 12,
+              "installmentValue": 1329.08,
+              "total": 15949.0
+            }
+          }
+        }
+      ],
+      "sourceUrls": [
+        "https://www.dell.com/pt-br/shop/computer-monitors/ar/all-monitors/appref=wuhd-5120-x-2160-screen-resolution",
+        "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-de-40-ultrasharp-curvo-com-hub-thunderbolt-u4025qw/u4025qw_monitor/-"
+      ],
+      "confidence": "alta",
+      "caveat": "5K2K, 120 Hz e hub Thunderbolt constam no catálogo/produto Dell Brasil; entrega de 140 W/velocidade exata não foi afirmada sem leitura da ficha completa.",
+      "pros": [
+        "5K2K de 40 polegadas",
+        "Thunderbolt, hub e RJ45 para estação de trabalho"
+      ],
+      "cons": [
+        "Preço premium",
+        "HDR e brilho n/i"
+      ],
+      "image": {
+        "url": "https://i.dell.com/is/image/DellContent//content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u4025qw/media-gallery/monitor-ultrasharp-u4025qw-gray-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1242&qlt=100,0&resMode=sharp2",
+        "source": "https://www.dell.com/pt-br/shop/monitors/apd/monitor-dell-de-40-ultrasharp-curvo-com-hub-thunderbolt-u4025qw/u4025qw_monitor/-",
+        "label": "Dell UltraSharp U4025QW — imagem oficial Dell",
+        "rightsStatus": "confirmed",
+        "accessed": "2026-12-19T07:30:23-03:00",
+        "fallback": "Foto oficial n/i"
+      },
+      "macM4": {
+        "score": 5,
+        "label": "excelente para produtividade",
+        "hidpi2x": true,
+        "recommendedScaling": "2560×1080 HiDPI ou escala fracionada compatível do macOS",
+        "notes": "O Thunderbolt é a melhor opção em um cabo para o Mac mini M4; o modo máximo de 120 Hz pode depender da especificação Thunderbolt/DSC e deve ser confirmado.",
+        "portsCaveat": [
+          "Thunderbolt 4",
+          "HDMI 2.1",
+          "DisplayPort 1.4"
+        ],
+        "bandwidthCaveat": "Usar Thunderbolt 4 certificado; 5K2K 120 Hz precisa de modo de transporte compatível."
+      },
+      "priceHistory": {
+        "source": "n/i",
+        "sourceUrl": "https://www.zoom.com.br/search?q=UltraSharp%20U4025QW",
+        "date": null,
+        "currency": "BRL",
+        "productId": "n/i",
+        "coverage": "n/i",
+        "status": "no_exact_match_confirmed",
+        "confidence": "n/i",
+        "notes": "Correspondência exata Zoom/BenchPromos não confirmada nesta atualização."
       }
     }
   ],
@@ -1896,5 +3092,25 @@
       "url": "https://vip.samsung.com.br/monitores?initialMap=c&initialQuery=monitores&map=category-1,category-2,category-2&page=4&query=/monitores/monitor-4k/odyssey&sc=77&searchState",
       "accessed": "2026-11-29T14:19:00-03:00"
     }
-  ]
+  ],
+  "research": {
+    "asOf": "2026-12-19",
+    "blockedLogin": [
+      {
+        "source": "Samsung VIP",
+        "status": "blocked login",
+        "note": "Preço autenticado anterior não foi revalidado; sem tentativa de senha.",
+        "url": "https://vip.samsung.com.br/monitores"
+      }
+    ],
+    "notAddedWithoutEvidence": [
+      "LG 39GX950A/B",
+      "LG 45GX950A/B",
+      "LG 37G7 4K",
+      "Samsung G5/G6/G7/G8/G9/Neo sem SKU brasileiro 4K+ exato",
+      "ASUS ProArt/ROG sem página nacional exata",
+      "Acer/MSI sem correspondência exata nesta execução"
+    ],
+    "note": "Não foram misturadas variantes A/B; somente SKUs idênticos publicados foram adicionados."
+  }
 }

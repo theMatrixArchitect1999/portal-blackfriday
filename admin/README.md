@@ -64,3 +64,26 @@ Fontes bloqueadas ou que exijam login devem pausar e solicitar ação humana.
 - `atualizar-historico-benchpromos.mjs` coleta 30 dias por SKU/slug na API GraphQL pública.
 - A série à vista e a série parcelada são mantidas separadas (valores da API em centavos, convertidos para BRL).
 - Integração atual: Samsung Odyssey OLED G8 32 LS32FG810SNXZD.
+
+## Contrato técnico de monitores
+
+A página de monitores aceita estes campos opcionais sem exigir migração dos registros atuais:
+
+```json
+{
+  "resolutionPx": { "width": null, "height": null },
+  "ppi": null,
+  "pixelDensity": "n/i",
+  "macM4": {
+    "score": null,
+    "label": "n/i",
+    "notes": "n/i",
+    "recommendedScaling": "n/i",
+    "hidpi2x": null,
+    "bandwidthCaveat": "n/i",
+    "portsCaveat": "n/i"
+  }
+}
+```
+
+Cada loja pode receber `offers` com chaves `pix`, `parcelado` e `amazonPrime`. Cada oferta aceita `price` ou `total`, além de `installments` e `installmentValue` para parcelamento. Arrays com `type` também são aceitos. O PPI exibido é derivado de `resolutionPx` e `displaySize`; o `ppi` fornecido serve apenas como fallback quando a resolução ou a diagonal não estiver disponível. Campos inválidos ou ausentes aparecem como `n/i`; este contrato não autoriza inferir especificações ou preços.
